@@ -36,8 +36,7 @@ h2 { font-size: 1.6rem; margin: 2.2rem 0 .6rem; }
 .site-header a:hover, .site-header a[aria-current] { color: #fff; text-decoration: underline; text-underline-offset: .3em; }
 .nav-academic { font-size: .85rem; padding-left: 1.2rem; position: relative; }
 .nav-academic::before { content: ""; position: absolute; left: 0; top: .15em; bottom: .15em; border-left: 1px solid var(--green-600); }
-.nav-label, .nav-label a { color: var(--sage-300); text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; }
-.nav-label a:hover { color: #fff; }
+.nav-label { color: var(--sage-300); text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; }
 .site-header a:focus-visible { outline-color: var(--mint-100); }
 
 main.wrap { padding-bottom: 4rem; min-height: 60vh; }

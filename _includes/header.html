@@ -9,7 +9,7 @@
         {% endfor %}
       </ul>
       <ul class="nav nav-academic" aria-label="Academic">
-        <li class="nav-label"><a href="/academic/"{% if page.url == "/academic/" %} aria-current="page"{% endif %}>Academic</a></li>
+        <li class="nav-label">Academic</li>
         {% for item in site.data.navigation.academic %}
         {% assign prefix = page.url | slice: 0, item.url.size %}
         <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% elsif prefix == item.url %} aria-current="true"{% endif %}>{{ item.title }}</a></li>

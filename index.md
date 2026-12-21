@@ -35,7 +35,7 @@ title: Home
     </ul>
   </div>
   <div class="panel">
-    <h2><a href="/academic/">Academic</a></h2>
+    <h2>Academic</h2>
     <p>The research, publications, and teaching behind my approach to learning.</p>
     <ul>
       <li><a href="/academic/research/">Research</a></li>
