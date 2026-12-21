@@ -105,7 +105,8 @@ SUMMARY_OVERRIDE = {
 }
 # Per-node edits applied to the source HTML before conversion
 BODY_EDITS = {
- "51": [("replace", "Work section's", "Technical Experience section's")],
+ "51": [("replace", "Work section's", "Technical Experience section's"),
+        ("re_sub", r"of the research projects I(?:'|&#39;|&rsquo;|’)m currently working on\.", "of my recent research projects.")],
  "44": [("replace", "Work section's", "Technical Experience section's")],
  # Girl Develop It: keep the workshops, drop the chapter-leader role history
  # sentences pointing at the retired course Feedback page
@@ -164,7 +165,9 @@ BODY_EDITS = {
        ("replace", "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>",
         "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>\n\t<li>Nominated for the Outstanding TA Award (2012), for TA work on the third-year 3D graphics game development course</li>")],
  # Research: fold in the PhD proposal story (93); replace the stale 'at left' sentence; Oxford comma in the leave list
- "1": [("re_sub", r"Part time student \([^<]*\)", "PhD is ABD, currently on pause"),
+ "1": [("re_sub", r"Current Research Interests", "Research Interests"),
+       ("re_sub", r"Past Research Interests", "Earlier Research Interests"),
+       ("re_sub", r"Part time student \([^<]*\)", "PhD is ABD, currently on pause"),
        ("replace", "<em>Publications and selected projects can be found at left.</em>",
         "<em>Publications are listed on the <a href=\"/academic/publications/\">Publications</a> page; selected projects are below.</em>"),
        ("replace", "<li>Thesis topic: emergent stories in games</li>",

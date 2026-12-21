@@ -27,13 +27,13 @@ source_nodes: [1, 51, 44, 93, 74]
 - Thesis topic: emergent stories in games
 - Passed the thesis proposal requirement on December 15, 2014 ([I wrote about the experience](http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html))
 
-## Current Research Interests
+## Research Interests
 
 - Storytelling in games
 - Educational games
 - Computer science education
 
-## Past Research Interests
+## Earlier Research Interests
 
 - Computer vision
 - Feature detection, description, and matching
@@ -42,7 +42,7 @@ source_nodes: [1, 51, 44, 93, 74]
 
 ## Recent projects
 
-This section includes information about a few of the research projects I'm currently working on.  Projects that are implementation-based can be found in the Technical Experience section's [Selected Projects](/technical-experience/projects/).
+This section includes information about a few of my recent research projects.  Projects that are implementation-based can be found in the Technical Experience section's [Selected Projects](/technical-experience/projects/).
 
 - [Coherent Emergent Stories](/academic/research/emergentstories/)
 - [Gram's House: A Game For Girls and Computer Science](/learning-design/grams-house/)
