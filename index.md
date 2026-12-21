@@ -22,7 +22,7 @@ title: Home
     <p>My roles in teaching, learning design, and education programs.</p>
     <ul>
       <li><a href="/education-experience/work-history/">Work history</a></li>
-      <li><a href="/education-experience/skills/">Skills</a></li>
+      <li><a href="/education-experience/skills/">Education skills</a></li>
     </ul>
   </div>
   <div class="panel">

@@ -1,9 +1,9 @@
 ---
-title: "Skills"
+title: "Education Skills"
 permalink: /education-experience/skills/
 section: education
 section_order: 3
-nav_title: "Skills"
+nav_title: "Education skills"
 ---
 ## Learning design and curriculum
 

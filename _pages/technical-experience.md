@@ -9,8 +9,6 @@ nav_title: "Overview"
 
 I have worked as a software developer in industry and in open source, on everything from embedded video software and graphics tools to web and mobile applications. My teaching and [research](/academic/research/) added further technical depth, including computer vision, game and graphics programming, and course instruction in several languages.
 
-This page summarizes that background. The sections that follow go into more detail.
-
 ## Work history at a glance
 
 - **Software Developer**, Shopify (2015–2016): Merchant Analytics team.
@@ -29,10 +27,11 @@ This page summarizes that background. The sections that follow go into more deta
 
 [See all technical skills](/technical-experience/skills/).
 
-## Explore this section
+## Selected projects
 
 <ul class="cards">
-  <li><a href="/technical-experience/industry/"><strong>Industry Experience</strong></a><br>Employment history, with details of my co-op work at Corel and Ross Video.</li>
-  <li><a href="/technical-experience/skills/"><strong>Technical Skills</strong></a><br>Programming languages, libraries, frameworks, and development tools, and where I have used them.</li>
-  <li><a href="/technical-experience/projects/"><strong>Selected Projects</strong></a><br>Course-era projects in 3D graphics, AI and GIS, software engineering, and user interface design.</li>
+  <li><a href="/technical-experience/projects/3dslice/"><strong>3D Slice Reconstruction</strong></a><br>A C++ and OpenGL implementation of piecewise-linear interpolation for rebuilding 3D objects from CT and MRI slices.</li>
+  <li><a href="/technical-experience/projects/streetsom/"><strong>Street Selection Using Self-Organizing Maps</strong></a><br>A Java demo that uses self-organizing maps to choose which streets to show on a map.</li>
+  <li><a href="/technical-experience/projects/eps/"><strong>Electronic Poker System</strong></a><br>A client/server Texas Hold'em system for up to seven players on handheld devices, built from Rational Rose RT models.</li>
+  <li><a href="/technical-experience/projects/bms/"><strong>Bookstore Management System</strong></a><br>User and task analysis, and a click-through prototype, for an independent bookstore.</li>
 </ul>

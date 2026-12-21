@@ -5,7 +5,7 @@ section: learning
 section_order: 1
 nav_title: "Overview"
 ---
-<p class="note">Courses, games, and programs I have designed and taught. Dev Degree and more recent work are still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>.</p>
+<p class="note">Selected projects: courses, games, and programs I have designed and taught. Dev Degree and more recent work are still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>.</p>
 
 {% assign courses = site.learning | where: "category", "courses" | sort: "order" %}
 {% assign games = site.learning | where: "category", "games" | sort: "order" %}
@@ -27,8 +27,6 @@ nav_title: "Overview"
 </ul>
 
 ## Outreach and workshops
-Selected projects:
-
 <ul class="cards">
 {% for item in outreach %}
   <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
