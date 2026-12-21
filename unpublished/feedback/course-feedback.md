@@ -7,7 +7,6 @@ redirect_from:
 section: teaching
 section_order: 5
 nav_title: "Feedback"
-generated: true
 source_nodes: [42]
 ---
 ## Teaching: Courses

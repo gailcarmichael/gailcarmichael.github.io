@@ -17,7 +17,7 @@ From the undergraduate calendar:
 
 > A first course in programming emphasizing problem solving and computational thinking. Topics include pseudocode, variables, conditionals, iteration, arrays, objects, functions, sorting, searching, and simulation.
 
-I have taught both the major and non-major sections of this course using [Processing](http://processing.org/).  [Read more about my course design](/learning-design/cs1-cs2/).
+I have taught both the major and non-major sections of this course using [Processing](http://processing.org/).  [Read more about my course design](/learning-design/cs1/).
 
 ### Introduction to Computer Science II (Fall 2014, Winter 2014, Winter 2015)
 
@@ -25,7 +25,7 @@ From the undergraduate calendar:
 
 > A second course in programming emphasizing problem solving and computational thinking in an object-oriented language. Topics include abstraction, mutable data structures, methods, inheritance, polymorphism, recursion, program efficiency, testing and debugging.
 
-I have taught this course to both majors and non-majors.  In Fall 2014, I redesigned the course, partly to be a better bridge between the first programming course and the next course students will progress to in second year (Introduction to Systems Programming).  The course begins with C++ and moves to Java.  [Read more about my course design](/learning-design/cs1-cs2/).
+I have taught this course to both majors and non-majors.  In Fall 2014, I redesigned the course, partly to be a better bridge between the first programming course and the next course students will progress to in second year (Introduction to Systems Programming).  The course begins with C++ and moves to Java.  [Read more about my course design](/learning-design/cs2/).
 
 ### Introduction to Systems Programming (Winter 2014)
 

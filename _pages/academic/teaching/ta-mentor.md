@@ -52,8 +52,6 @@ I received the following email from the Dean of Graduate Studies after the depar
 >
 > With best wishes for the coming academic year.
 
-You can see more feedback [here](/academic/teaching/feedback/).
-
 ## TA Mentor Workshops
 
 These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as [TA Mentor](/academic/teaching/ta-mentor/).  (I also held workshops lead by other facilitators, including faculty members.)

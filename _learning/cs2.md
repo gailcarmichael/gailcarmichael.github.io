@@ -1,86 +1,22 @@
 ---
-title: "Introduction to Computer Science I and II"
-permalink: /learning-design/cs1-cs2/
+title: "Introduction to Computer Science II"
+permalink: /learning-design/cs2/
 layout: case-study
 category: courses
 list_page: false
-order: 3
+order: 4
 featured: false
-summary: "Design of the first two programming courses for computer science majors, including calendar descriptions, goals and structure."
+summary: "Design of the second programming course for computer science majors, including its calendar description, learning objectives, and topics."
 redirect_from:
-  - /node/35/
   - /node/91/
-  - /node/94/
-  - /teaching/coursedesign/
-  - /teaching/coursedesign/cs1/
   - /teaching/coursedesign/cs2/
 section: learning
-section_order: 13
-nav_title: "CS1 and CS2"
+section_order: 14
+nav_title: "CS2"
 group: "Academic courses and programs"
 generated: true
-source_nodes: [35, 94, 91]
+source_nodes: [91]
 ---
-Related course and workshop designs: [Introduction to Computational Thinking](/learning-design/intro-computational-thinking/), [Learning to Program With Python](/learning-design/learn-python/), [One-Day Programming Workshops Using Processing](/learning-design/processing-workshops/), and [the mini-course](/learning-design/mini-course/).
-
-## CS1
-
-Our CS1 course has the following calendar description:
-
-> A first course in programming \[for B.C.S. students\] emphasizing problem solving and computational thinking. Topics include pseudocode, variables, conditionals, iteration, arrays, objects, functions, sorting, searching, and simulation.
-
-When teaching the major and non-major section of this course, I use [Processing](http://processing.org/).  My approach is inspired by previous offerings, but reorganized according to two principles: first, that it is better to introduce the minimum number of concepts at one time so students can become used to each one before complexity is increased; and second, that it is better to introduce concepts in the context of an interesting problem instead of as a sequential laundry list of things to know.   Processing is very well suited to these principles because it is possible to make interesting and even complex programs knowing only a few concepts.  For example, students can create Pong in their fourth week, knowing only variables, functions, and if statements.
-
-### Learning Objectives
-
-By the end of the course, the successful student will be able to:
-
-- Understand what computer science and computational thinking is.
-- Learn how to use Processing to create visual programs of varying types.
-- Explain these basic concepts of programming to somebody who has never programmed before:
-  - instruction sequencing
-  - data types (integer and floating point numbers, Strings, etc)
-  - variable declaration, assignment, and usage
-  - functions
-  - Booleans and if statements
-  - loops (for and while)
-  - nesting
-  - arrays (one and two dimensional)
-  - objects as mutable data structures
-- Solve basic programming problems by working with:
-  - searching and sorting algorithms
-  - shared data
-  - recursion
-- Develop good programming practices in the areas of:
-  - breaking a problem down into smaller pieces
-  - run-time efficiency
-  - testing
-  - debugging
-  - code reuse
-- Learn to approach programming problems with the following values:
-  - a desire to experiment
-  - the confidence to make mistakes and try again
-  - the instinct to consult documentation and seek solutions yourself before asking for help
-
-### Topics
-
-For each topic after the introduction, I demonstrate the Processing example we will work toward.  We write code to create the final product together (with some code provided ahead of time), learning new concepts as they are needed.
-
-- Introduction: computer science and computational thinking
-- Drawing Pictures With Processing: data and variables
-- Interactive Painting: functions, switch statement
-- Jukebox: Booleans, conditionals
-- Sheep AI: while loops, arrays
-- Foreign Student Visualization: parallel arrays, Strings, algorithms, objects, recursion
-- Set Cover Problem: for loops, object references, object copying, shared data
-- Image Processing (bonus topic)
-
-#### Notes and Code
-
-The most recent version of notes and code [can be found on GitHub](https://github.com/gailcarmichael/course-designs/tree/master/CS1).  Only the most important code examples are included (not small examples illustrating concepts).
-
-## CS2
-
 Our CS2 course has the following calendar description:
 
 > A second course in programming emphasizing problem solving and computational thinking in an object-oriented language. Topics include abstraction, mutable data structures, methods, inheritance, polymorphism, recursion, program efficiency, testing and debugging.
@@ -97,7 +33,7 @@ The objective of the course is to have students become proficient in Java, so th
 
 We have had enough success with this design to continue it with larger groups of students in Winter 2015.  Next fall's cohort of systems programming students will give us a clearer picture of whether the design has been better preparing them for what comes next.
 
-#### Learning Objectives
+### Learning Objectives
 
 By the end of the course, the successful student will be able to:
 
@@ -126,7 +62,7 @@ By the end of the course, the successful student will be able to:
 - understand the difference between passing by value versus passing by reference
 - problem solve with a recursive approach, and understand the correspondence between recursively defined data and recursion schemes
 
-#### Topics
+### Topics
 
 Some of the course is based on the progression of Think Like a Programmer, and some on a more traditional Java OOP course.
 
@@ -158,6 +94,8 @@ Some of the course is based on the progression of Think Like a Programmer, and s
   - Model-View-Controller
 - Solving Problems With Recursion
 
-#### Notes and Code
+### Notes and Code
 
 The most recent version of notes and code [can be found on GitHub](http://github.com/gailcarmichael/course-designs/tree/master/CS2).  Please note that I did not include code examples based on those found in Think Like a Programmer.
+
+See also [Introduction to Computer Science I](/learning-design/cs1/).

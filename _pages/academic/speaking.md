@@ -14,7 +14,7 @@ nav_title: "Speaking"
 generated: true
 source_nodes: [96, 71, 73, 95, 80]
 ---
-I am an enthusiastic and experienced public speaker. If you'd like a talk to get underrepresented groups excited about computing or on computing education, [contact me](/contact/).
+I am an enthusiastic and experienced public speaker. If you'd like a talk to get underrepresented groups excited about computing or on computing education, [contact me](/).
 
 ## Invited Talks
 

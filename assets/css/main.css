@@ -53,6 +53,7 @@ main { padding-bottom: 4rem; min-height: 60vh; }
 
 .site-footer { background: var(--mint-100); color: var(--forest-700); padding: 1.5rem 0; font-size: .9rem; }
 .site-footer p { margin: 0; }
+.site-footer a { color: var(--forest-700); }
 
 .note { background: var(--mint-100); border-left: 4px solid var(--green-600); padding: .6rem 1rem; max-width: var(--measure); }
 .cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; max-width: 64rem; }

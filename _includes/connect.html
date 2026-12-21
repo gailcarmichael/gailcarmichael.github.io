@@ -1,0 +1,1 @@
+{% assign links = site.data.social | where_exp: "l", "l.url != empty" %}{% if links.size > 0 %}{{ include.prefix }}Connect: {% for l in links %}<a href="{{ l.url }}" rel="me">{{ l.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}

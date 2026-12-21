@@ -38,9 +38,10 @@ PAGES = [
  dict(dest="/learning-design/intro-computational-thinking/", kind="work", title="Introduction to Computational Thinking for Arts and Social Science Students", category="courses", order=2,
       parts=[("main","89"),("sec","28","Teaching the course"),
              ("raw","<h2>Earlier versions</h2>\n<ul><li><a href=\"/archive/intro-for-arts-2010/\">Summer 2010 version</a></li>\n<li><a href=\"/archive/intro-for-arts-2011/\">Summer 2011 version</a></li></ul>")]),
- dict(dest="/learning-design/cs1-cs2/", kind="work", title="Introduction to Computer Science I and II", category="courses", order=3,
-      parts=[("main","35"),("sec","94","CS1"),("sec","91","CS2")]),
- dict(dest="/learning-design/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", category="games", order=2,
+ dict(dest="/learning-design/cs1/", kind="work", title="Introduction to Computer Science I", category="courses", order=3, parts=[("main","94"),
+      ("raw",'<p>See also <a href="/learning-design/cs2/">Introduction to Computer Science II</a>.</p>')]),
+ dict(dest="/learning-design/cs2/", kind="work", title="Introduction to Computer Science II", category="courses", order=4, parts=[("main","91"),
+      ("raw",'<p>See also <a href="/learning-design/cs1/">Introduction to Computer Science I</a>.</p>')]), dict(dest="/learning-design/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", category="games", order=2,
       parts=[("main","75"),("sec","82","Version 2")]),
  # ---- Technical Experience (overview page /technical-experience/ is hand-written)
  dict(dest="/technical-experience/industry/", kind="page", title="Industry Experience", section="technical", sec_order=2, nav="Industry experience",
@@ -72,8 +73,6 @@ PAGES = [
  dict(dest="/academic/teaching/ta/", kind="page", title=None, section="teaching", sec_order=3, nav="Teaching assistant", parts=[("main","23")]),
  dict(dest="/academic/teaching/ta-mentor/", kind="page", title=None, section="teaching", sec_order=4, nav="TA mentor",
       parts=[("main","24"),("tail","34","<h2>TA Mentor Workshops</h2>",0)]),
- dict(dest="/academic/teaching/feedback/", kind="page", title=None, section="teaching", sec_order=5, nav="Feedback",
-      parts=[("slice","42","<h2>Teaching: Courses</h2>",None,False,0)]),
  # ---- Learning Design Portfolio: philosophy and outreach feedback (moved from the teaching section)
  dict(dest="/learning-design/philosophy/", kind="page", title=None, section="learning", sec_order=2, nav="Teaching philosophy", parts=[("main","39")]),
  dict(dest="/learning-design/feedback/", kind="page", title="Outreach Feedback", section="learning", sec_order=45, nav="Outreach feedback", group="Outreach and workshops", no_redirects=True,
@@ -99,18 +98,18 @@ SUMMARY_OVERRIDE = {
  "/learning-design/learn-python/": "A two-part beginner course on programming with Python, first offered through Girl Develop It Ottawa in June 2014.",
  "/learning-design/outreach-workshops/": "The workshops I have designed and delivered through Shopify, CU-WISE and other opportunities.",
  "/learning-design/intro-computational-thinking/": "An introductory computational thinking course for arts and social science students, as it evolved from 2010 to 2014.",
- "/learning-design/cs1-cs2/": "Design of the first two programming courses for computer science majors, including calendar descriptions, goals and structure.",
+ "/learning-design/cs1/": "Design of the first programming course for computer science majors, including its calendar description, learning objectives, and topics.",
+ "/learning-design/cs2/": "Design of the second programming course for computer science majors, including its calendar description, learning objectives, and topics.",
  "/learning-design/cu-there/": "A QR-code enabled journey that helps people learn Carleton University's buildings and services.",
 }
 # Per-node edits applied to the source HTML before conversion
 BODY_EDITS = {
  "51": [("replace", "Work section's", "Technical Experience section's")],
  "44": [("replace", "Work section's", "Technical Experience section's")],
- # CS1 and CS2: the old "In this section" sibling list linked to itself; replace it with related designs
- "35": [("re_sub", r'(?s)<p>In this section:</p>\s*<ul>.*?</ul>',
-         '<p>Related course and workshop designs: <a href="/teaching/coursedesign/introforarts">Introduction to Computational Thinking</a>, <a href="/teaching/coursedesign/learnpython">Learning to Program With Python</a>, '
-         '<a href="/teaching/coursedesign/processing">One-Day Programming Workshops Using Processing</a>, and <a href="/teaching/coursedesign/mini-course">the mini-course</a>.</p>')],
  # Girl Develop It: keep the workshops, drop the chapter-leader role history
+ # sentences pointing at the retired course Feedback page
+ "24": [("re_sub", r'(?s)<p>\s*You can see more feedback <a[^>]*>here</a>\.?\s*</p>|You can see more feedback <a[^>]*>here</a>\.', "")],
+ "60": [("re_sub", r'<p>Please see the <a[^>]*>Feedback page</a> for general commentary[^<]*</p>', "")],
  "62": [("re_sub", r'(?s)\A<p>I am the chapter lead.*?(?=<h2>Intro to Scratch)',
          '<p>I designed and taught workshops for the Ottawa chapter of <a href="http://girldevelopit.com/">Girl Develop It</a>, which offers programming classes for women.</p>\n\n')],
  "4": [("re_sub", r'\s*<li><a href="/extracurricular/gdiottawa">Girl Develop It! Ottawa</a>[^<]*</li>', "")],
@@ -219,7 +218,7 @@ def body_of(n):
         elif op[0]=="regroup_media": h = regroup_media(h)
     return h
 # nodes that redirect somewhere without being rendered
-EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/industry/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
+EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/industry/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "35": "/learning-design/", "42": "/academic/teaching/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
 
 # ----------------------------------------------------------------- url maps
@@ -239,7 +238,7 @@ assert not missing, f"nodes without destination: {missing}"
 node_dest["27"] = "/academic/teaching/"; node_dest["14"] = "/technical-experience/"
 alias_dest = {"/"+a: node_dest[n] for n,a in alias.items() if n in node_dest}
 alias_dest["/"] = "/"
-alias_dest["/contact"] = "/contact/"
+alias_dest["/contact"] = "/"
 alias_dest["/about"] = "/"
 
 def real_paths():
@@ -252,7 +251,7 @@ def real_paths():
             s.add(rel); s.add(rel+"/")
     return s
 REAL = real_paths()
-NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/contact/","/","/archive/","/learning-design/dev-degree/","/technical-experience/","/academic/teaching/","/education-experience/","/education-experience/work-history/","/education-experience/skills/"}
+NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/","/archive/","/learning-design/dev-degree/","/technical-experience/","/academic/teaching/","/education-experience/","/education-experience/work-history/","/education-experience/skills/"}
 
 unresolved = []
 def norm(path):
@@ -312,7 +311,7 @@ def yml(s): return '"' + s.replace("\\","\\\\").replace('"','\\"') + '"'
 def datestr(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"])).strftime("%B %-d, %Y")
 def dateiso(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"])).strftime("%Y-%m-%d")
 
-WORK_NAV = {"/learning-design/intro-computational-thinking/": "Computational thinking course", "/learning-design/cs1-cs2/": "CS1 and CS2",
+WORK_NAV = {"/learning-design/intro-computational-thinking/": "Computational thinking course", "/learning-design/cs1/": "CS1", "/learning-design/cs2/": "CS2",
             "/learning-design/grams-house/": "Gram's House", "/learning-design/cu-there/": "CU There", "/learning-design/mini-course/": "Mini-course",
             "/learning-design/processing-workshops/": "Processing workshops", "/learning-design/learn-python/": "Learn to program with Python",
             "/learning-design/outreach-workshops/": "Outreach workshops"}

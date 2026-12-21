@@ -5,7 +5,7 @@ section: teaching
 section_order: 1
 nav_title: "Overview"
 ---
-This section is my university teaching record: the courses I taught, the teaching assistant and mentor positions I held, and the feedback I received. For my broader teaching and learning design work, including roles outside the university, see [Education Experience](/education-experience/). My approach is described in my [teaching philosophy](/learning-design/philosophy/).
+This section is my university teaching record: the courses I taught and the teaching assistant and mentor positions I held. For my broader teaching and learning design work, including roles outside the university, see [Education Experience](/education-experience/). My approach is described in my [teaching philosophy](/learning-design/philosophy/).
 
 ## Teaching assignments
 
@@ -24,7 +24,4 @@ In addition to formal teaching assignments, I led many outreach activities, desc
 
 - [Outreach workshops](/learning-design/outreach-workshops/)
 - [Let's Talk Science](/academic/community/lets-talk-science/)
-
-## Feedback
-
-[Feedback from students](/academic/teaching/feedback/) is collected here. [Feedback from outreach participants](/learning-design/feedback/) is in the portfolio.
+- [Feedback from outreach participants](/learning-design/feedback/)

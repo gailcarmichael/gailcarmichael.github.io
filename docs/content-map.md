@@ -168,3 +168,11 @@ Static files that stay at their URLs: /gocodegirl/  /processing/  /mini-course/ 
 - **Academic → Teaching** now covers the university record only: Overview (rewritten around Carleton assignments), Faculty Instructor, Teaching Assistant, TA Mentor, and Feedback (courses and general sections).
 - **Certifications** were retired to `unpublished/certifications/`. `unpublished/README.md` indexes everything unpublished, with how to restore each item.
 - Nodes 2 and 27 (Teaching, Teaching Assignments) no longer render; their old URLs redirect to `/academic/teaching/`. Node 42 (Feedback) is split across two pages by section.
+
+## Revisions after the fifth review
+
+- **About** and **Contact** pages dropped. Old `/about` and `/contact` redirect to the home page. Connect links (GitHub now, LinkedIn once its URL is added to `_data/social.yml`) appear in the footer on every page.
+- The "On this page" outline was removed from the rail; only section links remain.
+- Course Feedback (Academic → Teaching) was archived to `unpublished/feedback/`; the Outreach Feedback page stays in the Learning Design Portfolio.
+- CS1 and CS2 are now separate case studies (`/learning-design/cs1/`, `/learning-design/cs2/`).
+- Girl Develop It chapter-leader history was removed; the workshops themselves stay in Outreach Workshops.

@@ -74,8 +74,6 @@ Note that my slides tend to be minimal, supplemented with lots of classroom acti
 
 ### Feedback
 
-Please see the [Feedback page](/academic/teaching/feedback/) for general commentary made by students anonymously about this course.
-
  
 
 ------------------------------------------------------------------------

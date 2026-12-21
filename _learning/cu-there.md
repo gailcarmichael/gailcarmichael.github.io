@@ -33,7 +33,7 @@ If you are a Carleton student who has tried some or all of the app, and would li
 
 ## Support
 
-If you run into issues with the app or find that any of the posters on campus have been removed, please [contact me](/contact/).
+If you run into issues with the app or find that any of the posters on campus have been removed, please [contact me](/).
 
 ## Version 2
 

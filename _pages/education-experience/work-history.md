@@ -10,7 +10,7 @@ My employment history in teaching, learning design, and education programs. The 
 ## Teaching and education roles
 
 June 2022 – present  
-**Senior Staff Technical Enablement Architect** – Splunk / Cisco, Remote (based in Ottawa, ON)
+**Senior Staff Technical Enablement Architect, P&T Enablement and Engagement** – Splunk / Cisco, Remote (based in Ottawa, ON)
 
 January 2019 – May 2022  
 **Senior Technical Educator, R&D Learning and Development** – Shopify, Ottawa, ON
