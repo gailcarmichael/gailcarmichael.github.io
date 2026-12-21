@@ -35,5 +35,4 @@ All of these were at the [School of Computer Science](http://www.scs.carleton.ca
 <ul class="cards">
   <li><a href="/education-experience/"><strong>Education Experience</strong></a><br>My roles in teaching, learning design, and education programs.</li>
   <li><a href="/learning-design/"><strong>Learning Design Portfolio</strong></a><br>Courses, games, and outreach programs I have designed and taught, with <a href="/learning-design/feedback/">feedback from outreach participants</a>.</li>
-  <li><a href="/academic/service/lets-talk-science/"><strong>Let's Talk Science</strong></a><br>Classroom outreach I did as a volunteer presenter, 2008–2011.</li>
 </ul>
