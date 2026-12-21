@@ -25,7 +25,7 @@ source_nodes: [34, 62, 63, 79]
 
 #### Girls and Women
 
-Following are some of the workshops I have designed and delivered through Shopify, [CU-WISE](/academic/community/cuwise/) and other independent opportunities. (This list does not include the mini-course [mentioned here](/learning-design/mini-course/).)
+Following are some of the workshops I have designed and delivered through Shopify, [CU-WISE](/academic/service/cuwise/) and other independent opportunities. (This list does not include the mini-course [mentioned here](/learning-design/mini-course/).)
 
 - [Anita Borg Birthday Celebration](https://github.com/gailcarmichael/course-designs/tree/master/anitaborg-birthday-processing) - via Shopify and Google (February 2016)
 - Go Code Girl - for Carleton University's School of Computer Science and University of Ottawa Faculty of Engineering (March 2015)
@@ -61,7 +61,7 @@ Following are some of the workshops I have designed and delivered through Shopif
 
 ## Let's Talk Science Activities
 
-These Let's Talk Science activities were prepared and delivered by me while I volunteered for the partnership program.  Details on these workshops as well as an article I prepared for an Aboriginal youth newsletter can be found on the extra-curricular page detailing my [volunteer time with LTS](/academic/community/lets-talk-science/).
+These Let's Talk Science activities were prepared and delivered by me while I volunteered for the partnership program.  Details on these workshops as well as an article I prepared for an Aboriginal youth newsletter can be found on the extra-curricular page detailing my [volunteer time with LTS](/academic/service/lets-talk-science/).
 
 - Computer science outreach workshops for LTS are listed above
 - Physics: Mirrors and Lenses (November 2009)

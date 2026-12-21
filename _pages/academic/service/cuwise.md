@@ -1,10 +1,10 @@
 ---
 title: "Carleton University Women in Science and Engineering"
-permalink: /academic/community/cuwise/
+permalink: /academic/service/cuwise/
 redirect_from:
   - /extracurricular/cuwise/
   - /node/30/
-section: community
+section: service
 section_order: 2
 nav_title: "CU-WISE"
 generated: true

@@ -1,10 +1,10 @@
 ---
 title: "Carleton Computer Science Society"
-permalink: /academic/community/ccss/
+permalink: /academic/service/ccss/
 redirect_from:
   - /extracurricular/ccss/
   - /node/32/
-section: community
+section: service
 section_order: 3
 nav_title: "Computer Science Society"
 generated: true

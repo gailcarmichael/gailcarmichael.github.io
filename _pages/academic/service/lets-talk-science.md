@@ -1,10 +1,10 @@
 ---
 title: "Let's Talk Science"
-permalink: /academic/community/lets-talk-science/
+permalink: /academic/service/lets-talk-science/
 redirect_from:
   - /extracurricular/lts/
   - /node/31/
-section: community
+section: service
 section_order: 4
 nav_title: "Let's Talk Science"
 generated: true

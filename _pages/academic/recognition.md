@@ -65,3 +65,10 @@ source_nodes: [8, 43, 49, 53, 54, 58, 65, 66, 67, 84, 87, 98, 99]
 
 - Undergraduate Senate Medal for Outstanding Academic Achievement (2007)
 - Governor General Bronze Academic Medal (2002)
+
+## Competitions
+
+- [Great Canadian Appathon](http://www.greatcanadianappathon.com/): 48 hour mobile game development competition, Top 15 (2011)
+- [Microsoft Imagine Cup](http://imaginecup.com/): Game Design (2011)
+- Computer Science Games (2007)
+- ACM Programming Contest (2006)

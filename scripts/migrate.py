@@ -82,10 +82,10 @@ PAGES = [
       parts=[("main","8"),("absorbed",["43","49","53","54","58","65","66","67","84","87","98","99"])]),
  dict(dest="/academic/recognition/media/", kind="page", title=None, section="recognition", sec_order=2, nav="Media attention", parts=[("main","25")]),
  # ---- Academic: community
- dict(dest="/academic/community/", kind="page", title="Community Involvement", section="community", sec_order=1, nav="Overview", parts=[("main","4")]),
- dict(dest="/academic/community/cuwise/", kind="page", title=None, section="community", sec_order=2, nav="CU-WISE", parts=[("main","30")]),
- dict(dest="/academic/community/ccss/", kind="page", title=None, section="community", sec_order=3, nav="Computer Science Society", parts=[("main","32")]),
- dict(dest="/academic/community/lets-talk-science/", kind="page", title=None, section="community", sec_order=4, nav="Let's Talk Science", parts=[("main","31")]),
+ dict(dest="/academic/service/", kind="page", title="Service and Leadership", section="service", sec_order=1, nav="Overview", parts=[("main","4")]),
+ dict(dest="/academic/service/cuwise/", kind="page", title=None, section="service", sec_order=2, nav="CU-WISE", parts=[("main","30")]),
+ dict(dest="/academic/service/ccss/", kind="page", title=None, section="service", sec_order=3, nav="Computer Science Society", parts=[("main","32")]),
+ dict(dest="/academic/service/lets-talk-science/", kind="page", title=None, section="service", sec_order=4, nav="Let's Talk Science", parts=[("main","31")]),
  dict(dest="/creative/", kind="page", title="Creative", parts=[("main","10"),("absorbed",["38","59"])]),
  # ---- Archive
  dict(dest="/archive/intro-for-arts-2010/", kind="page", title=None, parts=[("main","40")]),
@@ -112,7 +112,14 @@ BODY_EDITS = {
  "60": [("re_sub", r'<p>Please see the <a[^>]*>Feedback page</a> for general commentary[^<]*</p>', "")],
  "62": [("re_sub", r'(?s)\A<p>I am the chapter lead.*?(?=<h2>Intro to Scratch)',
          '<p>I designed and taught workshops for the Ottawa chapter of <a href="http://girldevelopit.com/">Girl Develop It</a>, which offers programming classes for women.</p>\n\n')],
- "4": [("re_sub", r'\s*<li><a href="/extracurricular/gdiottawa">Girl Develop It! Ottawa</a>[^<]*</li>', "")],
+ "4": [("re_sub", r'\s*<li><a href="/extracurricular/gdiottawa">Girl Develop It! Ottawa</a>[^<]*</li>', ""),
+       ("re_sub", r'\s*<li><a href="http://ngphotoclub.ca">[^<]*</a>[^<]*</li>', ""),
+       ("re_sub", r'\s*<li><a href="http://sprott[^"]*">Mindtrust[^<]*</a>[^<]*</li>', ""),
+       ("re_sub", r'\s*<li><a href="https://womenandtechcu[^"]*">[^<]*</a>[^<]*</li>', ""),
+       ("re_sub", r'\s*<li><a href="http://www.cusec.net/">[^<]*</a>[^<]*</li>', ""),
+       ("re_sub", r'\s*<li><a href="http://cuwise.blogspot.ca/2008/11[^"]*">[^<]*</a>[^<]*</li>', ""),
+       ("re_sub", r'<p>\s*Some of the links below[^<]*</p>', "<p>Service, volunteering, and leadership roles from my student years onward. Talks are on the <a href=\"/academic/speaking/\">Speaking</a> page, and competitions are under <a href=\"/academic/recognition/\">Recognition</a>.</p>"),
+       ("cut_from_re", r"<h2>\s*Technical and Entrepreneurship Competitions")],
  # Technical Experience: industry page intro, typo, in-page links to the Corel and Ross Video sections
  "14": [("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
          "<p>Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.</p>"),
@@ -140,7 +147,8 @@ BODY_EDITS = {
  "57": [("re_sub", r'\s*<a href="http://gailcarmichael\.com/processing/learngraphics2?/">[^<]*</a>\.?', ""),
         ("prepend", "<p><em>Note: the online demos of these applets are currently unavailable, because Java applets no longer run in modern browsers.</em></p>\n")],
  # Awards: fold in items that only existed as news stories (43, 49, 54, 65)
- "8": [("replace", "<li>Celebrate HER Honoree (2012)</li>",
+ "8": [("re_sub", r"\Z", "\n<h2>Competitions</h2>\n<ul>\n<li><a href=\"http://www.greatcanadianappathon.com/\">Great Canadian Appathon</a>: 48 hour mobile game development competition, Top 15 (2011)</li>\n<li><a href=\"http://imaginecup.com/\">Microsoft Imagine Cup</a>: Game Design (2011)</li>\n<li>Computer Science Games (2007)</li>\n<li>ACM Programming Contest (2006)</li>\n</ul>\n"),
+       ("replace", "<li>Celebrate HER Honoree (2012)</li>",
         "<li>Celebrate HER Honoree (2012)</li>\n\t<li>Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science (<a href=\"http://nicolchallenge.ca/final-results/\">finalists</a>, <a href=\"http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html\">my blog post</a>)</li>\n"
         "\t<li>Invited to join the <a href=\"http://anitaborg.org/about/who-we-are/\">Anita Borg Institute for Women in Technology Board of Advisors</a> (2010)</li>\n"
         "\t<li>Official guest blogger for the <a href=\"http://cacm.acm.org/blogs/blog-cacm\">Communications of the ACM blog</a> at the <a href=\"http://www.gracehopper.org\">Grace Hopper Celebration of Women in Computing</a> (2010). Articles: "
