@@ -29,7 +29,7 @@ PAGES = [
       parts=[("main","50"),("absorbed",["52","55","88"])]),
  dict(dest="/learning-design/mini-course/", kind="work", title="Computer Science and Games: Just for Girls!", category="outreach", order=1, featured=True,
       parts=[("main","41"),("sec","29","Teaching the mini-course")]),
- dict(dest="/learning-design/processing-workshops/", kind="work", title="One-Day Programming Workshops Using Processing", category="outreach", order=2, featured=True,
+ dict(dest="/learning-design/processing-workshops/", kind="work", title="One-Day Programming Workshops Using Processing", category="outreach", order=2,
       parts=[("main","78"),("sec","70","Workshop materials")]),
  dict(dest="/learning-design/learn-python/", kind="work", title="Learn to Program With Python", category="outreach", order=3,
       parts=[("main","86"),("sec","85","Lesson materials")]),

@@ -64,3 +64,13 @@ main { padding-bottom: 4rem; min-height: 60vh; }
 .prose table { border-collapse: collapse; }
 .prose td, .prose th { border: 1px solid var(--sage-300); padding: .3rem .6rem; text-align: left; vertical-align: top; }
 .prose blockquote { border-left: 4px solid var(--sage-300); margin-left: 0; padding-left: 1rem; color: var(--muted); }
+
+.overview { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; margin: 1rem 0 3rem; }
+.panel { border-top: 4px solid var(--green-600); padding-top: .6rem; }
+.panel h2 { margin: 0 0 .4rem; font-size: 1.5rem; }
+.panel h2 a { color: var(--forest-900); text-decoration: none; }
+.panel h2 a:hover { color: var(--green-600); }
+.panel p { margin: 0 0 .6rem; color: var(--muted); }
+.panel ul { margin: 0; padding-left: 1.1rem; }
+.featured { margin-bottom: 2rem; }
+.featured h2 { margin-top: 0; }

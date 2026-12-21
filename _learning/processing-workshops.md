@@ -5,7 +5,7 @@ layout: case-study
 category: outreach
 list_page: false
 order: 2
-featured: true
+featured: false
 summary: "One-day workshops that teach beginners programming concepts through interactive art with Processing."
 redirect_from:
   - /node/70/

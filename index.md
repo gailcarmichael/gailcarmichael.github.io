@@ -5,11 +5,39 @@ title: Home
 <section class="hero">
   <h1>Designing learning that helps people build technical skills.</h1>
   <p>I design technical enablement and learning programs, and I come from a computer science education research background.</p>
-  <p><a class="btn" href="/learning-design/">Explore my learning design work</a></p>
+</section>
+
+<section class="overview" aria-label="Site overview">
+  <div class="panel">
+    <h2><a href="/learning-design/">Learning Design</a></h2>
+    <p>Courses, educational games and outreach programs I have designed and taught.</p>
+    <ul>
+      <li><a href="/learning-design/#academic-courses-and-programs">Courses and programs</a></li>
+      <li><a href="/learning-design/#educational-games">Educational games</a></li>
+      <li><a href="/learning-design/#outreach-and-workshops">Outreach and workshops</a></li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2><a href="/experience/">Experience</a></h2>
+    <p>My industry background in software development, with skills and earlier technical projects.</p>
+    <ul>
+      <li><a href="/experience/">Employment and skills</a></li>
+      <li><a href="/experience/projects/">Selected projects</a></li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2><a href="/academic/">Academic</a></h2>
+    <p>The research, publications and teaching behind my approach to learning.</p>
+    <ul>
+      <li><a href="/academic/research/">Research</a></li>
+      <li><a href="/academic/publications/">Publications and talks</a></li>
+      <li><a href="/academic/teaching/">Teaching</a></li>
+    </ul>
+  </div>
 </section>
 
 <section class="featured">
-  <h2>Selected learning design work</h2>
+  <h2>Featured projects</h2>
   <ul class="cards">
     {% assign featured = site.learning | where: "featured", true | sort: "order" %}
     {% for item in featured %}
