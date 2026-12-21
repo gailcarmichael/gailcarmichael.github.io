@@ -29,7 +29,7 @@ title: Home
     <h2><a href="/technical-experience/">Technical Experience</a></h2>
     <p>My industry background in software development, with skills and earlier technical projects.</p>
     <ul>
-      <li><a href="/technical-experience/industry/">Industry experience</a></li>
+      <li><a href="/technical-experience/work-history/">Work history</a></li>
       <li><a href="/technical-experience/skills/">Technical skills</a></li>
       <li><a href="/technical-experience/projects/">Selected projects</a></li>
     </ul>

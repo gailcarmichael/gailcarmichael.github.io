@@ -5,7 +5,11 @@ section: education
 section_order: 1
 nav_title: "Overview"
 ---
+<p class="note">My software development background is under <a href="/technical-experience/">Technical Experience</a>.</p>
+
 My work in teaching, learning design, and education programs spans corporate enablement, program management, university instruction, and community outreach. Since 2016 my roles have all been in this area, building on years of teaching and research in computer science education.
+
+I design backward from learning goals and assessment, and I favor active learning, inclusive classrooms, and research-based practice. My [teaching philosophy](/learning-design/philosophy/) explains these ideas.
 
 ## Selected roles
 
@@ -24,13 +28,20 @@ My work in teaching, learning design, and education programs spans corporate ena
 
 [See all education skills](/education-experience/skills/).
 
-## How I teach and design
+## Selected projects
 
-I design backward from learning goals and assessment, and I favor active learning, inclusive classrooms, and research-based practice. My [teaching philosophy](/learning-design/philosophy/) explains these ideas, and the [Learning Design Portfolio](/learning-design/) shows them in practice.
+<ul class="cards">
+{% assign featured = site.learning | where: "featured", true | sort: "order" %}
+{% for item in featured %}
+  <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
+{% endfor %}
+</ul>
+
+[See the full Learning Design Portfolio](/learning-design/).
 
 ## See also
 
 <ul class="cards">
-  <li><a href="/learning-design/"><strong>Learning Design Portfolio</strong></a><br>Case studies of the courses, games, and outreach programs I have designed and taught.</li>
+  <li><a href="/technical-experience/"><strong>Technical Experience</strong></a><br>My software development background, skills, and projects.</li>
   <li><a href="/academic/teaching/"><strong>University Teaching Record</strong></a><br>My assignments and courses as a teaching assistant, mentor, and faculty instructor.</li>
 </ul>

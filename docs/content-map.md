@@ -176,3 +176,9 @@ Static files that stay at their URLs: /gocodegirl/  /processing/  /mini-course/ 
 - Course Feedback (Academic → Teaching) was archived to `unpublished/feedback/`; the Outreach Feedback page stays in the Learning Design Portfolio.
 - CS1 and CS2 are now separate case studies (`/learning-design/cs1/`, `/learning-design/cs2/`).
 - Girl Develop It chapter-leader history was removed; the workshops themselves stay in Outreach Workshops.
+
+## Revisions after the sixth review
+
+- Technical Experience's **Industry Experience** was renamed **Work History** (`/technical-experience/work-history/`), so both experience sections have the same sub-pages: Work History and Skills (Technical Skills, Education Skills), plus Selected Projects on the Technical overview and the Learning Design Portfolio for Education.
+- Both overviews share one layout: intro, Selected roles, skills at a glance, Selected projects (tiles), See also. Education's project tiles are the featured portfolio case studies.
+- Education Skills uses the Technical Skills format (bold name, one line, links to evidence).

@@ -7,29 +7,30 @@ nav_title: "Education skills"
 ---
 ## Learning design and curriculum
 
-- Designing technical courses, workshops, and programs using backward course design, from learning goals through assessment to materials and activities
-- Building curriculum for different audiences: university students, grade 6–12 students, new programmers, and working professionals
-- Educational game design and prototyping
+**Backward course design** Designing courses, workshops, and programs from learning goals through assessment to materials and activities. See [CS1](/learning-design/cs1/), [CS2](/learning-design/cs2/), and the [computational thinking course](/learning-design/intro-computational-thinking/).
+
+**Curriculum for varied audiences** University students, grade 6–12 students, new programmers, and working professionals. See the [mini-course](/learning-design/mini-course/), [Python course](/learning-design/learn-python/), [Processing workshops](/learning-design/processing-workshops/), and [Dev Degree](/learning-design/dev-degree/).
+
+**Educational game design and prototyping** Games that teach through story and puzzles. See [Gram's House](/learning-design/grams-house/) and [CU There](/learning-design/cu-there/).
 
 ## Technical enablement and programs
 
-- Teaching programming and computer science concepts
-- Running and managing education programs, including Dev Degree and computing education at Shopify, and enablement at Splunk / Cisco
-- Training and mentoring instructors
+**Teaching programming and computer science** Introductory programming and computational thinking for majors, non-majors, and outreach audiences. See [CS1](/learning-design/cs1/), [CS2](/learning-design/cs2/), and the [Processing workshops](/learning-design/processing-workshops/).
+
+**Running education programs** Dev Degree and computing education at Shopify, and enablement at Splunk / Cisco. See [Dev Degree](/learning-design/dev-degree/) and [work history](/education-experience/work-history/).
+
+**Training and mentoring instructors** Workshops and support for teaching assistants. See the [TA mentor role](/academic/teaching/ta-mentor/).
 
 ## Delivery and facilitation
 
-- Active learning and hands-on workshop facilitation
-- Inclusive teaching practice and outreach to underrepresented groups
-- Building communities of learners and instructors
+**Active learning and hands-on facilitation** Workshops and lectures built around doing. See my [teaching philosophy](/learning-design/philosophy/).
+
+**Inclusive teaching and outreach** Programs for underrepresented groups in computing. See the [mini-course](/learning-design/mini-course/), [outreach workshops](/learning-design/outreach-workshops/), and [CU-WISE](/academic/community/cuwise/).
+
+**Building communities** Communities of learners and instructors. See [community involvement](/academic/community/).
 
 ## Evidence and improvement
 
-- Collecting participant feedback and revising courses from it
-- Research-based practice: computer science education research, publications, and speaking
+**Collecting feedback and iterating** Gathering participant feedback and revising courses from it. See the [outreach feedback](/learning-design/feedback/).
 
-## See also
-
-- [Teaching philosophy](/learning-design/philosophy/)
-- [Learning Design Portfolio](/learning-design/)
-- [Participant feedback](/learning-design/feedback/)
+**Research-based practice** Computer science education research, publications, and speaking. See [research](/academic/research/), [publications](/academic/publications/), and [speaking](/academic/speaking/).

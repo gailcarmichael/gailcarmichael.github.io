@@ -9,7 +9,7 @@ nav_title: "Overview"
 
 I have worked as a software developer in industry and in open source, on everything from embedded video software and graphics tools to web and mobile applications. My teaching and [research](/academic/research/) added further technical depth, including computer vision, game and graphics programming, and course instruction in several languages.
 
-## Work history at a glance
+## Selected roles
 
 - **Software Developer**, Shopify (2015–2016): Merchant Analytics team.
 - **Mobile Web Developer**, Heritage Passages Live Virtual Museum, Carleton University (2011).
@@ -17,7 +17,7 @@ I have worked as a software developer in industry and in open source, on everyth
 - **Software Developer (co-op)**, Corel Corporation (2005–2006): the text engine of CorelDRAW, in C++.
 - **Software Developer (co-op)**, Ross Video (2004–2006): embedded C on Linux for live video production switchers, including a chroma keyer.
 
-[Read the full work history](/technical-experience/industry/).
+[Read the full work history](/technical-experience/work-history/).
 
 ## Technical skills at a glance
 
@@ -34,4 +34,13 @@ I have worked as a software developer in industry and in open source, on everyth
   <li><a href="/technical-experience/projects/streetsom/"><strong>Street Selection Using Self-Organizing Maps</strong></a><br>A Java demo that uses self-organizing maps to choose which streets to show on a map.</li>
   <li><a href="/technical-experience/projects/eps/"><strong>Electronic Poker System</strong></a><br>A client/server Texas Hold'em system for up to seven players on handheld devices, built from Rational Rose RT models.</li>
   <li><a href="/technical-experience/projects/bms/"><strong>Bookstore Management System</strong></a><br>User and task analysis, and a click-through prototype, for an independent bookstore.</li>
+</ul>
+
+[See all selected projects](/technical-experience/projects/).
+
+## See also
+
+<ul class="cards">
+  <li><a href="/education-experience/"><strong>Education Experience</strong></a><br>My roles in teaching, learning design, and education programs.</li>
+  <li><a href="/academic/research/"><strong>Research</strong></a><br>Academic projects in computer vision, graphics, games, and computer science education.</li>
 </ul>

@@ -1,6 +1,6 @@
 ---
-title: "Industry Experience"
-permalink: /technical-experience/industry/
+title: "Work History"
+permalink: /technical-experience/work-history/
 redirect_from:
   - /node/21/
   - /node/22/
@@ -9,7 +9,7 @@ redirect_from:
   - /work/employment/rossvideo/
 section: technical
 section_order: 2
-nav_title: "Industry experience"
+nav_title: "Work history"
 generated: true
 source_nodes: [14, 21, 22, 97]
 ---

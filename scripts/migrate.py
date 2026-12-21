@@ -44,7 +44,7 @@ PAGES = [
       ("raw",'<p>See also <a href="/learning-design/cs1/">Introduction to Computer Science I</a>.</p>')]), dict(dest="/learning-design/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", category="games", order=2,
       parts=[("main","75"),("sec","82","Version 2")]),
  # ---- Technical Experience (overview page /technical-experience/ is hand-written)
- dict(dest="/technical-experience/industry/", kind="page", title="Industry Experience", section="technical", sec_order=2, nav="Industry experience",
+ dict(dest="/technical-experience/work-history/", kind="page", title="Work History", section="technical", sec_order=2, nav="Work history",
       parts=[("main","14"),("sec","21",None),("sec","22",None),("absorbed",["97"])]),
  dict(dest="/technical-experience/skills/", kind="page", title="Technical Skills", section="technical", sec_order=3, nav="Technical skills", parts=[("main","16")]),
  dict(dest="/technical-experience/projects/", kind="page", title="Selected Projects", section="technical", sec_order=4, nav="Selected projects", parts=[("main","17")]),
@@ -218,7 +218,7 @@ def body_of(n):
         elif op[0]=="regroup_media": h = regroup_media(h)
     return h
 # nodes that redirect somewhere without being rendered
-EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/industry/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "35": "/learning-design/", "42": "/academic/teaching/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
+EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/work-history/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "35": "/learning-design/", "42": "/academic/teaching/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
 
 # ----------------------------------------------------------------- url maps
