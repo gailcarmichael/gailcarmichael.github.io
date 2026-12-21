@@ -1,0 +1,10 @@
+primary:
+  - { title: Work, url: /work/ }
+  - { title: Skills, url: /work/technical/ }
+  - { title: About, url: /about/ }
+  - { title: Contact, url: /contact/ }
+academic:
+  - { title: Teaching, url: /teaching/ }
+  - { title: Research, url: /research/ }
+  - { title: Speaking, url: /speaking/ }
+  - { title: Awards, url: /awards/ }

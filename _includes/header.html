@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="site-name" href="/">{{ site.title }}</a>
+    <nav aria-label="Main">
+      <ul class="nav nav-primary">
+        {% for item in site.data.navigation.primary %}
+        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+      <ul class="nav nav-academic" aria-label="Academic">
+        <li class="nav-label">Academic</li>
+        {% for item in site.data.navigation.academic %}
+        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
