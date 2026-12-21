@@ -5,7 +5,7 @@ primary:
 academic:
   - { title: Research, url: /academic/research/ }
   - { title: Publications, url: /academic/publications/ }
-  - { title: Speaking, url: /academic/speaking/ }
   - { title: Teaching, url: /academic/teaching/ }
+  - { title: Speaking, url: /academic/speaking/ }
   - { title: Recognition, url: /academic/recognition/ }
   - { title: Community, url: /academic/community/ }

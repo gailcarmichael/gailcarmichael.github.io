@@ -11,7 +11,7 @@ I have worked as a software developer in industry and in open source, on everyth
 
 ## Selected roles
 
-- **Software Developer**, Shopify (2015–2016): Merchant Analytics team.
+- **Software Developer**, Merchant Analytics, Shopify (2015–2016).
 - **Mobile Web Developer**, Heritage Passages Live Virtual Museum, Carleton University (2011).
 - **Google Summer of Code Participant**, Inkscape (2007).
 - **Software Developer (co-op)**, Corel Corporation (2005–2006): the text engine of CorelDRAW, in C++.

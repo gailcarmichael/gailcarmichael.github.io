@@ -39,8 +39,8 @@ title: Home
     <p>The research, publications, and teaching behind my approach to learning.</p>
     <ul>
       <li><a href="/academic/research/">Research</a></li>
-      <li><a href="/academic/publications/">Publications</a> and <a href="/academic/speaking/">speaking</a></li>
-      <li><a href="/academic/teaching/">Teaching</a></li>
+      <li><a href="/academic/publications/">Publications</a></li>
+      <li><a href="/academic/teaching/">Teaching</a> and <a href="/academic/speaking/">speaking</a></li>
     </ul>
   </div>
 </section>

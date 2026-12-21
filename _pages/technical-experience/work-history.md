@@ -20,10 +20,10 @@ It is worth noting that both my [teaching](/academic/teaching/) and [research](/
 ## Software Development Work Experience
 
 July 2015 – December 2016  
-**Software Developer** – [Shopify](http://shopify.ca/), Ottawa, ON
+**Software Developer**, Merchant Analytics – [Shopify](http://shopify.ca/), Ottawa, ON
 
 September 2011 - December 2011  
-**Mobile Web Developer** – Heritage Passages Live Virtual Museum, [Carleton University](http://www.carleton.ca/), Ottawa, ON
+**Mobile Web Developer**, Heritage Passages Live Virtual Museum – [Carleton University](http://www.carleton.ca/), Ottawa, ON
 
 May 2007 - August 2007  
 **Google Summer of Code Participant** – [Google](http://code.google.com/soc/2007/) / [Inkscape](http://inkscape.org/)

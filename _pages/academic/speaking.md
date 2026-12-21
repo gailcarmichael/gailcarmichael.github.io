@@ -14,9 +14,11 @@ nav_title: "Speaking"
 generated: true
 source_nodes: [96, 71, 73, 95, 80]
 ---
-I am an enthusiastic and experienced public speaker. If you'd like a talk to get underrepresented groups excited about computing or on computing education, [contact me](/).
+I am an enthusiastic and experienced public speaker. If you'd like a talk to get underrepresented groups excited about computing or on computing education, connect with me on [LinkedIn](https://www.linkedin.com/in/gailcarmichael/).
 
 ## Invited Talks
+
+**How to Become a Computing Educator — and Why You'll Love It** (invited keynote speaker). [Canadian University Software Engineering Conference (CUSEC)](https://2026.cusec.net/speakers/gail-carmichael), Montreal, January 2026.
 
 **What is computer science?** (invited keynote speaker). Hackergal and Beckwith Virtual Camp, August 2020.
 

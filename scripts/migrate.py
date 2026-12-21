@@ -117,6 +117,8 @@ BODY_EDITS = {
  "14": [("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
          "<p>Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.</p>"),
         ("replace", "Participan</strong>t", "Participant</strong>"),
+        ("re_sub", r"(<strong>Software Developer</strong>)(\s*(?:&ndash;|–|-)\s*<a [^>]*>Shopify</a>)", r"\1, Merchant Analytics\2"),
+        ("re_sub", r"(Mobile Web Developer)\s*(</strong>)\s*(?:&ndash;|–|-)\s*Heritage Passages Live Virtual Museum,", r"\1\2, Heritage Passages Live Virtual Museum &ndash;"),
         ("replace", '<a href="work/employment/rossvideo">[<em>more info</em>]</a>', '<a href="#ross-video">More about my work at Ross Video</a>'),
         ("replace", '<a href="work/employment/corel">[<em>more info</em>]</a>', '<a href="#corel-corporation">More about my work at Corel</a>')],
  # Technical Skills: real headings, drop editor debris
@@ -149,11 +151,14 @@ BODY_EDITS = {
        ("replace", "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>",
         "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>\n\t<li>Nominated for the Outstanding TA Award (2012), for TA work on the third-year 3D graphics game development course</li>")],
  # Research: fold in the PhD proposal story (93); replace the stale 'at left' sentence; Oxford comma in the leave list
- "1": [("replace", "work leave September 2013 - April 2014 and September 2015 - present)", "work leave September 2013 - April 2014, and September 2015 - present)"),
+ "1": [("re_sub", r"Part time student \([^<]*\)", "Part-time student. Began the PhD in September 2009; maternity leave from January to September 2012; work leave from September 2013 to April 2014; officially paused since September 2015"),
        ("replace", "<em>Publications and selected projects can be found at left.</em>",
         "<em>Publications are listed on the <a href=\"/academic/publications/\">Publications</a> page; selected projects are below.</em>"),
        ("replace", "<li>Thesis topic: emergent stories in games</li>",
-        "<li>Thesis topic: emergent stories in games</li>\n\t<li>Passed the thesis proposal requirement on December 15, 2014. My scope narrowed to focus more on the mechanics of arranging story events than on their use in games specifically (<a href=\"http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html\">I wrote about the experience</a>)</li>")],
+        "<li>Thesis topic: emergent stories in games</li>\n\t<li>Passed the thesis proposal requirement on December 15, 2014 (<a href=\"http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html\">I wrote about the experience</a>)</li>")],
+ # Speaking: contact line (no Contact page any more), and the CUSEC 2026 talk
+ "96": [("re_sub", r"<a[^>]*>contact me</a>", "connect with me on <a href=\"https://www.linkedin.com/in/gailcarmichael/\">LinkedIn</a>"),
+        ("re_sub", r"(?s)(<h2[^>]*>Invited Talks</h2>)", "\\1\n<p><strong>How to Become a Computing Educator &mdash; and Why You&#39;ll Love It</strong> (invited keynote speaker). <a href=\"https://2026.cusec.net/speakers/gail-carmichael\">Canadian University Software Engineering Conference (CUSEC)</a>, Montreal, January 2026.</p>")],
  # Nonlinear story: fold in the GitHub story (92)
  "61": [("replace", "<h2>Publications</h2>",
          "<h2>Game prototype</h2>\n\n<p>The current version of my <a href=\"https://github.com/gailcarmichael/goldenfleecegame\">Jason and the Golden Fleece game</a> is publicly available on GitHub. "

@@ -20,12 +20,12 @@ source_nodes: [1, 51, 44, 93, 74]
 
 ### PhD Summary
 
-- Part time student (began PhD September 2009, maternity leave January 2012 - September 2012, work leave September 2013 - April 2014, and September 2015 - present)
+- Part-time student. Began the PhD in September 2009; maternity leave from January to September 2012; work leave from September 2013 to April 2014; officially paused since September 2015
 - Carleton University, [School of Computer Science](http://www.scs.carleton.ca)
 - Supervised by [David Mould](http://people.scs.carleton.ca/~mould/)
 - [Graphics, Imaging, and Gaming Lab](http://gigl.scs.carleton.ca)
 - Thesis topic: emergent stories in games
-- Passed the thesis proposal requirement on December 15, 2014. My scope narrowed to focus more on the mechanics of arranging story events than on their use in games specifically ([I wrote about the experience](http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html))
+- Passed the thesis proposal requirement on December 15, 2014 ([I wrote about the experience](http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html))
 
 ### Current Research Interests
 

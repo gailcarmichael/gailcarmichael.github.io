@@ -10,16 +10,16 @@ My employment history in teaching, learning design, and education programs. The 
 ## Teaching and education roles
 
 June 2022 – present  
-**Senior Staff Technical Enablement Architect, P&T Enablement and Engagement** – Splunk / Cisco, Remote (based in Ottawa, ON)
+**Senior Staff Technical Enablement Architect**, P&T Enablement and Engagement – Splunk / Cisco, Remote (based in Ottawa, ON)
 
 January 2019 – May 2022  
-**Senior Technical Educator, R&D Learning and Development** – Shopify, Ottawa, ON
+**Senior Technical Educator**, R&D Learning and Development – Shopify, Ottawa, ON
 
 January 2016 – December 2018  
-**Senior Technical Program Manager, Computing Education** – Shopify, Ottawa, ON
+**Senior Technical Program Manager**, Computing Education – Shopify, Ottawa, ON
 
 September 2016 – December 2018  
-**Instructor, Dev Degree** (Shopify and Carleton University partnership)  
+**Instructor**, Dev Degree – Shopify and Carleton University partnership  
 [More about Dev Degree](/learning-design/dev-degree/)
 
 July 2013 – June 2015  
