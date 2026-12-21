@@ -40,7 +40,7 @@ h2 { font-size: 1.6rem; margin: 2.2rem 0 .6rem; }
 .nav-label a:hover { color: #fff; }
 .site-header a:focus-visible { outline-color: var(--mint-100); }
 
-main { padding-bottom: 4rem; min-height: 60vh; }
+main.wrap { padding-bottom: 4rem; min-height: 60vh; }
 .prose { max-width: var(--measure); }
 .prose img { max-width: 100%; height: auto; }
 .meta { color: var(--muted); font-size: .9rem; margin-bottom: -1rem; }
