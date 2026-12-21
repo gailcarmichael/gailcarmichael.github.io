@@ -8,7 +8,7 @@ permalink: /academic/
   <li><a href="/academic/publications/">Publications</a></li>
   <li><a href="/academic/teaching/">Teaching</a>: my university teaching record</li>
   <li><a href="/academic/speaking/">Speaking</a>: invited talks, keynotes, and panels</li>
-  <li><a href="/academic/recognition/">Recognition</a>: awards and media</li>
   <li><a href="/academic/service/">Service and leadership</a></li>
+  <li><a href="/academic/recognition/">Recognition</a>: awards and media</li>
 </ul>
 <p>The course and workshop design from this period is described as case studies in the <a href="/learning-design/">Learning Design Portfolio</a>, and my broader teaching and education roles are under <a href="/education-experience/">Education Experience</a>.</p>
