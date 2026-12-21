@@ -24,10 +24,8 @@ All of these were at the [School of Computer Science](http://www.scs.carleton.ca
 
 <ul class="cards">
   <li><a href="/academic/teaching/faculty-instructor/"><strong>Faculty Instructor</strong></a><br>Introductory computer science, systems programming, programming paradigms, and computational thinking for arts and social science students.</li>
-  <li><a href="/learning-design/intro-computational-thinking/"><strong>Contract Instructor</strong></a><br>Introduction to computational thinking for arts and social science students, taught in the summer.</li>
   <li><a href="/academic/teaching/ta/"><strong>Teaching Assistant</strong></a><br>Tutorials, office hours, and grading, including game design and game programming courses.</li>
   <li><a href="/academic/teaching/ta-mentor/"><strong>TA Mentor</strong></a><br>Training and support for teaching assistants across the School, including a series of workshops.</li>
-  <li><a href="/learning-design/mini-course/"><strong>Mini-Course Creator and Instructor</strong></a><br>A week-long computer science and games mini-course for grade eight girls.</li>
 </ul>
 
 ## See also
@@ -35,4 +33,6 @@ All of these were at the [School of Computer Science](http://www.scs.carleton.ca
 <ul class="cards">
   <li><a href="/education-experience/"><strong>Education Experience</strong></a><br>My roles in teaching, learning design, and education programs.</li>
   <li><a href="/learning-design/"><strong>Learning Design Portfolio</strong></a><br>Courses, games, and outreach programs I have designed and taught, with <a href="/learning-design/feedback/">feedback from outreach participants</a>.</li>
+  <li><a href="/learning-design/intro-computational-thinking/"><strong>Contract Instructor</strong></a><br>Introduction to computational thinking for arts and social science students, taught in the summer.</li>
+  <li><a href="/learning-design/mini-course/"><strong>Mini-Course Creator and Instructor</strong></a><br>A week-long computer science and games mini-course for grade eight girls.</li>
 </ul>
