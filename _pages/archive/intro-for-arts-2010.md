@@ -9,17 +9,17 @@ source_nodes: [40]
 ---
 This page shows the course content for the 2010 summer version.  To see the most up-to-date material, please visit [this page](/learning-design/intro-computational-thinking/).
 
-### Course Outline
+## Course Outline
 
 The [course outline is available online](http://www.scs.carleton.ca/courses/course_outline.php?Number=COMP%201001&Term=Summer&Year=2010) from Carleton's School of Computer Science.
 
-### Learning Objectives
+## Learning Objectives
 
 1.  Gain an appreciation of what computer science is and how it relates to the arts and social sciences.
 2.  Practice computational thinking.
 3.  Learn about the software and tools that will help you succeed in an undergraduate program.
 
-### Topics
+## Topics
 
 - Introduction to computer science and computational thinking
 - Binary numbers and data representation
@@ -30,7 +30,7 @@ The [course outline is available online](http://www.scs.carleton.ca/courses/cour
 - Using the Internet effectively: security, software, and tools
 - Open source software
 
-### Course Notes (Summer 2010)
+## Course Notes (Summer 2010)
 
 These slides are not completely representative of what I did in class (I don't like teaching off the slides, but use them as a guide), but give a good general idea.
 
@@ -43,7 +43,7 @@ These slides are not completely representative of what I did in class (I don't l
 - [Using the Internet effectively: security, software, and tools](/sites/default/files/7-Internet.pdf)
 - [Open source software](/sites/default/files/8-OpenSource.pdf)
 
-### Assignments
+## Assignments
 
 - [Assignment 1: How Can Computing Help?](/sites/default/files/Assignment1.pdf)
 - [Assignment 2: Programming in Scratch](/sites/default/files/Assignment2_0.pdf)
@@ -53,7 +53,7 @@ These slides are not completely representative of what I did in class (I don't l
   - [Part 3: Presentation](/sites/default/files/Project-Part3.pdf)
   - [Part 4: Website](/sites/default/files/Project-Part4.pdf)
 
-### Sample Results for Assignment 1
+## Sample Results for Assignment 1
 
 - [Computer Assisted Instruction for 21st Century Psychology](/sites/default/files/ComputerAssistedInstruction.pdf)
 - [How Computing Can Help With Cooking](/sites/default/files/Cooking.pdf)
@@ -61,7 +61,7 @@ These slides are not completely representative of what I did in class (I don't l
 - [Research Psychology](/sites/default/files/ResearchPsychology.pdf)
 - [ScreenXTreme](/sites/default/files/ScreenXTreme.pdf)
 
-### What I Would Change Next Time
+## What I Would Change Next Time
 
 A better order of topics might be:
 

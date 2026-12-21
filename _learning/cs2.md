@@ -33,7 +33,7 @@ The objective of the course is to have students become proficient in Java, so th
 
 We have had enough success with this design to continue it with larger groups of students in Winter 2015.  Next fall's cohort of systems programming students will give us a clearer picture of whether the design has been better preparing them for what comes next.
 
-### Learning Objectives
+## Learning Objectives
 
 By the end of the course, the successful student will be able to:
 
@@ -62,7 +62,7 @@ By the end of the course, the successful student will be able to:
 - understand the difference between passing by value versus passing by reference
 - problem solve with a recursive approach, and understand the correspondence between recursively defined data and recursion schemes
 
-### Topics
+## Topics
 
 Some of the course is based on the progression of Think Like a Programmer, and some on a more traditional Java OOP course.
 
@@ -94,7 +94,7 @@ Some of the course is based on the progression of Think Like a Programmer, and s
   - Model-View-Controller
 - Solving Problems With Recursion
 
-### Notes and Code
+## Notes and Code
 
 The most recent version of notes and code [can be found on GitHub](http://github.com/gailcarmichael/course-designs/tree/master/CS2).  Please note that I did not include code examples based on those found in Think Like a Programmer.
 

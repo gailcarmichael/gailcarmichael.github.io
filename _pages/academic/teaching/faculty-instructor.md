@@ -11,7 +11,7 @@ nav_title: "Faculty instructor"
 generated: true
 source_nodes: [90, 81]
 ---
-### Introduction to Computer Science I (Fall 2013, Fall 2014)
+## Introduction to Computer Science I (Fall 2013, Fall 2014)
 
 From the undergraduate calendar:
 
@@ -19,7 +19,7 @@ From the undergraduate calendar:
 
 I have taught both the major and non-major sections of this course using [Processing](http://processing.org/).  [Read more about my course design](/learning-design/cs1/).
 
-### Introduction to Computer Science II (Fall 2014, Winter 2014, Winter 2015)
+## Introduction to Computer Science II (Fall 2014, Winter 2014, Winter 2015)
 
 From the undergraduate calendar:
 
@@ -27,7 +27,7 @@ From the undergraduate calendar:
 
 I have taught this course to both majors and non-majors.  In Fall 2014, I redesigned the course, partly to be a better bridge between the first programming course and the next course students will progress to in second year (Introduction to Systems Programming).  The course begins with C++ and moves to Java.  [Read more about my course design](/learning-design/cs2/).
 
-### Introduction to Systems Programming (Winter 2014)
+## Introduction to Systems Programming (Winter 2014)
 
 From the undergraduate calendar:
 
@@ -35,7 +35,7 @@ From the undergraduate calendar:
 
 For this course, I followed another instructor's materials and just added some interactive activities in the classroom.
 
-### Programming Paradigms (Winter 2014, Winter 2015)
+## Programming Paradigms (Winter 2014, Winter 2015)
 
 From the undergraduate calendar:
 
@@ -43,7 +43,7 @@ From the undergraduate calendar:
 
 I largely use existing material for this course with the addition of a visual/animation context from Racket's Universe package.
 
-### Introduction to Computational Thinking for Arts and Social Science Students (Summer 2011, Summer 2012, Fall 2013, Fall 2014)
+## Introduction to Computational Thinking for Arts and Social Science Students (Summer 2011, Summer 2012, Fall 2013, Fall 2014)
 
 To appear in the 2015 undergraduate calendar:
 

@@ -65,7 +65,7 @@ PAGES = [
  # ---- Academic: publications and speaking
  dict(dest="/academic/publications/", kind="page", title="Publications", nav="Publications",
       parts=[("main","36"),("absorbed",["101","100"])]),
- dict(dest="/academic/speaking/", kind="page", title="Speaking", nav="Speaking", h3=True,
+ dict(dest="/academic/speaking/", kind="page", title="Speaking", nav="Speaking",
       parts=[("main","96"),("absorbed",["71","73","95","80"])]),
  # ---- Academic: teaching (the overview /academic/teaching/ is hand-written; certifications are archived in unpublished/)
  dict(dest="/academic/teaching/faculty-instructor/", kind="page", title=None, section="teaching", sec_order=2, nav="Faculty instructor", parts=[("main","90"),("absorbed",["81"])]),
@@ -340,16 +340,14 @@ for _p in PAGES:
         _p.update(section="learning", sec_order=base+_p["order"], nav=WORK_NAV.get(_p["dest"], _p["title"]), group=g)
 
 def normalize_headings(text):
-    """No skipped levels below an h2: an h4 directly under an h2 becomes an h3, and so on.
-    Headings that come before the page's first h2 (flat pages) are left alone."""
-    out=[]; stack=[]; seen=False; fence=False
+    """Rebuild the outline so there are no skipped levels: top-level sections are h2,
+    and each deeper heading is one level below its parent (an h4 directly under an h2 becomes an h3)."""
+    out=[]; stack=[]; fence=False
     for line in text.split("\n"):
         if line.startswith("```"): fence = not fence
         m = None if fence else re.match(r"^(#{2,6}) (.*)$", line)
         if not m: out.append(line); continue
         orig=len(m.group(1))
-        if orig==2: seen=True
-        if not seen: out.append(line); continue
         while stack and stack[-1][0]>=orig: stack.pop()
         assigned = stack[-1][1]+1 if stack else 2
         stack.append((orig,assigned))

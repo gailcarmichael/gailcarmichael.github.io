@@ -14,7 +14,7 @@ In this course project, I was curious about an interesting [paper by Salson et a
 
 ***Special note:** The authors were kind enough to share their code with me for use in my project - thanks so much to all of you!*
 
-### Conclusions
+## Conclusions
 
 The authors of the dynamic suffix array showed that inserting 500 characters into a large body of text is more efficient with their structure than rebuilding a standard suffix array from scratch. They did not, however, include deletions in their tests, nor did they consider the time taken to build the dynamic suffix array before the insertions.
 
@@ -22,6 +22,6 @@ The experiments presented here used a sliding window paradigm to fill both thes
 
 **Important Note:** It was pointed out that a sliding window is probably not the best choice for benchmarking the data structure as adding suffixes is theoretically speaking the worst-case situation, as mentioned by the authors in [this article](http://www.lifl.fr/~salson/articles/LMS11.pdf).
 
-### Downloads
+## Downloads
 
 A summary of the experimental setup and results can be [downloaded as a PDF](/sites/default/files/ComparisonStaticDynamicSuffixArrays.pdf).

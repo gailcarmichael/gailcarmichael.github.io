@@ -11,23 +11,23 @@ This page represents the 2011 version of the course. To see the course material 
 
 To get more details about the teaching assignment in general, including a link to a paper summarizing the 2010 course, [go here](/learning-design/intro-computational-thinking/).
 
-### Introduction
+## Introduction
 
 This course has been offered for many years and counts as a science elective for students in arts and social sciences programs.  The course has traditionally covered some computer basics like binary numbers and data representation, but focuses on proficient use of common software packages like Microsoft Word.
 
 I requested to teach this course summer 2010 so I could redesign it. I wanted to include more computer science topics so students would be aware of what we do in case they needed to partner with us one day, and so they could practice computational thinking.  I continued to develop the course when I taught it in summer 2011, and am in the process of trying to get it permanently changed so it is taught this way during the fall and winter terms as well.
 
-### Course Outline
+## Course Outline
 
 The [course outline is available online](http://www.scs.carleton.ca/courses/course_outline.php?Number=COMP%201001&Term=Summer&Year=2011) from Carleton's School of Computer Science.
 
-### Learning Objectives
+## Learning Objectives
 
 1.  Gain an appreciation of what computer science is and how it relates to the arts and social sciences.
 2.  Practice computational thinking.
 3.  Learn about the software and tools that will help you succeed in an undergraduate program.
 
-### Topics
+## Topics
 
 - Introduction to computer science and computational thinking
 - Introduction to Microsoft Word
@@ -38,7 +38,7 @@ The [course outline is available online](http://www.scs.carleton.ca/courses/cour
 - Introduction to Microsoft Excel and PowerPoint
 - Internet and open source software
 
-### Course Notes
+## Course Notes
 
 Note that my slides tend to be minimal, supplemented with lots of classroom activity and discussion and many resources listed on the course's WebCT page.  Pay particular attention to the notes section of the slides for more info.
 
@@ -54,25 +54,25 @@ Note that my slides tend to be minimal, supplemented with lots of classroom acti
 - Introduction to [Microsoft Excel](/sites/default/files/11-Excel.docx) and [PowerPoint](/sites/default/files/10-PowerPoint.docx)
 - [Internet and open source software](/sites/default/files/9-InternetOpenSource.pptx)
 
-### Assignments
+## Assignments
 
 - [Assignment 1: Software Tutorial in MS Word](/sites/default/files/Assignment1-Tutorial.pdf)
 - [Assignment 2: Programming in Scratch](/sites/default/files/Assignment2-Scratch.pdf)
 - [Assignment 3: Binary Numbers and Algorithms](/sites/default/files/Assignment3-BinaryAlgorithms.pdf)
 - [Assignment 4: Human-Computer Interaction](/sites/default/files/Assignment4-HCI.pdf)
 
-### Guest Speakers
+## Guest Speakers
 
 - [Cate Huston](http://www.catehuston.com/blog/) (Google): [Software Engineering for Superheros](http://www.catehuston.com/blog/2011/05/27/software-engineering-for-superheros/)
 - [Serena Ngai](http://about.me/serenangai) (Shopify): How You Can Combine Your Passion with Computer Science for a Career You'll Love
 
-### What I Would Change Next Time
+## What I Would Change Next Time
 
 - I would likely drop the Internet / Open Source section, at least as its own topic.  There isn't enough time for it and it doesn't add enough value.  It is still worth giving some links to open source software at some point, however.
 - I want to update how MS Office is covered.  The notes are presented as tutorials given by students enticed by an opportunity for a bonus mark.  This worked well last year but not so great this year.  I also ran out of time to talk about formulas for Excel, which I wanted to tie into the programming and algorithms topics.  Thus, I think it would be better to have students learn this software as an independent study of some sort (or in labs if the course has a tutorial component).  There is little value to droning on about the details during lectures.
 - In general, I need to continue to find ways to emphasize *why* we are learning certain things.  There are still a number of students who, in my feedback survey, wish we would not do Scratch because "they'll never use it again," though this is not the point of doing it.
 
-### Feedback
+## Feedback
 
  
 

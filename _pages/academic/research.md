@@ -18,7 +18,7 @@ source_nodes: [1, 51, 44, 93, 74]
 ---
 *Publications are listed on the [Publications](/academic/publications/) page; selected projects are below.*
 
-### PhD Summary
+## PhD Summary
 
 - PhD is ABD, currently on pause
 - Carleton University, [School of Computer Science](http://www.scs.carleton.ca)
@@ -27,13 +27,13 @@ source_nodes: [1, 51, 44, 93, 74]
 - Thesis topic: emergent stories in games
 - Passed the thesis proposal requirement on December 15, 2014 ([I wrote about the experience](http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html))
 
-### Current Research Interests
+## Current Research Interests
 
 - Storytelling in games
 - Educational games
 - Computer science education
 
-### Past Research Interests
+## Past Research Interests
 
 - Computer vision
 - Feature detection, description, and matching

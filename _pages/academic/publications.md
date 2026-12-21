@@ -9,7 +9,7 @@ redirect_from:
 generated: true
 source_nodes: [36, 101, 100]
 ---
-### Peer Reviewed Articles
+## Peer Reviewed Articles
 
 Wolz, U., Carmichael, G., Webber, A. M. **A Framework for Designing Contextualized Computing Curriculum**. In *2020 Research on Equity and Sustained Participation in Engineering, Computing, and Technology (RESPECT)*, 2020. \[[pdf](/sites/default/files/FrameworkForDesigningContextualized%20ComputingCurriculum.pdf)\]
 
@@ -32,7 +32,7 @@ Carmichael, G., Laganière, R., and Bose, P. **Global Context Descriptors for SU
 Carmichael, G.  **Girls, computer science, and games**. *SIGCSE Bull.* 40, 4, 107-110. Nov. 2008. \[[ACM Digital Library (free access)](http://dl.acm.org/authorize?023005)\]  
  
 
-### Peer Reviewed Panels, Posters, and Workshops
+## Peer Reviewed Panels, Posters, and Workshops
 
 Wolz, U., Carmichael, G., Garcia, D., MacKellar, B., Veilleux, N. **To Grade or Not To Grade**. In *Proceedings of the 51st ACM Technical Symposium on Computer Science Education*, 2020. \[[ACM Digital Library](https://dl.acm.org/doi/10.1145/3328778.3366978)\] \[[video](https://www.youtube.com/playlist?list=PLRFDscvhwj-iO0L6uB2Xdkd12ytWyKVUj)\]
 
@@ -47,17 +47,17 @@ Carmichael, G., Stewart-Gardiner, C. **Gram's House: Encouraging Girls to Consid
 Carmichael, G., Mould, D. **Coherent Emergent Stories.**  *GRAND 2013*. \[[PDF](http://people.scs.carleton.ca/~gail_c/emergentstories/GRAND-2013-Poster.pdf)\]  
  
 
-### Dissertations
+## Dissertations
 
 Carmichael, G. **Matching Spherical Panoramas to Planar Photographs.** M.C.S. thesis, Carleton University, Ottawa, Canada, 2009.  \[[pdf](/thesis/MatchingPanoramasAndPhotos.pdf)\]  
  
 
-### Other Writing
+## Other Writing
 
 Carmichael, G. **Curriculum in Action: Computer Science and Games: Just for Girls**.  *CSTA Voice*, Volume 6, Issue 2, May 2010. \[[pdf](http://www.csta.acm.org/Communications/sub/CSTAVoice_Files/csta_voice_05_2010.pdf)\]  
  
 
-### Presentations
+## Presentations
 
 Carmichael, G. **More than a Bootcamp, Less than a Degree: A One-Year Program to Retrain Industry Employees as Developers**. *ACM SIGCSE Technical Symposium on Computer Science Education 2019*. Lightning talk. \[[session](https://whova.com/embedded/session/sigcs_201902/501730/)\]
 

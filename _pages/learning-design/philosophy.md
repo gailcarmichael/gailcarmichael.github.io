@@ -12,7 +12,7 @@ source_nodes: [39]
 ---
 I am a dedicated computer science educator with more than five years' experience designing and delivering effective curriculum.  Through mindful practice and refinement, I have developed a proven teaching philosophy that is active, inclusive, and research-based.
 
-### Active Learning
+## Active Learning
 
 Ken Bain \[1\] pointed out that one of the common values among top college professors is that knowledge is constructed, not received.  In computer science, we help students construct their knowledge through practice in assignments and lab exercises.  I believe this is necessary, but not sufficient — active learning should extend to lectures as well.
 
@@ -24,7 +24,7 @@ To provide more opportunities for everyone to think actively, I use polling and 
 
 Some active learning techniques, such as physical activities, may seem uncommon in computer science, but have been employed successfully for many years \[5, 6\].  Even in large classrooms, I have used guided activities with physical manipulables.  For example, I have used cards to teach binary numbers and small group games to teach algorithms.
 
-### Inclusive Classrooms
+## Inclusive Classrooms
 
 It is particularly important to me that my classrooms are welcoming and inclusive.  My goal is to ensure that all students, particularly women and other underrepresented groups, feel like they belong and can succeed.  Achieving inclusivity means being mindful of both course content and classroom practices.
 
@@ -32,7 +32,7 @@ Presenting course content in an interesting context is a known way to improve re
 
 The classroom environment can also affect inclusivity.  I aim to make everyone comfortable asking or answering questions in class, and I never treat any question or answer as unintelligent.  However, members of underrepresented groups are often too shy or afraid to speak up during class, so I try to provide opportunities for everyone to speak in smaller groups using the polling and peer instruction techniques discussed above.  I am mindful of stereotype threat \[9, 10\], and emphasize a growth mindset \[11\].  I have grown to believe that anyone can learn about computing if they are willing to put in the effort; it just takes longer for things to “click” for some students.  I often remind students that some of the best programmers I know today failed at least once.
 
-### Research-Based Practice
+## Research-Based Practice
 
 It is not enough for me to believe that a particular approach to education works.  As much as is possible, I try to base my practice on research in both learning and computer science education research.
 
@@ -42,7 +42,7 @@ My course designs are also based on research.  I have drawn inspiration from the
 
 Finally, I not only make use of existing research, but contribute my own as well.  I have several publications related to teaching, learning, and outreach \[18, 19, 20, 21\], and recently began a project to compare the long-term effectiveness of Python and Processing as languages in our CS1 course.
 
-### References
+## References
 
 \[1\] K. Bain, What the Best College Teachers Do, Harvard University Press, 2004.
 
