@@ -339,6 +339,23 @@ for _p in PAGES:
         g,base = WORK_GROUPS[_p["category"]]
         _p.update(section="learning", sec_order=base+_p["order"], nav=WORK_NAV.get(_p["dest"], _p["title"]), group=g)
 
+def normalize_headings(text):
+    """No skipped levels below an h2: an h4 directly under an h2 becomes an h3, and so on.
+    Headings that come before the page's first h2 (flat pages) are left alone."""
+    out=[]; stack=[]; seen=False; fence=False
+    for line in text.split("\n"):
+        if line.startswith("```"): fence = not fence
+        m = None if fence else re.match(r"^(#{2,6}) (.*)$", line)
+        if not m: out.append(line); continue
+        orig=len(m.group(1))
+        if orig==2: seen=True
+        if not seen: out.append(line); continue
+        while stack and stack[-1][0]>=orig: stack.pop()
+        assigned = stack[-1][1]+1 if stack else 2
+        stack.append((orig,assigned))
+        out.append("#"*assigned+" "+m.group(2))
+    return "\n".join(out)
+
 def render(page):
     out=[]; first_alias=None; srcs=[]
     main_alias = None
@@ -371,6 +388,7 @@ def render(page):
     text = "\n\n".join(x for x in out if x.strip())
     for a,b in page.get("post",[]): text = re.sub(a,b,text)
     if page.get("h3"): text = re.sub(r"(?m)^## ", "### ", text)
+    text = normalize_headings(text)
     return text, srcs
 
 def redirects_for(page, srcs):

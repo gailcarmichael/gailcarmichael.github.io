@@ -85,7 +85,7 @@ Links in the below topic list are for class slides.  Students also have access t
 
 ## Teaching the course
 
-#### Summer 2010/2011: Introduction to Computers for Arts and Social Sciences
+### Summer 2010/2011: Introduction to Computers for Arts and Social Sciences
 
 I was hired as a contract instructor for the 2010 early summer term.  I requested to teach COMP 1001: Introduction to Computers for Arts and Social Sciences.  From the [course calendar description](http://www.carleton.ca/calendars/ugrad/current/courses/COMP/1001.html):
 
@@ -99,11 +99,11 @@ I wanted to try this course in particular because I had some ideas for how to ma
 
 One of the things I attempted was to incorporate as many activities and videos into class as I could.  Based on an anonymous survey I conducted at the end of the course, this worked really well for some students, while others felt that these activities were time fillers or childish.  I believe the latter attitude is more of a product of how I presented the activities than the fact I used them at all.  The level of understanding I saw in students who participated in the activities was far deeper than I would expect of them otherwise.  Many students did not attend class and do not seem to understand nearly as well.
 
-#### Course Content
+### Course Content
 
 Details about the course content are available [here](/learning-design/intro-computational-thinking/).
 
-#### Paper: Adding Computer Science to an Introductory Computing Class for Non-Majors
+### Paper: Adding Computer Science to an Introductory Computing Class for Non-Majors
 
 I submitted a paper to [SIGCSE 2011](http://www.sigcse.org/sigcse2011/) that was not accepted; however, I along with the reviewers feel that the paper should be of interest to others, so it is [uploaded here](/sites/default/files/sigcse2011paper.pdf).  It includes a description of the curriculum, and a summary of survey results from the first time teaching the course.
 

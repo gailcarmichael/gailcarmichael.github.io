@@ -20,10 +20,10 @@ This research began September 2014 and will continue for two years with Pathways
 
 In spring 2012, we decided to run a small study with our all-girls [mini-course](/learning-design/mini-course/) participants.  We wanted to understand how story might affect the girls' ability to learn computer science concepts.  We did not end up publishing the work, but it did lead into further research with the NSF Pathways grant described above.
 
-#### Abstract
+### Abstract
 
 Stories have been the vehicle of human knowledge for many generations, and some CS educators have been turning to them to help improve their pedagogy. We wanted to learn more about the experience of using story to teach introductory computer science topics, so we conducted a qualitative observational study with middle school girls. We taught two CS Unplugged activities -- Image Representation and Finite State Automata -- with a story and a non-story condition. We found that while story was engaging and resulted in better understanding than an abstract activity, it did not necessarily have any advantages beyond having a light context. Our insights into the student and instructor experience will help guide future study on story.
 
-#### Downloads
+### Downloads
 
 Our unpublished paper may be [downloaded as a PDF](/sites/default/files/GirlsLearningCSThroughStory.pdf).

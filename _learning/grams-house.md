@@ -86,7 +86,7 @@ The game did not make it through the first round of the competition, but I knew 
 
 [Download the demo program](/sites/default/files/GramsHouse.zip) (zipped) and play the demo version of the game for yourself (Windows only).  You may need to download and install the [XNA Framework](http://www.microsoft.com/en-ca/download/details.aspx?id=20914) and [.NET Framework](http://www.microsoft.com/en-ca/download/details.aspx?id=17851).
 
-#### Demo Resources
+### Demo Resources
 
 Original artwork by Jonathan Demers and Nicole Will, used with permission.  
 Original background music by Shannon Cressman, used with permission.
@@ -102,7 +102,7 @@ Personal (non-commercial) sound effects from The Recordist.
 
 ------------------------------------------------------------------------
 
-#### Related Publications
+### Related Publications
 
 Gee, E. Tran, K. Stewart, C. Carmichael, G., Hopping, L. **The role of story in computer science games for girls**.  *Proceedings of the Games, Learning and Society Conference 11*, 2015.
 
@@ -112,7 +112,7 @@ Harteveld, C., Smith, G.S., Carmichael, G., Gee, E., & Stewart, C.  **A Design-F
 
 Stewart-Gardiner, C., Carmichael, G., Latham, J., Lozano, N., Greene, J. **Influencing Middle School Girls to Study Computer Science Through Educational Computer Games**.  In *Journal of Computing Sciences in Colleges*, 2013.
 
-#### Related Presentations
+### Related Presentations
 
 Carmichael, G., Gee, E., Smith, G., Stewart-Gardiner, C. **New Perspectives on Gender-Inclusive Game Design**. *Grace Hopper Celebration of Women in Computing*, 2014. (panel, names alphabetical)
 
