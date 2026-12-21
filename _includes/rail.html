@@ -6,7 +6,9 @@
   <nav class="rail-section" aria-label="In this section">
     <h2>{{ site.data.sections[page.section] }}</h2>
     <ul>
+      {% assign last_group = "" %}
       {% for p in members %}{% unless p.parent %}
+      {% if p.group and p.group != last_group %}{% assign last_group = p.group %}<li class="rail-group">{{ p.group }}</li>{% endif %}
       <li class="{% if p.url == page.url %}current{% elsif p.url == page.parent %}ancestor{% endif %}"><a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.nav_title | default: p.title }}</a>
         {% if p.url == open_parent %}{% assign kids = members | where: "parent", p.url %}{% if kids.size > 0 %}
         <ul class="rail-sub">

@@ -12,6 +12,10 @@ redirect_from:
   - /node/78/
   - /processing-workshop/
   - /teaching/coursedesign/processing/
+section: learning
+section_order: 32
+nav_title: "Processing workshops"
+group: "Outreach and workshops"
 generated: true
 source_nodes: [78, 70]
 ---

@@ -12,6 +12,10 @@ redirect_from:
   - /node/41/
   - /teaching/assignments/mini-course/
   - /teaching/coursedesign/mini-course/
+section: learning
+section_order: 31
+nav_title: "Mini-course"
+group: "Outreach and workshops"
 generated: true
 source_nodes: [41, 29]
 ---

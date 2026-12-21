@@ -9,12 +9,20 @@ title: Home
 
 <section class="overview" aria-label="Site overview">
   <div class="panel">
-    <h2><a href="/learning-design/">Learning Design</a></h2>
+    <h2><a href="/learning-design/">Learning Design Portfolio</a></h2>
     <p>Courses, educational games, and outreach programs I have designed and taught.</p>
     <ul>
       <li><a href="/learning-design/#academic-courses-and-programs">Courses and programs</a></li>
       <li><a href="/learning-design/#educational-games">Educational games</a></li>
       <li><a href="/learning-design/#outreach-and-workshops">Outreach and workshops</a></li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2><a href="/education-experience/">Education Experience</a></h2>
+    <p>My roles in teaching, learning design, and education programs.</p>
+    <ul>
+      <li><a href="/education-experience/work-history/">Work history</a></li>
+      <li><a href="/education-experience/skills/">Skills</a></li>
     </ul>
   </div>
   <div class="panel">

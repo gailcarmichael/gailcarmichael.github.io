@@ -5,6 +5,8 @@ section: technical
 section_order: 1
 nav_title: "Overview"
 ---
+<p class="note">My roles since 2016 have been in teaching and education. See <a href="/education-experience/">Education Experience</a>.</p>
+
 I have worked as a software developer in industry and in open source, on everything from embedded video software and graphics tools to web and mobile applications. My teaching and [research](/academic/research/) added further technical depth, including computer vision, game and graphics programming, and course instruction in several languages.
 
 This page summarizes that background. The sections that follow go into more detail.

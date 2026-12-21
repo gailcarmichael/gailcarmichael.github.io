@@ -13,6 +13,10 @@ redirect_from:
   - /node/55/
   - /node/88/
   - /research/projects/gramshouse/
+section: learning
+section_order: 21
+nav_title: "Gram's House"
+group: "Educational games"
 generated: true
 source_nodes: [50, 52, 55, 88]
 ---

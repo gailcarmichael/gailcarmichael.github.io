@@ -7,7 +7,6 @@ redirect_from:
 section: teaching
 section_order: 5
 nav_title: "Certifications"
-generated: true
 source_nodes: [33]
 ---
 ## Graduate University Teaching Skills (GUTS)

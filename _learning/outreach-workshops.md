@@ -14,6 +14,10 @@ redirect_from:
   - /node/63/
   - /node/79/
   - /teaching/workshops/
+section: learning
+section_order: 39
+nav_title: "Outreach workshops"
+group: "Outreach and workshops"
 generated: true
 source_nodes: [34, 62, 63, 79]
 ---

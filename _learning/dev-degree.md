@@ -5,6 +5,10 @@ category: courses
 list_page: false
 order: 1
 featured: true
+section: learning
+section_order: 11
+nav_title: "Dev Degree at Shopify"
+group: "Academic courses and programs"
 summary: "Placeholder: a case study on teaching in Shopify's Dev Degree program is still to be written."
 ---
 <p class="note"><strong>Coming soon.</strong> This case study still needs to be written.</p>

@@ -12,6 +12,10 @@ redirect_from:
   - /node/85/
   - /node/86/
   - /teaching/coursedesign/learnpython/
+section: learning
+section_order: 33
+nav_title: "Learn to program with Python"
+group: "Outreach and workshops"
 generated: true
 source_nodes: [86, 85]
 ---

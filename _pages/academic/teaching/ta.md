@@ -5,7 +5,7 @@ redirect_from:
   - /node/23/
   - /teaching/assignments/ta/
 section: teaching
-section_order: 2
+section_order: 3
 nav_title: "Teaching assistant"
 generated: true
 source_nodes: [23]

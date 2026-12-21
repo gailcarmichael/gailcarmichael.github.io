@@ -12,6 +12,10 @@ redirect_from:
   - /cuthere/
   - /node/75/
   - /node/82/
+section: learning
+section_order: 22
+nav_title: "CU There"
+group: "Educational games"
 generated: true
 source_nodes: [75, 82]
 ---

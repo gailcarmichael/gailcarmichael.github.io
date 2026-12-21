@@ -6,8 +6,8 @@ permalink: /academic/
 <ul>
   <li><a href="/academic/research/">Research</a>: projects and theses</li>
   <li><a href="/academic/publications/">Publications</a> and <a href="/academic/speaking/">speaking</a></li>
-  <li><a href="/academic/teaching/">Teaching</a>: positions, philosophy, and feedback</li>
+  <li><a href="/academic/teaching/">Teaching</a>: my university teaching record</li>
   <li><a href="/academic/recognition/">Recognition</a>: awards and media</li>
   <li><a href="/academic/community/">Community involvement</a></li>
 </ul>
-<p>The course and workshop design from this period is described as case studies under <a href="/learning-design/">Learning Design</a>.</p>
+<p>The course and workshop design from this period is described as case studies in the <a href="/learning-design/">Learning Design Portfolio</a>, and my broader teaching and education roles are under <a href="/education-experience/">Education Experience</a>.</p>

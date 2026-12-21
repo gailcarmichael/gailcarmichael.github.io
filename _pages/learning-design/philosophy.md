@@ -1,12 +1,12 @@
 ---
 title: "Teaching Philosophy"
-permalink: /academic/teaching/philosophy/
+permalink: /learning-design/philosophy/
 redirect_from:
   - /node/39/
   - /teaching/philosophy/
-section: teaching
-section_order: 6
-nav_title: "Philosophy"
+section: learning
+section_order: 2
+nav_title: "Teaching philosophy"
 generated: true
 source_nodes: [39]
 ---

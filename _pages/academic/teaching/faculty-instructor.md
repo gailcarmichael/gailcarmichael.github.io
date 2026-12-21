@@ -6,7 +6,7 @@ redirect_from:
   - /node/90/
   - /teaching/assignments/instructor/
 section: teaching
-section_order: 4
+section_order: 2
 nav_title: "Faculty instructor"
 generated: true
 source_nodes: [90, 81]

@@ -12,6 +12,10 @@ redirect_from:
   - /node/89/
   - /teaching/assignments/ci/
   - /teaching/coursedesign/introforarts/
+section: learning
+section_order: 12
+nav_title: "Computational thinking course"
+group: "Academic courses and programs"
 generated: true
 source_nodes: [89, 28]
 ---

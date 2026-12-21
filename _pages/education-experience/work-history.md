@@ -1,0 +1,57 @@
+---
+title: "Work History"
+permalink: /education-experience/work-history/
+section: education
+section_order: 2
+nav_title: "Work history"
+---
+My employment history in teaching, learning design, and education programs. The [University Teaching Record](/academic/teaching/) has more on the Carleton University positions.
+
+## Teaching and education roles
+
+June 2022 – present  
+**Principal Instructional Engineer, Engineering Enablement and Education** – Splunk, Remote (based in Ottawa, ON)
+
+January 2019 – May 2022  
+**Senior Technical Educator, R&D Learning and Development** – Shopify, Ottawa, ON
+
+January 2016 – December 2018  
+**Senior Technical Program Manager, Computing Education** – Shopify, Ottawa, ON
+
+September 2016 – December 2018  
+**Instructor, Dev Degree** (Shopify and Carleton University partnership)  
+[More about Dev Degree](/learning-design/dev-degree/)
+
+September 2011 – present  
+**Instructor and Chapter Leader** (chapter on hold) – Girl Develop It! Ottawa, Ottawa, ON  
+[More about my outreach workshops](/learning-design/outreach-workshops/)
+
+July 2013 – June 2015  
+**Faculty Instructor** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
+[More about my work as a faculty instructor](/academic/teaching/faculty-instructor/)
+
+May 2008, 2009, 2010, 2011, 2012, 2014, 2015  
+**Mini-Course Creator and Instructor** – [Carleton University](http://www.carleton.ca/) ([Enrichment Mini-Course Program](http://www.carleton.ca/emcp/)), Ottawa, ON  
+[More about the mini-course](/learning-design/mini-course/)
+
+April 2013 – September 2013  
+**Summer Camp Curriculum Developer** – [Canadian Science and Technology Museum](http://www.sciencetech.technomuses.ca/english/), Ottawa, ON
+
+September 2007 – April 2009, September 2011 – December 2011, September 2012 – April 2013  
+**Teaching Assistant** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
+[More about my work as a teaching assistant](/academic/teaching/ta/)
+
+May 2010 – June 2010, May 2011 – June 2011  
+**Contract Instructor** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
+[More about the course](/learning-design/intro-computational-thinking/)
+
+September 2009 – April 2010, September 2010 – April 2011  
+**Computer Science Teaching Assistant Mentor** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
+[More about the TA mentor role](/academic/teaching/ta-mentor/)
+
+September 2006 – April 2007  
+**Peer Facilitator** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON
+
+## Related experience
+
+My [technical experience](/technical-experience/) in software development also informs how I teach and design technical learning.

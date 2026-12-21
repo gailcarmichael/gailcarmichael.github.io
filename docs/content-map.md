@@ -160,3 +160,11 @@ Static files that stay at their URLs: /gocodegirl/  /processing/  /mini-course/ 
 - The right-hand rail supports two levels: a page with `parent: <url>` in its front matter is listed under that parent, and the parent expands whenever the visitor is on it or one of its children.
 - The top navigation highlights the current section by URL prefix, so child pages keep their section lit.
 - Old `/work` and `/node/14` redirect to the overview, `/work/technical` to Skills, `/work/employment*` to Industry Experience, and `/work/projects*` to the matching project pages.
+
+## Revisions after the fourth review
+
+- **Education Experience** (`/education-experience/`) was added before Technical Experience: a hand-written overview, **Work History** (the full teaching and education roles list, moved out of the old Teaching overview), and **Skills** (hand-written draft).
+- **Learning Design** is now the **Learning Design Portfolio** (same `/learning-design/` URL). Its rail lists Overview, Teaching Philosophy (moved from `/academic/teaching/philosophy/`), and the case studies grouped by type (the `group` front matter field), plus Outreach Feedback (the Outreach section of the old Feedback page).
+- **Academic → Teaching** now covers the university record only: Overview (rewritten around Carleton assignments), Faculty Instructor, Teaching Assistant, TA Mentor, and Feedback (courses and general sections).
+- **Certifications** were retired to `unpublished/certifications/`. `unpublished/README.md` indexes everything unpublished, with how to restore each item.
+- Nodes 2 and 27 (Teaching, Teaching Assignments) no longer render; their old URLs redirect to `/academic/teaching/`. Node 42 (Feedback) is split across two pages by section.

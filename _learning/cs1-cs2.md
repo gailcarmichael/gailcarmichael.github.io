@@ -14,6 +14,10 @@ redirect_from:
   - /teaching/coursedesign/
   - /teaching/coursedesign/cs1/
   - /teaching/coursedesign/cs2/
+section: learning
+section_order: 13
+nav_title: "CS1 and CS2"
+group: "Academic courses and programs"
 generated: true
 source_nodes: [35, 94, 91]
 ---

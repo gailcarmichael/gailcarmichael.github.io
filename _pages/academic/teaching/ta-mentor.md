@@ -5,7 +5,7 @@ redirect_from:
   - /node/24/
   - /teaching/assignments/tamentor/
 section: teaching
-section_order: 3
+section_order: 4
 nav_title: "TA mentor"
 generated: true
 source_nodes: [24]

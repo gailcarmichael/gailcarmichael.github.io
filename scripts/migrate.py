@@ -67,17 +67,17 @@ PAGES = [
       parts=[("main","36"),("absorbed",["101","100"])]),
  dict(dest="/academic/speaking/", kind="page", title="Speaking", section="publications", sec_order=2, nav="Speaking",
       parts=[("main","96"),("absorbed",["71","73","95","80"])]),
- # ---- Academic: teaching
- dict(dest="/academic/teaching/", kind="page", title="Teaching", section="teaching", sec_order=1, nav="Overview",
-      parts=[("main","2"),("sec","27",None),
-             ("raw","<p>Course and workshop design from this period is described under <a href=\"/learning-design/\">Learning Design</a>.</p>")]),
- dict(dest="/academic/teaching/ta/", kind="page", title=None, section="teaching", sec_order=2, nav="Teaching assistant", parts=[("main","23")]),
- dict(dest="/academic/teaching/ta-mentor/", kind="page", title=None, section="teaching", sec_order=3, nav="TA mentor",
+ # ---- Academic: teaching (the overview /academic/teaching/ is hand-written; certifications are archived in unpublished/)
+ dict(dest="/academic/teaching/faculty-instructor/", kind="page", title=None, section="teaching", sec_order=2, nav="Faculty instructor", parts=[("main","90"),("absorbed",["81"])]),
+ dict(dest="/academic/teaching/ta/", kind="page", title=None, section="teaching", sec_order=3, nav="Teaching assistant", parts=[("main","23")]),
+ dict(dest="/academic/teaching/ta-mentor/", kind="page", title=None, section="teaching", sec_order=4, nav="TA mentor",
       parts=[("main","24"),("tail","34","<h2>TA Mentor Workshops</h2>",0)]),
- dict(dest="/academic/teaching/faculty-instructor/", kind="page", title=None, section="teaching", sec_order=4, nav="Faculty instructor", parts=[("main","90"),("absorbed",["81"])]),
- dict(dest="/academic/teaching/certifications/", kind="page", title=None, section="teaching", sec_order=5, nav="Certifications", parts=[("main","33")]),
- dict(dest="/academic/teaching/philosophy/", kind="page", title=None, section="teaching", sec_order=6, nav="Philosophy", parts=[("main","39")]),
- dict(dest="/academic/teaching/feedback/", kind="page", title=None, section="teaching", sec_order=7, nav="Feedback", parts=[("main","42")]),
+ dict(dest="/academic/teaching/feedback/", kind="page", title=None, section="teaching", sec_order=5, nav="Feedback",
+      parts=[("slice","42","<h2>Teaching: Courses</h2>",None,False,0)]),
+ # ---- Learning Design Portfolio: philosophy and outreach feedback (moved from the teaching section)
+ dict(dest="/learning-design/philosophy/", kind="page", title=None, section="learning", sec_order=2, nav="Teaching philosophy", parts=[("main","39")]),
+ dict(dest="/learning-design/feedback/", kind="page", title="Outreach Feedback", section="learning", sec_order=45, nav="Outreach feedback", group="Outreach and workshops", no_redirects=True,
+      parts=[("slice","42","<h2>Outreach</h2>","<h2>Teaching: Courses</h2>",True,0)]),
  # ---- Academic: recognition
  dict(dest="/academic/recognition/", kind="page", title="Awards and Recognition", section="recognition", sec_order=1, nav="Awards and honours",
       parts=[("main","8"),("absorbed",["43","49","53","54","58","65","66","67","84","87","98","99"])]),
@@ -210,7 +210,7 @@ def body_of(n):
         elif op[0]=="regroup_media": h = regroup_media(h)
     return h
 # nodes that redirect somewhere without being rendered
-EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/industry/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
+EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/industry/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
 
 # ----------------------------------------------------------------- url maps
@@ -220,6 +220,7 @@ for p in PAGES:
         if part[0] in ("main","sec"): ids=[part[1]]
         elif part[0]=="entries": ids=part[2]
         elif part[0]=="absorbed": ids=part[1]
+        elif part[0]=="slice": ids=[part[1]]
         else: continue
         for i in ids: node_dest.setdefault(i, p["dest"])
 for i,dst in EXTRA_REDIRECTS.items(): node_dest.setdefault(i, dst)
@@ -242,7 +243,7 @@ def real_paths():
             s.add(rel); s.add(rel+"/")
     return s
 REAL = real_paths()
-NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/about/","/contact/","/","/archive/","/learning-design/dev-degree/","/technical-experience/"}
+NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/about/","/contact/","/","/archive/","/learning-design/dev-degree/","/technical-experience/","/academic/teaching/","/education-experience/","/education-experience/work-history/","/education-experience/skills/"}
 
 unresolved = []
 def norm(path):
@@ -302,6 +303,16 @@ def yml(s): return '"' + s.replace("\\","\\\\").replace('"','\\"') + '"'
 def datestr(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"])).strftime("%B %-d, %Y")
 def dateiso(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"])).strftime("%Y-%m-%d")
 
+WORK_NAV = {"/learning-design/intro-computational-thinking/": "Computational thinking course", "/learning-design/cs1-cs2/": "CS1 and CS2",
+            "/learning-design/grams-house/": "Gram's House", "/learning-design/cu-there/": "CU There", "/learning-design/mini-course/": "Mini-course",
+            "/learning-design/processing-workshops/": "Processing workshops", "/learning-design/learn-python/": "Learn to program with Python",
+            "/learning-design/outreach-workshops/": "Outreach workshops"}
+WORK_GROUPS = {"courses": ("Academic courses and programs", 10), "games": ("Educational games", 20), "outreach": ("Outreach and workshops", 30)}
+for _p in PAGES:
+    if _p["kind"]=="work":
+        g,base = WORK_GROUPS[_p["category"]]
+        _p.update(section="learning", sec_order=base+_p["order"], nav=WORK_NAV.get(_p["dest"], _p["title"]), group=g)
+
 def render(page):
     out=[]; first_alias=None; srcs=[]
     main_alias = None
@@ -309,6 +320,7 @@ def render(page):
         if part[0] in ("main","sec"): srcs.append(part[1])
         elif part[0]=="entries": srcs += part[2]
         elif part[0]=="absorbed": srcs += part[1]
+        elif part[0]=="slice": srcs.append(part[1])
     for part in page["parts"]:
         kind=part[0]
         if kind=="main":
@@ -323,6 +335,10 @@ def render(page):
             for n in ids:
                 ents.append(f'<article class="entry" markdown="1">\n\n### {html.unescape(nodes[n]["title"])}\n\n<p class="meta"><time datetime="{dateiso(n)}">{datestr(n)}</time></p>\n\n'+to_md(fix_body(body_of(n), nid_alias(n), 2))+"\n\n</article>")
             out.append("\n\n".join(ents))
+        elif kind=="slice":
+            n,start,end,skip,dem=part[1:6]; h=body_of(n); assert start in h, f"slice start not found in node {n}"
+            i=h.index(start)+(len(start) if skip else 0); j=h.index(end) if end else len(h)
+            out.append(to_md(fix_body(h[i:j], nid_alias(n), dem)))
         elif kind=="raw": out.append(to_md(part[1]))
         elif kind=="tail":
             n,marker=part[1],part[2]; dem=part[3] if len(part)>3 else 1; h=bodies[n]; assert marker in h; out.append(to_md(fix_body(h[h.index(marker):], nid_alias(n), dem)))
@@ -355,11 +371,12 @@ def write(page):
     fm = ["---", f"title: {yml(title)}", f"permalink: {page['dest']}"]
     if page["kind"]=="work":
         fm += [f"layout: case-study", f"category: {page['category']}", f"list_page: {'true' if page.get('list_page') else 'false'}", f"order: {page['order']}", f"featured: {'true' if page.get('featured') else 'false'}", f"summary: {yml(summ)}"]
-    rd = redirects_for(page, srcs)
+    rd = [] if page.get("no_redirects") else redirects_for(page, srcs)
     if rd: fm += ["redirect_from:"] + [f"  - {x}" for x in rd]
     if page.get("section"):
         fm += [f"section: {page['section']}", f"section_order: {page['sec_order']}", f"nav_title: {yml(page['nav'])}"]
     if page.get("parent"): fm += [f"parent: {page['parent']}"]
+    if page.get("group"): fm += [f"group: {yml(page['group'])}"]
     fm += ["generated: true", "source_nodes: [" + ", ".join(srcs) + "]", "---", ""]
     if page["kind"]=="work":
         fname = os.path.join(ROOT,"_learning", page["dest"].strip("/").split("/",1)[1].strip("/")+".md")
