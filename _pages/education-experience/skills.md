@@ -20,7 +20,7 @@ nav_title: "Skills"
 ## Delivery and facilitation
 
 - Active learning and hands-on workshop facilitation
-- Inclusive teaching practice and outreach to underrepresented groups (Go Code Girl, CU-WISE, the mini-course)
+- Inclusive teaching practice and outreach to underrepresented groups
 - Building communities of learners and instructors
 
 ## Evidence and improvement
