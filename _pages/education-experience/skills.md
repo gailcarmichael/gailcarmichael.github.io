@@ -11,7 +11,7 @@ nav_title: "Education skills"
 
 **Curriculum for varied audiences** University students, grade 6–12 students, new programmers, and working professionals. See the [mini-course](/learning-design/mini-course/), [Python course](/learning-design/learn-python/), [Processing workshops](/learning-design/processing-workshops/), and [Dev Degree](/learning-design/dev-degree/).
 
-**Educational game design and prototyping** Games that teach through story and puzzles. See [Gram's House](/learning-design/grams-house/) and [CU There](/learning-design/cu-there/).
+**Educational game design and prototyping** Games that teach through story and puzzles. See [Gram's House](/learning-design/grams-house/).
 
 ## Technical enablement and programs
 

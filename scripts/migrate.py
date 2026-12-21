@@ -41,8 +41,7 @@ PAGES = [
  dict(dest="/learning-design/cs1/", kind="work", title="Introduction to Computer Science I", category="courses", order=3, parts=[("main","94"),
       ("raw",'<p>See also <a href="/learning-design/cs2/">Introduction to Computer Science II</a>.</p>')]),
  dict(dest="/learning-design/cs2/", kind="work", title="Introduction to Computer Science II", category="courses", order=4, parts=[("main","91"),
-      ("raw",'<p>See also <a href="/learning-design/cs1/">Introduction to Computer Science I</a>.</p>')]), dict(dest="/learning-design/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", category="games", order=2,
-      parts=[("main","75"),("sec","82","Version 2")]),
+      ("raw",'<p>See also <a href="/learning-design/cs1/">Introduction to Computer Science I</a>.</p>')]),
  # ---- Technical Experience (overview page /technical-experience/ is hand-written)
  dict(dest="/technical-experience/work-history/", kind="page", title="Work History", section="technical", sec_order=2, nav="Work history",
       parts=[("main","14"),("sec","21",None),("sec","22",None),("absorbed",["97"])]),
@@ -103,7 +102,6 @@ SUMMARY_OVERRIDE = {
  "/learning-design/intro-computational-thinking/": "An introductory computational thinking course for arts and social science students, as it evolved from 2010 to 2014.",
  "/learning-design/cs1/": "Design of the first programming course for computer science majors, including its calendar description, learning objectives, and topics.",
  "/learning-design/cs2/": "Design of the second programming course for computer science majors, including its calendar description, learning objectives, and topics.",
- "/learning-design/cu-there/": "A QR-code enabled journey that helps people learn Carleton University's buildings and services.",
 }
 # Per-node edits applied to the source HTML before conversion
 BODY_EDITS = {
@@ -238,7 +236,7 @@ def body_of(n):
         elif op[0]=="regroup_media": h = regroup_media(h)
     return h
 # nodes that redirect somewhere without being rendered
-EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/work-history/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "35": "/learning-design/", "42": "/academic/teaching/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
+EXTRA_REDIRECTS = {"75": "/learning-design/", "82": "/learning-design/", "69": "/learning-design/processing-workshops/", "20": "/technical-experience/work-history/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "35": "/learning-design/", "42": "/academic/teaching/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
 
 # ----------------------------------------------------------------- url maps
@@ -332,7 +330,7 @@ def datestr(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"]))
 def dateiso(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"])).strftime("%Y-%m-%d")
 
 WORK_NAV = {"/learning-design/intro-computational-thinking/": "Computational thinking course", "/learning-design/cs1/": "CS1", "/learning-design/cs2/": "CS2",
-            "/learning-design/grams-house/": "Gram's House", "/learning-design/cu-there/": "CU There", "/learning-design/mini-course/": "Mini-course",
+            "/learning-design/grams-house/": "Gram's House", "/learning-design/mini-course/": "Mini-course",
             "/learning-design/processing-workshops/": "Processing workshops", "/learning-design/learn-python/": "Learn to program with Python",
             "/learning-design/outreach-workshops/": "Outreach workshops"}
 WORK_GROUPS = {"courses": ("Academic courses and programs", 10), "games": ("Educational games", 20), "outreach": ("Outreach and workshops", 30)}
