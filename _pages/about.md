@@ -1,4 +1,5 @@
 ---
 title: About
+permalink: /about/
 ---
-Placeholder. Content will be migrated from the old site.
+<p class="note"><strong>Placeholder.</strong> This page still needs to be written.</p>

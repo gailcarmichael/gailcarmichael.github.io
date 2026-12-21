@@ -1,4 +1,5 @@
 ---
 title: Contact
+permalink: /contact/
 ---
-Placeholder. Content will be migrated from the old site.
+<p class="note"><strong>Placeholder.</strong> Contact details still need to be added.</p>

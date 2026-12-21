@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="744.09448819"
+   height="1052.3622047"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   sodipodi:docname="VectorVsRasterExample.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     gridtolerance="10000"
+     guidetolerance="10"
+     objecttolerance="10"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.51598205"
+     inkscape:cx="372.04724"
+     inkscape:cy="526.18109"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1280"
+     inkscape:window-height="750"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8" />
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       id="perspective10"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:vp_y="6.1230318e-14 : 1000 : 0"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective2390" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 196.9285 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="248.976 : 196.9285 : 1"
+       inkscape:persp3d-origin="124.488 : 131.28566 : 1"
+       id="perspective2897" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective3266" />
+    <clipPath
+       id="clipPath">
+      <path
+         id="path3290"
+         d="M -261.63701,563.9731 C -213.18571,573.66336 -52.327401,676.38011 -36.822986,686.07037 C -21.318571,695.76063 263.57506,1091.1232 102.71675,744.21193 C -58.141557,397.30064 52.327401,447.68999 -58.141557,397.30064 C -168.61052,346.91129 23.256623,220.93792 -168.61052,346.91129 C -360.47765,472.88466 -360.47765,472.88466 -360.47765,472.88466"
+         style="fill:none;fill-rule:evenodd;stroke:#d40000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    </clipPath>
+    <filter
+       y="-0.5"
+       x="-0.5"
+       width="2.0"
+       height="2.0"
+       id="filter">
+      <feGaussianBlur
+         id="feGaussianBlur3654"
+         stdDeviation="5.0" />
+    </filter>
+  </defs>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1">
+    <g
+       transform="translate(64.618104,102.91197)"
+       id="g236">
+      <g
+         id="tail">
+        <path
+           d="M 96.198,146.283 C 86.756,82.701 150.597,78.423 143.412,53.114 C 135.939,26.79 106.9,34.228 91.792,30.451 C 76.684,26.674 78.912,12.718 88.015,5.27 C 94.94,-0.396 151.563,-3.459 164.817,38.005 C 183.253,95.684 119.491,90.885 119.491,145.024 C 119.49,191.048 97.457,146.283 96.198,146.283 z"
+           style="fill:#ffcd05;stroke:#010101;stroke-width:4"
+           id="path3229" />
+        <g
+           id="g240">
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="34.865002"
+             sodipodi:cx="146.48801"
+             cx="146.48801"
+             cy="34.865002"
+             r="5"
+             id="circle242" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="15.865"
+             sodipodi:cx="112.488"
+             cx="112.488"
+             cy="15.865"
+             r="7.5"
+             id="circle244" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="56.865002"
+             sodipodi:cx="157.48801"
+             cx="157.48801"
+             cy="56.865002"
+             r="5"
+             id="circle246" />
+          <path
+             d="M 156.488,85.378 C 155.12,83.552 152.945,82.365 150.488,82.365 C 146.345,82.365 142.988,85.723 142.988,89.865 C 142.988,92.274 144.129,94.412 145.893,95.784 C 149.606,92.361 153.253,88.988 156.488,85.378 z"
+             id="path248" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="93.864998"
+             sodipodi:cx="127.488"
+             cx="127.488"
+             cy="93.864998"
+             r="7.5"
+             id="circle250" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="28.865"
+             sodipodi:cx="124.488"
+             cx="124.488"
+             cy="28.865"
+             r="5"
+             id="circle252" />
+        </g>
+        <path
+           d="M 149.406,15.535 C 152.726,19.721 155.449,24.673 157.312,30.504 C 175.75,88.183 112,83.396 112,137.535 C 112,156.232 108.34,159.935 103.937,157.754 C 110.728,166.958 119.499,174.086 119.499,145.035 C 119.499,90.896 183.249,95.682 164.812,38.004 C 161.683,28.211 156.149,20.913 149.406,15.535 z"
+           style="fill:#010101;fill-opacity:0.3137"
+           id="path3334" />
+      </g>
+      <g
+         id="body">
+        <path
+           d="M 247.874,250.781 C 247.92,318.926 192.716,374.205 124.571,374.25 C 56.426,374.295 1.148,319.091 1.102,250.947 C 1.102,250.892 1.102,250.837 1.102,250.781 C 1.056,182.637 56.261,127.358 124.406,127.313 C 192.55,127.267 247.829,182.473 247.874,250.617 C 247.874,250.671 247.874,250.726 247.874,250.781 z"
+           style="fill:#ffcd05;stroke:#010101;stroke-width:2.20409989;stroke-linecap:round;stroke-linejoin:round"
+           id="path2383" />
+        <g
+           id="g257">
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="216.86501"
+             sodipodi:cx="15.488"
+             cx="15.488"
+             cy="216.86501"
+             r="5"
+             id="circle259" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="323.86499"
+             sodipodi:cx="87.487999"
+             cx="87.487999"
+             cy="323.86499"
+             r="5"
+             id="circle261" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="303.86499"
+             sodipodi:cx="32.487999"
+             cx="32.487999"
+             cy="303.86499"
+             r="5"
+             id="circle263" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="265.86499"
+             sodipodi:cx="231.48801"
+             cx="231.48801"
+             cy="265.86499"
+             r="5"
+             id="circle265" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="315.86499"
+             sodipodi:cx="56.487999"
+             cx="56.487999"
+             cy="315.86499"
+             r="7.5"
+             id="circle267" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="261.86499"
+             sodipodi:cx="13.488"
+             cx="13.488"
+             cy="261.86499"
+             r="7.5"
+             id="circle269" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="317.86499"
+             sodipodi:cx="186.48801"
+             cx="186.48801"
+             cy="317.86499"
+             r="7.5"
+             id="circle271" />
+          <circle
+             sodipodi:ry="10"
+             sodipodi:rx="10"
+             sodipodi:cy="279.86499"
+             sodipodi:cx="28.488001"
+             cx="28.488001"
+             cy="279.86499"
+             r="10"
+             id="circle273" />
+          <circle
+             sodipodi:ry="10"
+             sodipodi:rx="10"
+             sodipodi:cy="331.86499"
+             sodipodi:cx="130.48801"
+             cx="130.48801"
+             cy="331.86499"
+             r="10"
+             id="circle275" />
+          <circle
+             sodipodi:ry="10"
+             sodipodi:rx="10"
+             sodipodi:cy="295.86499"
+             sodipodi:cx="221.48801"
+             cx="221.48801"
+             cy="295.86499"
+             r="10"
+             id="circle277" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="329.86499"
+             sodipodi:cx="203.48801"
+             cx="203.48801"
+             cy="329.86499"
+             r="5"
+             id="circle279" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="227.86501"
+             sodipodi:cx="234.48801"
+             cx="234.48801"
+             cy="227.86501"
+             r="5"
+             id="circle281" />
+          <path
+             d="M 225.988,194.865 C 225.988,199.008 229.345,202.365 233.488,202.365 C 234.976,202.365 236.359,201.927 237.525,201.179 C 235.516,196.601 233.239,192.169 230.711,187.902 C 227.945,189.006 225.988,191.705 225.988,194.865 z"
+             id="path283" />
+          <path
+             d="M 214.988,324.865 C 214.988,327.437 216.284,329.705 218.257,331.055 C 221.502,327.265 224.52,323.275 227.292,319.107 C 225.99,318.02 224.316,317.365 222.488,317.365 C 218.345,317.365 214.988,320.722 214.988,324.865 z"
+             id="path285" />
+          <path
+             d="M 33.988,323.865 C 33.988,319.722 30.631,316.365 26.488,316.365 C 24.46,316.365 22.623,317.174 21.273,318.481 C 24,322.635 26.97,326.614 30.164,330.398 C 32.445,329.112 33.988,326.67 33.988,323.865 z"
+             id="path287" />
+        </g>
+        <path
+           d="M 232.658,192.161 C 235.861,203.136 237.564,214.75 237.564,226.755 C 237.564,294.863 182.298,350.13 114.189,350.13 C 67.365,350.13 26.591,323.998 5.689,285.536 C 20.712,336.736 68.056,374.161 124.095,374.161 C 192.204,374.161 247.47,318.894 247.47,250.786 C 247.47,229.576 242.097,209.599 232.658,192.161 z"
+           style="fill:#010101;fill-opacity:0.3137"
+           id="path3339" />
+      </g>
+      <g
+         id="paws">
+        <g
+           id="g291">
+          <path
+             d="M 118.507,370.712 C 118.507,392.257 101.022,391.485 79.477,391.485 C 67.498,391.485 56.772,391.723 49.611,388.231 C 43.893,385.442 40.447,380.276 40.447,370.711 C 40.447,349.166 57.932,331.68 79.477,331.68 C 101.022,331.68 118.507,349.167 118.507,370.712 z"
+             style="fill:#ffcd05;stroke:#010101;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+             id="path3238" />
+          <g
+             id="g294">
+            <circle
+               sodipodi:ry="5"
+               sodipodi:rx="5"
+               sodipodi:cy="354.86499"
+               sodipodi:cx="53.487999"
+               cx="53.487999"
+               cy="354.86499"
+               r="5"
+               id="circle296" />
+            <circle
+               sodipodi:ry="7.5"
+               sodipodi:rx="7.5"
+               sodipodi:cy="374.86499"
+               sodipodi:cx="84.487999"
+               cx="84.487999"
+               cy="374.86499"
+               r="7.5"
+               id="circle298" />
+            <circle
+               sodipodi:ry="5"
+               sodipodi:rx="5"
+               sodipodi:cy="343.86499"
+               sodipodi:cx="91.487999"
+               cx="91.487999"
+               cy="343.86499"
+               r="5"
+               id="circle300" />
+            <path
+               d="M 117.374,378.942 C 116.485,378.571 115.511,378.365 114.488,378.365 C 110.345,378.365 106.988,381.722 106.988,385.865 C 106.988,386.967 107.231,388.01 107.658,388.952 C 112.308,387.165 115.717,384.121 117.374,378.942 z"
+               id="path302" />
+          </g>
+          <path
+             d="M 99.494,337.504 C 104.218,343.983 107.025,351.972 107.025,360.598 C 107.025,373.064 101.19,384.157 92.119,391.348 C 107.201,390.775 118.025,387.654 118.025,370.723 C 118.025,356.691 110.619,344.383 99.494,337.504 z"
+             style="fill:#010101;fill-opacity:0.3137"
+             id="path3332" />
+          <g
+             transform="matrix(-1,0,0,1,652.476,-1.82788)"
+             id="g2469">
+            <path
+               d="M 558.316,391.167 C 554.813,379.835 558.816,366.616 558.816,366.616"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path2471" />
+            <path
+               d="M 576.342,393.685 C 580.635,375.429 575.729,360.951 575.729,360.951"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path2473" />
+            <path
+               d="M 594.596,391.796 C 603.409,377.946 595.856,366.616 595.856,366.616"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path2475" />
+          </g>
+        </g>
+        <g
+           id="g309">
+          <path
+             d="M 208.529,370.712 C 208.529,392.257 191.045,391.485 169.5,391.485 C 147.955,391.485 130.469,392.256 130.469,370.712 C 130.469,349.168 147.955,331.681 169.5,331.681 C 191.045,331.681 208.529,349.167 208.529,370.712 z"
+             style="fill:#ffcd05;stroke:#010101;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+             id="path3235" />
+          <g
+             id="g312">
+            <circle
+               sodipodi:ry="5"
+               sodipodi:rx="5"
+               sodipodi:cy="348.86499"
+               sodipodi:cx="185.48801"
+               cx="185.48801"
+               cy="348.86499"
+               r="5"
+               id="circle314" />
+            <circle
+               sodipodi:ry="7.5"
+               sodipodi:rx="7.5"
+               sodipodi:cy="365.86499"
+               sodipodi:cx="144.48801"
+               cx="144.48801"
+               cy="365.86499"
+               r="7.5"
+               id="circle316" />
+          </g>
+          <path
+             d="M 189.994,337.504 C 194.718,343.983 197.525,351.972 197.525,360.598 C 197.525,373.064 191.691,384.157 182.619,391.348 C 197.701,390.775 208.525,387.654 208.525,370.723 C 208.525,356.691 201.119,344.383 189.994,337.504 z"
+             style="fill:#010101;fill-opacity:0.3137"
+             id="path3327" />
+          <path
+             d="M 135.681,351.223 C 132.368,356.957 130.462,363.628 130.462,370.723 C 130.462,388.228 142.015,390.986 157.9,391.411 C 142.121,384.833 134.095,369.203 135.681,351.223 z"
+             style="fill:#010101;fill-opacity:0.3137"
+             id="path3349" />
+          <g
+             transform="translate(-0.82294,-1.82788)"
+             id="g2508">
+            <path
+               d="M 156.367,391.167 C 152.864,379.835 156.867,366.616 156.867,366.616"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path2510" />
+            <path
+               d="M 174.393,393.685 C 178.686,375.429 173.78,360.951 173.78,360.951"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path2512" />
+            <path
+               d="M 192.647,391.796 C 201.46,377.946 193.907,366.616 193.907,366.616"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path2514" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="face">
+        <g
+           id="g325">
+          <path
+             d="M 57.15,172.061 C 44.853,188.16 37.556,208.253 37.556,230.061 C 37.556,282.88 80.425,325.749 133.244,325.749 C 186.064,325.749 228.932,282.881 228.932,230.061 C 228.932,208.46 221.739,195.55 209.651,179.53 C 213.375,176.982 216.54,173.836 219.245,170.342 C 208.681,159.003 148.876,134.373 133.245,134.373 C 117.958,134.374 51.819,168.243 57.15,172.061 z"
+             style="fill:#010101;fill-opacity:0.3137"
+             id="path3306_2_" />
+          <path
+             d="M 53.258,117.843 C 38.293,117.843 26.142,129.993 26.142,144.96 C 26.142,154.645 31.23,163.135 38.875,167.931 C 30.792,182.218 26.142,198.707 26.142,216.284 C 26.142,270.613 70.209,314.722 124.539,314.722 C 178.868,314.722 222.978,270.613 222.978,216.284 C 222.978,198.707 218.327,182.218 210.245,167.931 C 217.873,163.131 222.978,154.632 222.978,144.96 C 222.978,129.993 210.826,117.843 195.862,117.843 C 186.189,117.843 177.732,122.947 172.933,130.576 C 158.638,122.482 142.127,117.843 124.538,117.843 C 106.954,117.843 90.476,122.486 76.185,130.576 C 71.388,122.947 62.931,117.843 53.258,117.843 z"
+             style="fill:#ffcd05;stroke:#010101;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+             id="path2479" />
+          <path
+             d="M 215.983,181.842 C 217.218,187.887 217.876,194.13 217.876,200.53 C 217.876,253.349 173.878,296.218 119.664,296.218 C 79.005,296.218 44.098,272.12 29.182,237.78 C 38.185,281.57 77.888,314.624 125.47,314.624 C 179.684,314.624 223.682,271.756 223.682,218.936 C 223.681,205.782 220.927,193.246 215.983,181.842 z"
+             style="fill:#010101;fill-opacity:0.3137"
+             id="path3293_2_" />
+          <path
+             d="M 196.188,129.347 C 190.75,129.347 186,132.212 183.291,136.494 C 191.609,142.096 198.769,149.249 204.366,157.569 C 208.634,154.857 211.478,150.066 211.478,144.638 C 211.478,136.2 204.626,129.347 196.188,129.347 z"
+             style="fill:#d3ab2a;stroke:#010101;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+             id="path2483" />
+          <path
+             d="M 53.191,129.347 C 58.629,129.347 63.379,132.212 66.088,136.494 C 57.771,142.096 50.61,149.249 45.014,157.569 C 40.745,154.857 37.901,150.066 37.901,144.638 C 37.901,136.2 44.753,129.347 53.191,129.347 z"
+             style="fill:#d3ab2a;stroke:#010101;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+             id="path2523" />
+        </g>
+        <g
+           id="g332">
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="133.86501"
+             sodipodi:cx="109.488"
+             cx="109.488"
+             cy="133.86501"
+             r="5"
+             id="circle334" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="221.86501"
+             sodipodi:cx="188.48801"
+             cx="188.48801"
+             cy="221.86501"
+             r="5"
+             id="circle336" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="164.86501"
+             sodipodi:cx="166.48801"
+             cx="166.48801"
+             cy="164.86501"
+             r="5"
+             id="circle338" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="150.86501"
+             sodipodi:cx="75.487999"
+             cx="75.487999"
+             cy="150.86501"
+             r="7.5"
+             id="circle340" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="151.86501"
+             sodipodi:cx="130.48801"
+             cx="130.48801"
+             cy="151.86501"
+             r="7.5"
+             id="circle342" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="220.86501"
+             sodipodi:cx="50.487999"
+             cx="50.487999"
+             cy="220.86501"
+             r="7.5"
+             id="circle344" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="185.86501"
+             sodipodi:cx="58.487999"
+             cx="58.487999"
+             cy="185.86501"
+             r="7.5"
+             id="circle346" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="208.86501"
+             sodipodi:cx="207.48801"
+             cx="207.48801"
+             cy="208.86501"
+             r="7.5"
+             id="circle348" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="291.86499"
+             sodipodi:cx="161.48801"
+             cx="161.48801"
+             cy="291.86499"
+             r="7.5"
+             id="circle350" />
+          <circle
+             sodipodi:ry="7.5"
+             sodipodi:rx="7.5"
+             sodipodi:cy="142.86501"
+             sodipodi:cx="173.48801"
+             cx="173.48801"
+             cy="142.86501"
+             r="7.5"
+             id="circle352" />
+          <circle
+             sodipodi:ry="10"
+             sodipodi:rx="10"
+             sodipodi:cy="179.86501"
+             sodipodi:cx="194.48801"
+             cx="194.48801"
+             cy="179.86501"
+             r="10"
+             id="circle354" />
+          <circle
+             sodipodi:ry="10"
+             sodipodi:rx="10"
+             sodipodi:cy="164.86501"
+             sodipodi:cx="96.487999"
+             cx="96.487999"
+             cy="164.86501"
+             r="10"
+             id="circle356" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="258.86499"
+             sodipodi:cx="151.48801"
+             cx="151.48801"
+             cy="258.86499"
+             r="5"
+             id="circle358" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="251.86501"
+             sodipodi:cx="53.487999"
+             cx="53.487999"
+             cy="251.86501"
+             r="5"
+             id="circle360" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="245.86501"
+             sodipodi:cx="98.487999"
+             cx="98.487999"
+             cy="245.86501"
+             r="5"
+             id="circle362" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="294.86499"
+             sodipodi:cx="107.488"
+             cx="107.488"
+             cy="294.86499"
+             r="5"
+             id="circle364" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="300.86499"
+             sodipodi:cx="133.48801"
+             cx="133.48801"
+             cy="300.86499"
+             r="5"
+             id="circle366" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="250.86501"
+             sodipodi:cx="205.48801"
+             cx="205.48801"
+             cy="250.86501"
+             r="5"
+             id="circle368" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="282.86499"
+             sodipodi:cx="80.487999"
+             cx="80.487999"
+             cy="282.86499"
+             r="5"
+             id="circle370" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="171.86501"
+             sodipodi:cx="129.48801"
+             cx="129.48801"
+             cy="171.86501"
+             r="5"
+             id="circle372" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="132.86501"
+             sodipodi:cx="148.48801"
+             cx="148.48801"
+             cy="132.86501"
+             r="5"
+             id="circle374" />
+          <circle
+             sodipodi:ry="5"
+             sodipodi:rx="5"
+             sodipodi:cy="200.86501"
+             sodipodi:cx="39.487999"
+             cx="39.487999"
+             cy="200.86501"
+             r="5"
+             id="circle376" />
+          <path
+             d="M 198.488,123.865 C 201.224,123.865 203.441,121.665 203.48,118.938 C 201.063,118.23 198.508,117.844 195.863,117.844 C 195.092,117.844 194.334,117.888 193.58,117.951 C 193.525,118.248 193.488,118.552 193.488,118.866 C 193.488,121.626 195.726,123.865 198.488,123.865 z"
+             style="fill:#010101"
+             id="path378" />
+          <path
+             d="M 32.488,149.865 C 32.488,147.103 30.25,144.865 27.488,144.865 C 27.02,144.865 26.576,144.95 26.146,145.07 C 26.16,148.508 26.821,151.791 28.004,154.813 C 30.519,154.551 32.488,152.45 32.488,149.865 z"
+             style="fill:#010101"
+             id="path380" />
+          <path
+             d="M 61.488,123.865 C 61.488,126.627 63.726,128.865 66.488,128.865 C 68.905,128.865 70.922,127.15 71.387,124.87 C 69.084,122.78 66.43,121.07 63.512,119.867 C 62.29,120.778 61.488,122.223 61.488,123.865 z"
+             style="fill:#010101"
+             id="path382" />
+        </g>
+        <g
+           id="g384">
+          <g
+             transform="translate(-2.52185,-5.03617)"
+             id="g3178">
+            <path
+               d="M 181.216,240.407 C 186.445,259.885 174.862,279.905 155.342,285.125 C 145.968,287.632 135.981,286.319 127.577,281.478"
+               style="fill:none;stroke:#010101;stroke-width:4.27129984;stroke-linecap:round;stroke-linejoin:round"
+               id="path2400" />
+            <path
+               d="M 72.804,240.407 C 67.574,259.885 79.158,279.905 98.677,285.125 C 108.051,287.632 118.038,286.319 126.443,281.478"
+               style="fill:none;stroke:#010101;stroke-width:4.27129984;stroke-linecap:round;stroke-linejoin:round"
+               id="path3176" />
+          </g>
+          <path
+             d="M 141.183,251.599 C 141.183,260.428 131.514,267.594 125.118,267.594 C 118.226,267.594 109.051,260.428 109.051,251.599 C 109.051,242.769 116.249,240.525 125.118,240.525 C 133.986,240.525 141.183,242.769 141.183,251.599 z"
+             style="fill:#010101"
+             id="path2397" />
+          <g
+             id="g390">
+            <path
+               d="M 120.764,205.773 C 120.773,218.552 110.42,228.919 97.641,228.926 C 84.863,228.935 74.495,218.582 74.488,205.804 C 74.488,205.793 74.488,205.783 74.488,205.773 C 74.479,192.994 84.832,182.627 97.611,182.619 C 110.389,182.611 120.756,192.963 120.764,205.742 C 120.764,205.752 120.764,205.763 120.764,205.773 z"
+               style="fill:#ffffff;stroke:#010101;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+               id="path2387" />
+            <path
+               d="M 111.722,208.433 C 111.724,212.399 108.511,215.616 104.545,215.619 C 100.579,215.621 97.362,212.409 97.359,208.443 C 97.359,208.44 97.359,208.437 97.359,208.433 C 97.356,204.467 100.569,201.249 104.535,201.247 C 108.502,201.244 111.719,204.457 111.722,208.423 C 111.722,208.426 111.722,208.43 111.722,208.433 z"
+               style="fill:#010101"
+               id="path2393" />
+          </g>
+          <g
+             id="g394">
+            <path
+               d="M 174.488,205.773 C 174.497,218.552 164.145,228.919 151.365,228.926 C 138.587,228.935 128.219,218.582 128.212,205.804 C 128.212,205.793 128.212,205.783 128.212,205.773 C 128.203,192.994 138.556,182.627 151.335,182.619 C 164.113,182.611 174.481,192.963 174.488,205.742 C 174.488,205.752 174.488,205.763 174.488,205.773 z"
+               style="fill:#ffffff;stroke:#010101;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+               id="path2391" />
+            <path
+               d="M 151.084,208.433 C 151.085,212.399 147.873,215.616 143.907,215.619 C 139.94,215.621 136.724,212.409 136.72,208.443 C 136.72,208.44 136.72,208.437 136.72,208.433 C 136.719,204.467 139.931,201.249 143.897,201.247 C 147.864,201.244 151.08,204.457 151.084,208.423 C 151.084,208.426 151.084,208.43 151.084,208.433 z"
+               style="fill:#010101"
+               id="path2395" />
+          </g>
+        </g>
+        <g
+           id="g398">
+          <g
+             transform="translate(0,-10.7019)"
+             id="g3188">
+            <path
+               d="M 167.125,255.604 C 211.799,238.997 233.63,259.498 233.63,259.498"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path3182" />
+            <path
+               d="M 160.717,266.74 C 192.351,257.783 213.069,280.627 213.069,280.627"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path3184" />
+            <path
+               d="M 158.087,278.653 C 182.424,276.077 191.743,297.778 191.743,297.778"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path3186" />
+          </g>
+          <g
+             transform="matrix(-1,0,0,1,651.555,-10.7019)"
+             id="g3193">
+            <path
+               d="M 563.569,255.604 C 608.243,238.997 630.074,259.498 630.074,259.498"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path3195" />
+            <path
+               d="M 557.162,266.74 C 588.796,257.783 609.514,280.627 609.514,280.627"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path3197_4_" />
+            <path
+               d="M 554.531,278.653 C 578.869,276.077 588.188,297.778 588.188,297.778"
+               style="fill:none;stroke:#010101;stroke-width:4;stroke-linecap:round"
+               id="path3199" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <image
+       xlink:href="Leopard.png"
+       sodipodi:absref="C:\Users\Gail\Documents\Projects\Mini-Course\Notes\Leopard.png"
+       width="250.64595"
+       height="397.76425"
+       id="image3268"
+       x="415.83157"
+       y="99.004837" />
+    <g
+       id="g3770"
+       clip-path="url(#clipPath)">
+      <g
+         id="g3772">
+        <path
+           id="path3774"
+           d="M-261.63701 563.9731C-213.18571 573.66336 -52.327401 676.38011 -36.822986 686.07037M-36.822986 686.07037C-21.318571 695.76063 263.57506 1091.1232 102.71675 744.21193"
+           style="fill:none;stroke:#ffffff;stroke-opacity:1;stroke-width:10;filter:url(#filter);" />
+      </g>
+    </g>
+  </g>
+</svg>

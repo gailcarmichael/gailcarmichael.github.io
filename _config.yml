@@ -4,26 +4,27 @@ url: "https://gailcarmichael.com"
 baseurl: ""
 
 markdown: kramdown
-permalink: /news/:title/
 timezone: America/Toronto
 
 collections:
   pages:
     output: true
     permalink: /:path/
+  work:
+    output: true
+    permalink: /work/:name/
 
 defaults:
   - scope: { path: "" }
     values: { layout: "default" }
   - scope: { path: "", type: "pages" }
     values: { layout: "page" }
-  - scope: { path: "", type: "posts" }
-    values: { layout: "post" }
+  - scope: { path: "", type: "work" }
+    values: { layout: "case-study" }
 
 plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
-
 
 # Keep migration backups and tooling out of the built site
 exclude:

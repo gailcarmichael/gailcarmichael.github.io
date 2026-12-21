@@ -1,10 +1,11 @@
 primary:
   - { title: Work, url: /work/ }
-  - { title: Skills, url: /work/technical/ }
+  - { title: Experience, url: /experience/ }
   - { title: About, url: /about/ }
   - { title: Contact, url: /contact/ }
 academic:
-  - { title: Teaching, url: /teaching/ }
-  - { title: Research, url: /research/ }
-  - { title: Speaking, url: /speaking/ }
-  - { title: Awards, url: /awards/ }
+  - { title: Research, url: /academic/research/ }
+  - { title: Publications, url: /academic/publications/ }
+  - { title: Teaching, url: /academic/teaching/ }
+  - { title: Recognition, url: /academic/recognition/ }
+  - { title: Community, url: /academic/community/ }

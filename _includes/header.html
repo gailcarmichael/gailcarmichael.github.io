@@ -8,7 +8,7 @@
         {% endfor %}
       </ul>
       <ul class="nav nav-academic" aria-label="Academic">
-        <li class="nav-label">Academic</li>
+        <li class="nav-label"><a href="/academic/">Academic</a></li>
         {% for item in site.data.navigation.academic %}
         <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
         {% endfor %}
