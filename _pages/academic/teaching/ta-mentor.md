@@ -54,7 +54,7 @@ I received the following email from the Dean of Graduate Studies after the depar
 
 ## TA Mentor Workshops
 
-These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as [TA Mentor](/academic/teaching/ta-mentor/).  (I also held workshops lead by other facilitators, including faculty members.)
+These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as TA Mentor.  (I also held workshops lead by other facilitators, including faculty members.)
 
 - TA Day: Enhancing Student Learning (January 2011)
 - TA Day: Relearning and Reviewing Old Material (January 2011)

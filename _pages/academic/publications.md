@@ -6,9 +6,6 @@ redirect_from:
   - /node/101/
   - /node/36/
   - /research/publications/
-section: publications
-section_order: 1
-nav_title: "Publications"
 generated: true
 source_nodes: [36, 101, 100]
 ---

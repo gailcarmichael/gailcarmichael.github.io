@@ -8,15 +8,12 @@ redirect_from:
   - /node/95/
   - /node/96/
   - /speaking/
-section: publications
-section_order: 2
-nav_title: "Speaking"
 generated: true
 source_nodes: [96, 71, 73, 95, 80]
 ---
 I am an enthusiastic and experienced public speaker. If you'd like a talk to get underrepresented groups excited about computing or on computing education, connect with me on [LinkedIn](https://www.linkedin.com/in/gailcarmichael/).
 
-## Invited Talks
+### Invited Talks
 
 **How to Become a Computing Educator — and Why You'll Love It** (invited keynote speaker). [Canadian University Software Engineering Conference (CUSEC)](https://2026.cusec.net/speakers/gail-carmichael), Montreal, January 2026.
 
@@ -48,7 +45,7 @@ I am an enthusiastic and experienced public speaker. If you'd like a talk to get
 
 **Interactive Storytelling**. *Conference on Canadian Content in Speculative Arts and Literature (Can-Con)*, Ottawa, 2012. \[[slides](/sites/default/files/Interactive%20Storytelling.pdf)\]
 
-## Other
+### Other
 
 Carmichael, G. **A guild-based delivery model for continuing education in the workplace.** *Canadian Network for Innovation in Education 2021 Conference*, 2021.
 

@@ -22,6 +22,8 @@ nav_title: "Awards and honours"
 generated: true
 source_nodes: [8, 43, 49, 53, 54, 58, 65, 66, 67, 84, 87, 98, 99]
 ---
+See also [Media attention](/academic/recognition/media/), for coverage of my work in the press and online.
+
 ## Leadership Recognition
 
 - Celebrate HER Honoree (2012)

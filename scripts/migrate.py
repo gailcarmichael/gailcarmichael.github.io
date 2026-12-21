@@ -54,7 +54,7 @@ PAGES = [
  dict(dest="/technical-experience/projects/bms/", kind="page", title=None, section="technical", sec_order=4, parent="/technical-experience/projects/", nav="Bookstore management", parts=[("main","18")]),
  # ---- Academic: research
  dict(dest="/academic/research/", kind="page", title="Research", section="research", sec_order=1, nav="Overview",
-      parts=[("main","1"),("sec","51","Current projects"),("sec","44","Past projects"),("absorbed",["93","74"])]),
+      parts=[("main","1"),("sec","51","Recent projects"),("sec","44","Past projects"),("absorbed",["93","74"])]),
  dict(dest="/academic/research/cognitivear/", kind="page", title=None, section="research", sec_order=2, nav="Augmented reality and learning", parts=[("main","56"),("absorbed",["68"])]),
  dict(dest="/academic/research/nonlinear-story/", kind="page", title=None, section="research", sec_order=3, nav="Nonlinear story and games", parts=[("main","61"),("absorbed",["92"])]),
  dict(dest="/academic/research/storycsed/", kind="page", title=None, section="research", sec_order=4, nav="Story and CS education", parts=[("main","72")]),
@@ -64,15 +64,16 @@ PAGES = [
  dict(dest="/academic/research/suffixarrays/", kind="page", title=None, section="research", sec_order=8, nav="Suffix arrays", parts=[("main","47")]),
  dict(dest="/academic/research/graphics-applets/", kind="page", title=None, section="research", sec_order=9, nav="Graphics theory applets", parts=[("main","57")]),
  # ---- Academic: publications and speaking
- dict(dest="/academic/publications/", kind="page", title="Publications", section="publications", sec_order=1, nav="Publications",
+ dict(dest="/academic/publications/", kind="page", title="Publications", nav="Publications",
       parts=[("main","36"),("absorbed",["101","100"])]),
- dict(dest="/academic/speaking/", kind="page", title="Speaking", section="publications", sec_order=2, nav="Speaking",
+ dict(dest="/academic/speaking/", kind="page", title="Speaking", nav="Speaking", h3=True,
       parts=[("main","96"),("absorbed",["71","73","95","80"])]),
  # ---- Academic: teaching (the overview /academic/teaching/ is hand-written; certifications are archived in unpublished/)
  dict(dest="/academic/teaching/faculty-instructor/", kind="page", title=None, section="teaching", sec_order=2, nav="Faculty instructor", parts=[("main","90"),("absorbed",["81"])]),
  dict(dest="/academic/teaching/ta/", kind="page", title=None, section="teaching", sec_order=3, nav="Teaching assistant", parts=[("main","23")]),
  dict(dest="/academic/teaching/ta-mentor/", kind="page", title=None, section="teaching", sec_order=4, nav="TA mentor",
-      parts=[("main","24"),("tail","34","<h2>TA Mentor Workshops</h2>",0)]),
+      parts=[("main","24"),("tail","34","<h2>TA Mentor Workshops</h2>",0)],
+      post=[(r"as \[TA Mentor\]\([^)]*\)", "as TA Mentor")]),
  # ---- Learning Design Portfolio: philosophy and outreach feedback (moved from the teaching section)
  dict(dest="/learning-design/philosophy/", kind="page", title=None, section="learning", sec_order=2, nav="Teaching philosophy", parts=[("main","39")]),
  dict(dest="/learning-design/feedback/", kind="page", title="Outreach Feedback", section="learning", sec_order=45, nav="Outreach feedback", group="Outreach and workshops", no_redirects=True,
@@ -118,7 +119,10 @@ BODY_EDITS = {
        ("re_sub", r'\s*<li><a href="https://womenandtechcu[^"]*">[^<]*</a>[^<]*</li>', ""),
        ("re_sub", r'\s*<li><a href="http://www.cusec.net/">[^<]*</a>[^<]*</li>', ""),
        ("re_sub", r'\s*<li><a href="http://cuwise.blogspot.ca/2008/11[^"]*">[^<]*</a>[^<]*</li>', ""),
-       ("re_sub", r'<p>\s*Some of the links below[^<]*</p>', "<p>Service, volunteering, and leadership roles from my student years onward. Talks are on the <a href=\"/academic/speaking/\">Speaking</a> page, and competitions are under <a href=\"/academic/recognition/\">Recognition</a>.</p>"),
+       ("re_sub", r'<p>\s*Some of the links below[^<]*</p>', "<p>Service, volunteering, and leadership roles from my student years onward.</p>"),
+       ("re_sub", r"(?s)<h2>\s*Ongoing\s*</h2>\s*<ul>.*?</ul>\s*", ""),
+       ("re_sub", r"(<h2>\s*Outreach and Education\s*</h2>\s*<ul>)", r'\1\n<li>Computer science outreach (see <a href="/learning-design/outreach-workshops/">workshops</a>)</li>\n<li><a href="http://compscigail.blogspot.com">The Female Perspective of Computer Science</a> (blogger)</li>'),
+       ("re_sub", r"<h2>\s*Conference Leadership\s*</h2>\s*<ul>", r'<h2>Conference Leadership and Reviewing</h2>\n<ul>\n<li><a href="https://www.engage-csedu.org/">Engage CS Edu</a>, Reviewer</li>'),
        ("cut_from_re", r"<h2>\s*Technical and Entrepreneurship Competitions")],
  # Technical Experience: industry page intro, typo, in-page links to the Corel and Ross Video sections
  "14": [("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
@@ -147,7 +151,8 @@ BODY_EDITS = {
  "57": [("re_sub", r'\s*<a href="http://gailcarmichael\.com/processing/learngraphics2?/">[^<]*</a>\.?', ""),
         ("prepend", "<p><em>Note: the online demos of these applets are currently unavailable, because Java applets no longer run in modern browsers.</em></p>\n")],
  # Awards: fold in items that only existed as news stories (43, 49, 54, 65)
- "8": [("re_sub", r"\Z", "\n<h2>Competitions</h2>\n<ul>\n<li><a href=\"http://www.greatcanadianappathon.com/\">Great Canadian Appathon</a>: 48 hour mobile game development competition, Top 15 (2011)</li>\n<li><a href=\"http://imaginecup.com/\">Microsoft Imagine Cup</a>: Game Design (2011)</li>\n<li>Computer Science Games (2007)</li>\n<li>ACM Programming Contest (2006)</li>\n</ul>\n"),
+ "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n'),
+       ("re_sub", r"\Z", "\n<h2>Competitions</h2>\n<ul>\n<li><a href=\"http://www.greatcanadianappathon.com/\">Great Canadian Appathon</a>: 48 hour mobile game development competition, Top 15 (2011)</li>\n<li><a href=\"http://imaginecup.com/\">Microsoft Imagine Cup</a>: Game Design (2011)</li>\n<li>Computer Science Games (2007)</li>\n<li>ACM Programming Contest (2006)</li>\n</ul>\n"),
        ("replace", "<li>Celebrate HER Honoree (2012)</li>",
         "<li>Celebrate HER Honoree (2012)</li>\n\t<li>Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science (<a href=\"http://nicolchallenge.ca/final-results/\">finalists</a>, <a href=\"http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html\">my blog post</a>)</li>\n"
         "\t<li>Invited to join the <a href=\"http://anitaborg.org/about/who-we-are/\">Anita Borg Institute for Women in Technology Board of Advisors</a> (2010)</li>\n"
@@ -159,7 +164,7 @@ BODY_EDITS = {
        ("replace", "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>",
         "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>\n\t<li>Nominated for the Outstanding TA Award (2012), for TA work on the third-year 3D graphics game development course</li>")],
  # Research: fold in the PhD proposal story (93); replace the stale 'at left' sentence; Oxford comma in the leave list
- "1": [("re_sub", r"Part time student \([^<]*\)", "Part-time student. Began the PhD in September 2009; maternity leave from January to September 2012; work leave from September 2013 to April 2014; officially paused since September 2015"),
+ "1": [("re_sub", r"Part time student \([^<]*\)", "PhD is ABD, currently on pause"),
        ("replace", "<em>Publications and selected projects can be found at left.</em>",
         "<em>Publications are listed on the <a href=\"/academic/publications/\">Publications</a> page; selected projects are below.</em>"),
        ("replace", "<li>Thesis topic: emergent stories in games</li>",
@@ -363,7 +368,10 @@ def render(page):
         elif kind=="raw": out.append(to_md(part[1]))
         elif kind=="tail":
             n,marker=part[1],part[2]; dem=part[3] if len(part)>3 else 1; h=bodies[n]; assert marker in h; out.append(to_md(fix_body(h[h.index(marker):], nid_alias(n), dem)))
-    return "\n\n".join(x for x in out if x.strip()), srcs
+    text = "\n\n".join(x for x in out if x.strip())
+    for a,b in page.get("post",[]): text = re.sub(a,b,text)
+    if page.get("h3"): text = re.sub(r"(?m)^## ", "### ", text)
+    return text, srcs
 
 def redirects_for(page, srcs):
     r=[]

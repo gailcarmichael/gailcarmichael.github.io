@@ -10,16 +10,12 @@ nav_title: "Overview"
 generated: true
 source_nodes: [4]
 ---
-Service, volunteering, and leadership roles from my student years onward. Talks are on the [Speaking](/academic/speaking/) page, and competitions are under [Recognition](/academic/recognition/).
-
-## Ongoing
-
-- [Engage CS Edu](https://www.engage-csedu.org/) (reviewer)
-- Computer science outreach (see [workshops](/learning-design/outreach-workshops/))
-- [The Female Perspective of Computer Science](http://compscigail.blogspot.com) (blogger)
+Service, volunteering, and leadership roles from my student years onward.
 
 ## Outreach and Education
 
+- Computer science outreach (see [workshops](/learning-design/outreach-workshops/))
+- [The Female Perspective of Computer Science](http://compscigail.blogspot.com) (blogger)
 - Carleton University Women in Science and Engineering Mentor (2010-2013)
 - [Let's Talk Science](/academic/service/lets-talk-science/), volunteer presenter (2008-2011)
 
@@ -30,8 +26,9 @@ Service, volunteering, and leadership roles from my student years onward. Talks 
 - [Google Student Ambassador](https://www.google.com/edu/resources/programs/student-ambassador-program/) (2006-2009)
 - [Carleton Computer Science Society, President](/academic/service/ccss/) (2006-2007)
 
-## Conference Leadership
+## Conference Leadership and Reviewing
 
+- [Engage CS Edu](https://www.engage-csedu.org/), Reviewer
 - [Grace Hopper Celebration of Women in Computing](http://gracehopper.org/), Online Communities Committee (2010, 2015, 2016)
 - [Grace Hopper Celebration of Women in Computing](http://gracehopper.org/), Scholarship Reviewer (2014, 2015, 2016)
 - [Grace Hopper Celebration of Women in](http://gracehopper.org/) [Computing](http://gracehopper.org/), Co-Chair for Communities Committee (2012, 2013, 2014)

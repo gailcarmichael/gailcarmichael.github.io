@@ -20,7 +20,7 @@ source_nodes: [1, 51, 44, 93, 74]
 
 ### PhD Summary
 
-- Part-time student. Began the PhD in September 2009; maternity leave from January to September 2012; work leave from September 2013 to April 2014; officially paused since September 2015
+- PhD is ABD, currently on pause
 - Carleton University, [School of Computer Science](http://www.scs.carleton.ca)
 - Supervised by [David Mould](http://people.scs.carleton.ca/~mould/)
 - [Graphics, Imaging, and Gaming Lab](http://gigl.scs.carleton.ca)
@@ -40,7 +40,7 @@ source_nodes: [1, 51, 44, 93, 74]
 - Panoramic image matching
 - Augmented reality
 
-## Current projects
+## Recent projects
 
 This section includes information about a few of the research projects I'm currently working on.  Projects that are implementation-based can be found in the Technical Experience section's [Selected Projects](/technical-experience/projects/).
 
