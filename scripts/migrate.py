@@ -140,11 +140,45 @@ BODY_EDITS = {
  "36": [("replace", "Presentations</h3>\n\n<p>",
          "Presentations</h3>\n\n<p>Carmichael, G. <strong>More than a Bootcamp, Less than a Degree: A One-Year Program to Retrain Industry Employees as Developers</strong>. <em>ACM SIGCSE Technical Symposium on Computer Science Education 2019</em>. Lightning talk. [<a href=\"https://whova.com/embedded/session/sigcs_201902/501730/\">session</a>]</p>\n\n<p>")],
  # Creative: replace the 'will one day be expanded' stub with the photography items from stories 38 and 59
+ "25": [("regroup_media",)],
  "10": [("set", "<p>A small selection of my photography. For more, see <a href=\"http://www.flickr.com/photos/gailcarmichael/sets/\">my Flickr photos</a>.</p>\n"
          "<h2>Photography recognition</h2>\n<ul>\n"
          "<li>Local winner of Scott Kelby's Worldwide Photowalk in Kemptville, Ontario (2010), with my photo of a used bookstore owner. I took part with the <a href=\"http://ngphotoclub.ca\">photo club</a>; the photo is on <a href=\"http://worldwidephotowalk.com/walk/kemptville-on-canada-downtown/\">the walk's page</a>.</li>\n"
          "<li>\"<a href=\"http://www.flickr.com/photos/gailcarmichael/4280089110/\">Fishing at Sunset</a>\" was published in Our Canada magazine's \"More of Our Canada\" issue (2011), my first published photo.</li>\n</ul>")],
 }
+
+# Media Attention (node 25): regroup the 31 items by type, most employer-relevant first.
+# Each entry is (1-based item number in the original page, expected heading prefix).
+MEDIA_GROUPS = [
+ ("Education programs and industry", [(4,"Featured in article about Carleton Shopify"),(5,"Featured in article about Carleton alumni"),(6,"Featured in the GEreports")]),
+ ("Profiles and interviews", [(8,"Featured on TechGirls"),(9,"Featured for WinIT"),(14,"Profiled in Book"),(13,"Mentioned in Women of Influence"),(15,"Featured on STEMinist"),
+                              (12,"Featured in Research Article"),(23,"CBC Radio"),(11,"Video Interviewed"),(31,"Featured in Carleton Now")]),
+ ("Lists of women in tech to follow", [(3,"Listed as an Inspirational Woman"),(17,"Featured in The Huffington Post"),(24,"Top 5 List of Women Tech Leaders")]),
+ ("Events, panels and competitions", [(1,"Involvement with Male Allyship"),(16,"Honoured at Celebrate Her"),(10,"Featured in News Article about Go Code Girl"),
+                                      (19,"Featured in National Post"),(18,"Appathon Team Featured")]),
+ ("Blog recognition", [(2,"Highlighted as a STEM Blogger"),(7,"Listed on List of Tech Blogs"),(20,"The Top 50"),(21,"10 Terrific Tech Blogs"),
+                      (22,"Communications of ACM Blogroll"),(25,"I Love Your Blog"),(27,"Blog Mentioned in ACM SIGSOFT")]),
+ ("Videos, scholarships and other mentions", [(26,"I Am A Technical Woman"),(29,"Carleton School of Computer Science Video"),(28,"Carleton Donor Report"),(30,"2008 and 2009 Anita Borg")]),
+]
+def regroup_media(h):
+    parts = re.split(r"(?=<h[1-6]>)", h)
+    items = []
+    for p_ in parts:
+        if not p_.strip(): continue
+        m = re.match(r"<h([1-6])>\s*(.*?)\s*</h\1>", p_, re.S)
+        if m.group(1) == "3" and items:            # sub-quote that belongs to the previous item
+            items[-1][1] += p_.replace("<h3>", "<h4>").replace("</h3>", "</h4>"); continue
+        items.append([re.sub(r"\s+", " ", html.unescape(m.group(2))), p_[m.end():]])
+    used = set(); out = ["<p>Selected coverage, grouped by type.</p>"]
+    for gtitle, spec in MEDIA_GROUPS:
+        out.append(f"<h2>{gtitle}</h2>")
+        for num, prefix in spec:
+            title, body = items[num-1]
+            assert title.startswith(prefix), f"media item {num}: expected '{prefix}', found '{title}'"
+            used.add(num); out.append(f"<h3>{html.escape(title)}</h3>{body}")
+    assert used == set(range(1, len(items)+1)), f"media items not placed: {set(range(1,len(items)+1))-used}"
+    return "\n".join(out)
+
 def body_of(n):
     h = bodies.get(n, "").replace("\r\n", "\n")
     for op in BODY_EDITS.get(n, []):
@@ -155,6 +189,7 @@ def body_of(n):
         elif op[0]=="re_sub": h = re.sub(op[1], op[2], h)
         elif op[0]=="prepend": h = op[1] + h
         elif op[0]=="set": h = op[1]
+        elif op[0]=="regroup_media": h = regroup_media(h)
     return h
 # nodes that redirect somewhere without being rendered
 EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/experience/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
@@ -316,6 +351,9 @@ def write(page):
     return fname
 
 # ---------------------------------------------------------------- run
+# render everything first so a failure can never leave the site half-generated
+for _p in PAGES: render(_p)
+
 # remove previously generated files only
 for f in glob.glob(os.path.join(ROOT,"_pages","**","*.md"),recursive=True)+glob.glob(os.path.join(ROOT,"_learning","*.md")):
     if "generated: true" in open(f).read(2000): os.remove(f)
