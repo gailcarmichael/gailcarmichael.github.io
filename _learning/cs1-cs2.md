@@ -1,8 +1,10 @@
 ---
 title: "Introduction to Computer Science I and II"
-permalink: /work/cs1-cs2/
+permalink: /learning-design/cs1-cs2/
 layout: case-study
-order: 7
+category: courses
+list_page: false
+order: 3
 featured: false
 summary: "Design of the first two programming courses for computer science majors, including calendar descriptions, goals and structure."
 redirect_from:
@@ -17,12 +19,12 @@ source_nodes: [35, 94, 91]
 ---
 In this section:
 
-- [Introduction to Computer Science I](/work/cs1-cs2/)
-- [Introduction to Computer Science II](/work/cs1-cs2/)
-- [Introduction to Computational Thinking for Arts and Social Science Students](/work/intro-computational-thinking/)
-- [Learning to Program With Python](/work/learn-python/)
-- [One-Day Programming Workshops Using Processing](/work/processing-workshops/ "Create Interactive Art and More! Learn to Program with Processing")
-- [Computer Science and Games: Just for Girls!](/work/mini-course/)
+- [Introduction to Computer Science I](/learning-design/cs1-cs2/)
+- [Introduction to Computer Science II](/learning-design/cs1-cs2/)
+- [Introduction to Computational Thinking for Arts and Social Science Students](/learning-design/intro-computational-thinking/)
+- [Learning to Program With Python](/learning-design/learn-python/)
+- [One-Day Programming Workshops Using Processing](/learning-design/processing-workshops/ "Create Interactive Art and More! Learn to Program with Processing")
+- [Computer Science and Games: Just for Girls!](/learning-design/mini-course/)
 
 ## CS1
 

@@ -1,7 +1,9 @@
 ---
 title: "Gram's House: A Game for Girls and Computer Science"
-permalink: /work/grams-house/
+permalink: /learning-design/grams-house/
 layout: case-study
+category: games
+list_page: false
 order: 1
 featured: true
 summary: "Gram's House is a game designed to encourage middle school girls to see computer science in a new, positive light as well as learn real computer science skills through story and puzzle-based gameplay."
@@ -74,7 +76,9 @@ A pilot project lead by [Carolee Stewart](http://www.kean.edu/~cstewart/) at Kea
 
 ## Early Prototype Game (2010-2011)
 
-I and three other team members (Jacob Agar, Jamie Madill, and Matthew Shelley) originally designed Gram's House together.
+I and three other team members (Jacob Agar, Jamie Madill, and Matthew Shelley) originally designed Gram's House together. It began as a prototype for Microsoft's Imagine Cup competition, and we submitted the first demo version in March 2011.
+
+The game did not make it through the first round of the competition, but I knew there was something special about the overall design that hadn't quite been done before. In June 2011 I demoed it at the Games for Change Festival to get feedback and look for collaborators who could help develop it further, since the best parts of the design never made it into the demo.
 
 [Download the demo program](/sites/default/files/GramsHouse.zip) (zipped) and play the demo version of the game for yourself (Windows only).  You may need to download and install the [XNA Framework](http://www.microsoft.com/en-ca/download/details.aspx?id=20914) and [.NET Framework](http://www.microsoft.com/en-ca/download/details.aspx?id=17851).
 
@@ -109,40 +113,3 @@ Stewart-Gardiner, C., Carmichael, G., Latham, J., Lozano, N., Greene, J. **Influ
 Carmichael, G., Gee, E., Smith, G., Stewart-Gardiner, C. **New Perspectives on Gender-Inclusive Game Design**. *Grace Hopper Celebration of Women in Computing*, 2014. (panel, names alphabetical)
 
 Carmichael, G., Stewart-Gardiner, C. **Gram's House: Encouraging Girls to Consider Computer Science Through Games**.  Grace Hopper Celebration of Women in Computing, 2013.  \[[abstract](http://docs.google.com/document/d/1vkQ-qYG0s0Lak4PBmFPJHl_151_VDSNC4-dAYuHGtO8/edit#)\] \[[poster](/sites/default/files/GramsHouse-GHC-Poster.pdf)\]
-
-## Updates
-
-<article class="entry" markdown="1">
-
-### Gram's House NSF AISL Pathways Grants Funded
-
-<p class="meta"><time datetime="2014-08-19">August 19, 2014</time></p>
-
-[Gram's House](/work/grams-house/) is a research project I started several years ago with a prototype originally designed for Microsoft's Imagine Cup competition.  Since then, a core team has formed around the project, and we just got awarded two NSF Pathways grants for the [Advancing Informal STEM Learning](http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14555) program:
-
-- [The Role of Story in Games to Teach Computer Science Concepts to Middle School Girls](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1421806&HistoricalAwards=false)
-- [GrACE: A Procedurally Generated Puzzle Game to Stimulate Mindful and Collaborative Informal Learning to Transform Computer Science Education](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1422750&HistoricalAwards=false)
-
-I will be participating in the first project on story as a contractor.
-
-</article>
-
-<article class="entry" markdown="1">
-
-### Demoing Gram's House at Games for Change Festival 2011
-
-<p class="meta"><time datetime="2011-06-07">June 7, 2011</time></p>
-
-I'm very excited to announce that I'll be demoing [Gram's House](/work/grams-house/) at this year's [Games for Change Festival](http://gamesforchange.org/festival2011/).  Even though the game did not make it through the first round of the [Imagine Cup game design competition](http://imaginecup.com/competitions/game-design), I knew there was something special about the overall design that hasn't quite been done before.  And so, thanks to some awesome contacts, I now have an opportunity to get feedback on the demo we've made so far and maybe, if I'm lucky, find some collaborators who can help develop it further (after all, the best parts of the design never made it into the demo).
-
-</article>
-
-<article class="entry" markdown="1">
-
-### Gram's House: A Game For Girls and Computer Science
-
-<p class="meta"><time datetime="2011-03-07">March 7, 2011</time></p>
-
-Today my team and I submitted our first demo version of Gram's House, a game we designed to give girls a more positive perspective on computer science.  [The details](/work/grams-house/) are posted in the Research section's current projects.
-
-</article>

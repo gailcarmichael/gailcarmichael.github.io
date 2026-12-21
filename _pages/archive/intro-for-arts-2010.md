@@ -7,7 +7,7 @@ redirect_from:
 generated: true
 source_nodes: [40]
 ---
-This page shows the course content for the 2010 summer version.  To see the most up-to-date material, please visit [this page](/work/intro-computational-thinking/).
+This page shows the course content for the 2010 summer version.  To see the most up-to-date material, please visit [this page](/learning-design/intro-computational-thinking/).
 
 ### Course Outline
 

@@ -41,7 +41,7 @@ source_nodes: [1, 51, 44, 93, 74]
 This section includes information about a few of the research projects I'm currently working on.  Projects that are implementation-based can be found in the Work section's [Selected Projects](/experience/projects/).
 
 - [Coherent Emergent Stories](/academic/research/emergentstories/)
-- [Gram's House: A Game For Girls and Computer Science](/work/grams-house/)
+- [Gram's House: A Game For Girls and Computer Science](/learning-design/grams-house/)
 - [Computer Science Education and Story](/academic/research/storycsed/ "Teaching and Learning Computer Science Through Story")
 
 ## Past projects

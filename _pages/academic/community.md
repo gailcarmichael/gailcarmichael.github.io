@@ -18,13 +18,13 @@ Some of the links below go to descriptions found on this website.  Others simply
 ## Ongoing
 
 - [Engage CS Edu](https://www.engage-csedu.org/) (reviewer)
-- Computer science outreach (see [workshops](/work/outreach-workshops/))
+- Computer science outreach (see [workshops](/learning-design/outreach-workshops/))
 - [The Female Perspective of Computer Science](http://compscigail.blogspot.com) (blogger)
 - [North Grenville Photography Club](http://ngphotoclub.ca) (member, webmaster)
 
 ## Outreach and Education
 
-- [Girl Develop It! Ottawa](/work/outreach-workshops/) (Chapter Leader, instructor)
+- [Girl Develop It! Ottawa](/learning-design/outreach-workshops/) (Chapter Leader, instructor)
 - Carleton University Women in Science and Engineering Mentor (2010-2013)
 - [Let's Talk Science](/academic/community/), volunteer presenter (2008-2011)
 

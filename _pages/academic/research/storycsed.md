@@ -9,13 +9,13 @@ source_nodes: [72]
 ---
 ## NSF Pathways (AISL): The Role of Story in Games to Teach Computer Science Concepts to Middle School Girls
 
-As part of the [Gram's House](/work/grams-house/) project, we are researching the effect of story in analog educational games in teaching computer science concepts to middle school girls.  We hypothesize that some context or a story setting will make learning concepts easier than a completely abstract presentation, but we are unsure of whether a story with plot, themes, and character development will help or be a distraction.
+As part of the [Gram's House](/learning-design/grams-house/) project, we are researching the effect of story in analog educational games in teaching computer science concepts to middle school girls.  We hypothesize that some context or a story setting will make learning concepts easier than a completely abstract presentation, but we are unsure of whether a story with plot, themes, and character development will help or be a distraction.
 
 This research began September 2014 and will continue for two years with Pathways funding from NSF's [Advancement of Informal STEM Learning](http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14555) program.
 
 ## Pilot Study: Early Insights into Teaching Computer Science with Story to Middle School Girls
 
-In spring 2012, we decided to run a small study with our all-girls [mini-course](/work/mini-course/) participants.  We wanted to understand how story might affect the girls' ability to learn computer science concepts.  We did not end up publishing the work, but it did lead into further research with the NSF Pathways grant described above.
+In spring 2012, we decided to run a small study with our all-girls [mini-course](/learning-design/mini-course/) participants.  We wanted to understand how story might affect the girls' ability to learn computer science concepts.  We did not end up publishing the work, but it did lead into further research with the NSF Pathways grant described above.
 
 #### Abstract
 

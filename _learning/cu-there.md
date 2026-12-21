@@ -1,10 +1,12 @@
 ---
 title: "CU There: A QR-Code Campus Journey"
-permalink: /work/cu-there/
+permalink: /learning-design/cu-there/
 layout: case-study
-order: 8
+category: games
+list_page: false
+order: 2
 featured: false
-summary: "Thanks for your interest in CU There, a QR-code enabled journey that helps you learn Carleton University's buildings and services."
+summary: "A QR-code enabled journey that helps people learn Carleton University's buildings and services."
 redirect_from:
   - /carletonquest/
   - /cuthere/

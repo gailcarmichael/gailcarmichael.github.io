@@ -1,10 +1,12 @@
 ---
 title: "Introduction to Computational Thinking for Arts and Social Science Students"
-permalink: /work/intro-computational-thinking/
+permalink: /learning-design/intro-computational-thinking/
 layout: case-study
-order: 6
+category: courses
+list_page: false
+order: 2
 featured: false
-summary: "This page summarizes the course design as of Fall 2014. You can also see the course designs from 2010 and 2011."
+summary: "An introductory computational thinking course for arts and social science students, as it evolved from 2010 to 2014."
 redirect_from:
   - /node/28/
   - /node/89/
@@ -95,7 +97,7 @@ One of the things I attempted was to incorporate as many activities and videos i
 
 #### Course Content
 
-Details about the course content are available [here](/work/intro-computational-thinking/).
+Details about the course content are available [here](/learning-design/intro-computational-thinking/).
 
 #### Paper: Adding Computer Science to an Introductory Computing Class for Non-Majors
 

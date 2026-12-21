@@ -7,6 +7,8 @@ redirect_from:
 generated: true
 source_nodes: [57]
 ---
+*Note: the online demos of these applets are currently unavailable, because Java applets no longer run in modern browsers.*
+
 As part of my PhD comprehensive exams, I created two applets designed to help teach basic graphics theory to an undergraduate audience.  
  
 

@@ -33,7 +33,7 @@ January 2016 – December 2018
 
 September 2011 – present  
 **Instructor and Chapter Leader** (chapter on hold) – Girl Develop It! Ottawa, Ottawa, ON  
-\[[*more info*](/work/outreach-workshops/)\]
+\[[*more info*](/learning-design/outreach-workshops/)\]
 
 July 2013 – June 2015  
 **Faculty Instructor** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
@@ -41,7 +41,7 @@ July 2013 – June 2015
 
 May 2008, 2009, 2010, 2011, 2012, 2014, 2015  
 **Mini-Course Creator and Instructor** – [Carleton University](http://www.carleton.ca/) ([Enrichment Mini-Course Program](http://www.carleton.ca/emcp/)), Ottawa, ON  
-\[[*more info*](/work/mini-course/)\]
+\[[*more info*](/learning-design/mini-course/)\]
 
 April 2013 – September 2013  
 **Summer Camp Curriculum Developer** – [Canadian Science and Technology Museum](http://www.sciencetech.technomuses.ca/english/), Ottawa, ON
@@ -52,7 +52,7 @@ September 2007 - April 2009, September 2011 - December 2011, September 2012 - Ap
 
 May 2010 - June 2010, May 2011 - June 2011  
 **Contract Instructor** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
-\[[*more info*](/work/intro-computational-thinking/)\]
+\[[*more info*](/learning-design/intro-computational-thinking/)\]
 
 September 2009 - April 2010, September 2010 - April 2011  
 **Computer Science Teaching Assistant Mentor** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
@@ -68,17 +68,17 @@ General information about my assignments in TA'ing and contract instructing:
 - Instructor with Dev Degree (Shopify/Carleton University partnership) (September 2016 - December 2018)
 - [Faculty Instructor](/academic/teaching/) (July 2013 - June 2015)
 - [Teaching Assistant](/academic/teaching/ "Teaching Assistant") (Fall 2007 - Winter 2009, Fall 2011, Fall 2012 - Winter 2013)
-- [Contract Instructor](/work/intro-computational-thinking/ "Contract Instructor") (Summer 2010, 2011)
-- [Mini-Course Designer and Instructor](/work/mini-course/ "Mini-Course Designer and Instructor") (May 2008 - 2012, May 2014 - present)
+- [Contract Instructor](/learning-design/intro-computational-thinking/ "Contract Instructor") (Summer 2010, 2011)
+- [Mini-Course Designer and Instructor](/learning-design/mini-course/ "Mini-Course Designer and Instructor") (May 2008 - 2012, May 2014 - present)
 - [TA Mentor](/academic/teaching/ "TA Mentor") (Fall 2009 - April 2011)
 
 ### Outreach
 
 In addition to formal teaching assignments, I have lead many outreach activities.  Some of these are described elsewhere:
 
-- [Workshops](/work/outreach-workshops/)
+- [Workshops](/learning-design/outreach-workshops/)
 - [Let's Talk Science](/academic/community/)
-- [Girl Develop It](/work/outreach-workshops/)
+- [Girl Develop It](/learning-design/outreach-workshops/)
 
 ## Teaching Assistant
 
@@ -173,6 +173,20 @@ I received the following email from the Dean of Graduate Studies after the depar
 
 You can see more feedback [here](/academic/teaching/feedback/).
 
+### TA Mentor Workshops
+
+These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as [TA Mentor](/academic/teaching/).  (I also held workshops lead by other facilitators, including faculty members.)
+
+- TA Day: Enhancing Student Learning (January 2011)
+- TA Day: Relearning and Reviewing Old Material (January 2011)
+- Handling Difficult Situations (November 2010)
+- Assessment: Creating Assignments, Grading Consistently (October 2010)
+- Teaching During Office Hours (September 2010)
+- Help! Nobody Understands My Lecture! (March 2010)
+- Techniques for Teaching Computer Science Concepts (November 2009) \[[more info](http://compscigail.blogspot.com/2009/11/teaching-cs-concepts.html)\]
+- Grading (with faculty guest speaker) (October 2009)
+- Effective Office Hours (September 2009)
+
 ## Faculty Instructor
 
 #### Introduction to Computer Science I (Fall 2013, Fall 2014)
@@ -181,7 +195,7 @@ From the undergraduate calendar:
 
 > A first course in programming emphasizing problem solving and computational thinking. Topics include pseudocode, variables, conditionals, iteration, arrays, objects, functions, sorting, searching, and simulation.
 
-I have taught both the major and non-major sections of this course using [Processing](http://processing.org/).  [Read more about my course design](/work/cs1-cs2/).
+I have taught both the major and non-major sections of this course using [Processing](http://processing.org/).  [Read more about my course design](/learning-design/cs1-cs2/).
 
 #### Introduction to Computer Science II (Fall 2014, Winter 2014, Winter 2015)
 
@@ -189,7 +203,7 @@ From the undergraduate calendar:
 
 > A second course in programming emphasizing problem solving and computational thinking in an object-oriented language. Topics include abstraction, mutable data structures, methods, inheritance, polymorphism, recursion, program efficiency, testing and debugging.
 
-I have taught this course to both majors and non-majors.  In Fall 2014, I redesigned the course, partly to be a better bridge between the first programming course and the next course students will progress to in second year (Introduction to Systems Programming).  The course begins with C++ and moves to Java.  [Read more about my course design](/work/cs1-cs2/).
+I have taught this course to both majors and non-majors.  In Fall 2014, I redesigned the course, partly to be a better bridge between the first programming course and the next course students will progress to in second year (Introduction to Systems Programming).  The course begins with C++ and moves to Java.  [Read more about my course design](/learning-design/cs1-cs2/).
 
 #### Introduction to Systems Programming (Winter 2014)
 
@@ -213,7 +227,7 @@ To appear in the 2015 undergraduate calendar:
 
 > An introduction to computational thinking and its applications to the arts and social sciences. Students will gain computational thinking skills by exploring data representation, basic programming concepts, a selection of algorithms, and advanced usage of software packages for the arts and social sciences.
 
-I recently designed this course to move from learning about software usage to gaining computational thinking skills (including programming).  [Read more about the course design](/work/intro-computational-thinking/).
+I recently designed this course to move from learning about software usage to gaining computational thinking skills (including programming).  [Read more about the course design](/learning-design/intro-computational-thinking/).
 
 ## News
 
@@ -255,4 +269,4 @@ Current description of [Mindtrust Leadership Development Program](https://carlet
 
 - [Teaching philosophy](/academic/teaching/philosophy/)
 - [Feedback from students and participants](/academic/teaching/feedback/)
-- Course and workshop design: see [Work](/work/)
+- Course and workshop design: see [Learning Design](/learning-design/)

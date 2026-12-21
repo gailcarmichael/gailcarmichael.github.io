@@ -25,22 +25,22 @@ alias = {a["source"][5:]: a["alias"] for a in d.tbl("url_alias") if a["source"].
 #   ("entries", "Heading", [nids])  dated news items under an h2
 PAGES = [
  # ---- Work case studies
- dict(dest="/work/grams-house/", kind="work", title="Gram's House: A Game for Girls and Computer Science", order=1, featured=True,
-      parts=[("main","50"),("entries","Updates",["52","55","88"])]),
- dict(dest="/work/mini-course/", kind="work", title="Computer Science and Games: Just for Girls!", order=2, featured=True,
+ dict(dest="/learning-design/grams-house/", kind="work", title="Gram's House: A Game for Girls and Computer Science", category="games", order=1, featured=True,
+      parts=[("main","50"),("absorbed",["52","55","88"])]),
+ dict(dest="/learning-design/mini-course/", kind="work", title="Computer Science and Games: Just for Girls!", category="outreach", order=1, featured=True,
       parts=[("main","41"),("sec","29","Teaching the mini-course")]),
- dict(dest="/work/processing-workshops/", kind="work", title="One-Day Programming Workshops Using Processing", order=3, featured=True,
+ dict(dest="/learning-design/processing-workshops/", kind="work", title="One-Day Programming Workshops Using Processing", category="outreach", order=2, featured=True,
       parts=[("main","78"),("sec","70","Workshop materials")]),
- dict(dest="/work/learn-python/", kind="work", title="Learn to Program With Python", order=4,
+ dict(dest="/learning-design/learn-python/", kind="work", title="Learn to Program With Python", category="outreach", order=3,
       parts=[("main","86"),("sec","85","Lesson materials")]),
- dict(dest="/work/outreach-workshops/", kind="work", title="Outreach Workshops", order=5,
-      parts=[("main","34"),("sec","62",None),("entries","Updates",["63","79"])]),
- dict(dest="/work/intro-computational-thinking/", kind="work", title="Introduction to Computational Thinking for Arts and Social Science Students", order=6,
+ dict(dest="/learning-design/outreach-workshops/", kind="work", title="Outreach Workshops", category="outreach", list_page=True, order=9,
+      parts=[("main","34"),("sec","62",None),("absorbed",["63","79"])]),
+ dict(dest="/learning-design/intro-computational-thinking/", kind="work", title="Introduction to Computational Thinking for Arts and Social Science Students", category="courses", order=2,
       parts=[("main","89"),("sec","28","Teaching the course"),
              ("raw","<h2>Earlier versions</h2>\n<ul><li><a href=\"/archive/intro-for-arts-2010/\">Summer 2010 version</a></li>\n<li><a href=\"/archive/intro-for-arts-2011/\">Summer 2011 version</a></li></ul>")]),
- dict(dest="/work/cs1-cs2/", kind="work", title="Introduction to Computer Science I and II", order=7,
+ dict(dest="/learning-design/cs1-cs2/", kind="work", title="Introduction to Computer Science I and II", category="courses", order=3,
       parts=[("main","35"),("sec","94","CS1"),("sec","91","CS2")]),
- dict(dest="/work/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", order=8,
+ dict(dest="/learning-design/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", category="games", order=2,
       parts=[("main","75"),("sec","82","Version 2")]),
  # ---- Experience
  dict(dest="/experience/", kind="page", title="Experience",
@@ -66,9 +66,9 @@ PAGES = [
  dict(dest="/academic/publications/", kind="page", title="Publications and Talks",
       parts=[("main","36"),("sec","96","Speaking"),("entries","Talk announcements",["71","73","95","80","100","101"])]),
  dict(dest="/academic/teaching/", kind="page", title="Teaching",
-      parts=[("main","2"),("sec","27",None),("sec","23",None),("sec","24",None),("sec","90",None),
+      parts=[("main","2"),("sec","27",None),("sec","23",None),("sec","24",None),("tail","34","<h2>TA Mentor Workshops</h2>"),("sec","90",None),
              ("entries","News",["81"]),("sec","33",None),
-             ("raw","<h2>More</h2>\n<ul><li><a href=\"/academic/teaching/philosophy/\">Teaching philosophy</a></li>\n<li><a href=\"/academic/teaching/feedback/\">Feedback from students and participants</a></li>\n<li>Course and workshop design: see <a href=\"/work/\">Work</a></li></ul>")]),
+             ("raw","<h2>More</h2>\n<ul><li><a href=\"/academic/teaching/philosophy/\">Teaching philosophy</a></li>\n<li><a href=\"/academic/teaching/feedback/\">Feedback from students and participants</a></li>\n<li>Course and workshop design: see <a href=\"/learning-design/\">Learning Design</a></li></ul>")]),
  dict(dest="/academic/teaching/philosophy/", kind="page", title=None, parts=[("main","39")]),
  dict(dest="/academic/teaching/feedback/", kind="page", title=None, parts=[("main","42")]),
  dict(dest="/academic/recognition/", kind="page", title="Recognition",
@@ -83,11 +83,41 @@ PAGES = [
  dict(dest="/archive/previous-teaching-philosophy/", kind="page", title=None, parts=[("main","64")]),
 ]
 SUMMARY_OVERRIDE = {
- "/work/cs1-cs2/": "Design of the first two programming courses for computer science majors, including calendar descriptions, goals and structure.",
- "/work/processing-workshops/": "One-day workshops that teach beginners programming concepts through interactive art with Processing.",
+ "/learning-design/mini-course/": "A week-long computer science and games mini-course for grade eight girls, run through Carleton University's Enrichment Mini-Course Program.",
+ "/learning-design/processing-workshops/": "One-day workshops that teach beginners programming concepts through interactive art with Processing.",
+ "/learning-design/learn-python/": "A two-part beginner course on programming with Python, first offered through Girl Develop It Ottawa in June 2014.",
+ "/learning-design/outreach-workshops/": "The workshops I have designed and delivered through Shopify, CU-WISE and other opportunities.",
+ "/learning-design/intro-computational-thinking/": "An introductory computational thinking course for arts and social science students, as it evolved from 2010 to 2014.",
+ "/learning-design/cs1-cs2/": "Design of the first two programming courses for computer science majors, including calendar descriptions, goals and structure.",
+ "/learning-design/cu-there/": "A QR-code enabled journey that helps people learn Carleton University's buildings and services.",
 }
+# Per-node edits applied to the source HTML before conversion
+BODY_EDITS = {
+ # outreach page: TA Mentor workshops are not outreach; they move to the Teaching page
+ "34": [("cut_from_re", r"<h2>\s*TA Mentor Workshops</h2>")],
+ # workshop materials: the personal Processing projects are unpublished (Java applets no longer run)
+ "70": [("cut_from_re", r"<h2>\s*Examples of My Processing Projects")],
+ # fold the 2011 update stories (52, 55, 88) into the Gram's House prototype section
+ "50": [("replace", "originally designed Gram's House together.</p>",
+         "originally designed Gram's House together. It began as a prototype for Microsoft's Imagine Cup competition, and we submitted the first demo version in March 2011.</p>\n\n"
+         "<p>The game did not make it through the first round of the competition, but I knew there was something special about the overall design that hadn't quite been done before. "
+         "In June 2011 I demoed it at the Games for Change Festival to get feedback and look for collaborators who could help develop it further, since the best parts of the design never made it into the demo.</p>")],
+ # applet demos are unpublished for now
+ "57": [("re_sub", r'\s*<a href="http://gailcarmichael\.com/processing/learngraphics2?/">[^<]*</a>\.?', ""),
+        ("prepend", "<p><em>Note: the online demos of these applets are currently unavailable, because Java applets no longer run in modern browsers.</em></p>\n")],
+}
+def body_of(n):
+    h = bodies.get(n, "")
+    for op in BODY_EDITS.get(n, []):
+        if op[0]=="cut_from_re":
+            m = re.search(op[1], h); assert m, f"edit marker not found in node {n}"; h = h[:m.start()]
+        elif op[0]=="replace":
+            assert op[1] in h, f"replace target not found in node {n}"; h = h.replace(op[1], op[2])
+        elif op[0]=="re_sub": h = re.sub(op[1], op[2], h)
+        elif op[0]=="prepend": h = op[1] + h
+    return h
 # nodes that redirect somewhere without being rendered
-EXTRA_REDIRECTS = {"69": "/work/processing-workshops/", "20": "/experience/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
+EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/experience/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
 
 # ----------------------------------------------------------------- url maps
@@ -96,6 +126,7 @@ for p in PAGES:
     for part in p["parts"]:
         if part[0] in ("main","sec"): ids=[part[1]]
         elif part[0]=="entries": ids=part[2]
+        elif part[0]=="absorbed": ids=part[1]
         else: continue
         for i in ids: node_dest.setdefault(i, p["dest"])
 for i,dst in EXTRA_REDIRECTS.items(): node_dest.setdefault(i, dst)
@@ -118,7 +149,7 @@ def real_paths():
             s.add(rel); s.add(rel+"/")
     return s
 REAL = real_paths()
-NEW_URLS = {p["dest"] for p in PAGES} | {"/work/","/academic/","/about/","/contact/","/","/archive/","/work/dev-degree/","/experience/"}
+NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/about/","/contact/","/","/archive/","/learning-design/dev-degree/","/experience/"}
 
 unresolved = []
 def norm(path):
@@ -182,21 +213,24 @@ def render(page):
     for part in page["parts"]:
         if part[0] in ("main","sec"): srcs.append(part[1])
         elif part[0]=="entries": srcs += part[2]
+        elif part[0]=="absorbed": srcs += part[1]
     for part in page["parts"]:
         kind=part[0]
         if kind=="main":
-            n=part[1]; out.append(to_md(fix_body(bodies.get(n,""), nid_alias(n), 0)))
+            n=part[1]; out.append(to_md(fix_body(body_of(n), nid_alias(n), 0)))
         elif kind=="sec":
             n,head=part[1],part[2]; head = head or html.unescape(nodes[n]["title"])
-            out.append(f"## {head}\n\n"+to_md(fix_body(bodies.get(n,""), nid_alias(n), 1)))
+            out.append(f"## {head}\n\n"+to_md(fix_body(body_of(n), nid_alias(n), 1)))
         elif kind=="entries":
             head,ids=part[1],part[2]
             ids=sorted(ids,key=lambda i:int(nodes[i]["created"]),reverse=True)
             ents=[f"## {head}"]
             for n in ids:
-                ents.append(f'<article class="entry" markdown="1">\n\n### {html.unescape(nodes[n]["title"])}\n\n<p class="meta"><time datetime="{dateiso(n)}">{datestr(n)}</time></p>\n\n'+to_md(fix_body(bodies.get(n,""), nid_alias(n), 2))+"\n\n</article>")
+                ents.append(f'<article class="entry" markdown="1">\n\n### {html.unescape(nodes[n]["title"])}\n\n<p class="meta"><time datetime="{dateiso(n)}">{datestr(n)}</time></p>\n\n'+to_md(fix_body(body_of(n), nid_alias(n), 2))+"\n\n</article>")
             out.append("\n\n".join(ents))
         elif kind=="raw": out.append(to_md(part[1]))
+        elif kind=="tail":
+            n,marker=part[1],part[2]; h=bodies[n]; assert marker in h; out.append(to_md(fix_body(h[h.index(marker):], nid_alias(n), 1)))
     return "\n\n".join(x for x in out if x.strip()), srcs
 
 def redirects_for(page, srcs):
@@ -225,12 +259,12 @@ def write(page):
     summ = SUMMARY_OVERRIDE.get(page["dest"], summ)
     fm = ["---", f"title: {yml(title)}", f"permalink: {page['dest']}"]
     if page["kind"]=="work":
-        fm += [f"layout: case-study", f"order: {page['order']}", f"featured: {'true' if page.get('featured') else 'false'}", f"summary: {yml(summ)}"]
+        fm += [f"layout: case-study", f"category: {page['category']}", f"list_page: {'true' if page.get('list_page') else 'false'}", f"order: {page['order']}", f"featured: {'true' if page.get('featured') else 'false'}", f"summary: {yml(summ)}"]
     rd = redirects_for(page, srcs)
     if rd: fm += ["redirect_from:"] + [f"  - {x}" for x in rd]
     fm += ["generated: true", "source_nodes: [" + ", ".join(srcs) + "]", "---", ""]
     if page["kind"]=="work":
-        fname = os.path.join(ROOT,"_work", page["dest"].strip("/").split("/",1)[1].strip("/")+".md")
+        fname = os.path.join(ROOT,"_learning", page["dest"].strip("/").split("/",1)[1].strip("/")+".md")
     else:
         fname = os.path.join(ROOT,"_pages", page["dest"].strip("/")+".md")
     os.makedirs(os.path.dirname(fname),exist_ok=True)
@@ -239,7 +273,7 @@ def write(page):
 
 # ---------------------------------------------------------------- run
 # remove previously generated files only
-for f in glob.glob(os.path.join(ROOT,"_pages","**","*.md"),recursive=True)+glob.glob(os.path.join(ROOT,"_work","*.md")):
+for f in glob.glob(os.path.join(ROOT,"_pages","**","*.md"),recursive=True)+glob.glob(os.path.join(ROOT,"_learning","*.md")):
     if "generated: true" in open(f).read(2000): os.remove(f)
 
 written=[write(p) for p in PAGES]

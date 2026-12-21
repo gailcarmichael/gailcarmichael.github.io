@@ -1,10 +1,12 @@
 ---
 title: "Computer Science and Games: Just for Girls!"
-permalink: /work/mini-course/
+permalink: /learning-design/mini-course/
 layout: case-study
-order: 2
+category: outreach
+list_page: false
+order: 1
 featured: true
-summary: "I designed a week-long mini-course for grade eight girls as part of Carleton University's Enrichment Mini-Course Program. More information about this teaching assignment is here, and the course content (including…"
+summary: "A week-long computer science and games mini-course for grade eight girls, run through Carleton University's Enrichment Mini-Course Program."
 redirect_from:
   - /node/29/
   - /node/41/
@@ -13,7 +15,7 @@ redirect_from:
 generated: true
 source_nodes: [41, 29]
 ---
-I designed a week-long mini-course for grade eight girls as part of Carleton University's Enrichment Mini-Course Program.  More information about this teaching assignment is [here](/work/mini-course/), and the course content (including slides) is [here](/mini-course/).
+I designed a week-long mini-course for grade eight girls as part of Carleton University's Enrichment Mini-Course Program.  More information about this teaching assignment is [here](/learning-design/mini-course/), and the course content (including slides) is [here](/mini-course/).
 
 ## Teaching the mini-course
 

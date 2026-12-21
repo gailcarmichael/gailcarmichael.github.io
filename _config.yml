@@ -10,16 +10,16 @@ collections:
   pages:
     output: true
     permalink: /:path/
-  work:
+  learning:
     output: true
-    permalink: /work/:name/
+    permalink: /learning-design/:name/
 
 defaults:
   - scope: { path: "" }
     values: { layout: "default" }
   - scope: { path: "", type: "pages" }
     values: { layout: "page" }
-  - scope: { path: "", type: "work" }
+  - scope: { path: "", type: "learning" }
     values: { layout: "case-study" }
 
 plugins:
@@ -35,3 +35,4 @@ exclude:
   - README.md
   - scripts
   - docs
+  - unpublished

@@ -1,8 +1,10 @@
 ---
 title: "One-Day Programming Workshops Using Processing"
-permalink: /work/processing-workshops/
+permalink: /learning-design/processing-workshops/
 layout: case-study
-order: 3
+category: outreach
+list_page: false
+order: 2
 featured: true
 summary: "One-day workshops that teach beginners programming concepts through interactive art with Processing."
 redirect_from:
@@ -34,7 +36,7 @@ After, students can choose from four step-by-step tutorials (one of which is muc
 
 ## Create Interactive Art and More! Learn to Program with Processing
 
-This version of the workshop was given to adult women through [Girl Develop It](/work/outreach-workshops/).  The slides and tutorials are [available here](/work/processing-workshops/).
+This version of the workshop was given to adult women through [Girl Develop It](/learning-design/outreach-workshops/).  The slides and tutorials are [available here](/learning-design/processing-workshops/).
 
 ## Go Code Girl
 
@@ -54,12 +56,3 @@ In April 2013, I was contracted to design and teach a one day programming worksh
 | [Virtual Pet](https://docs.google.com/document/pub?id=13GTT-GfjaJHvHY0-WkzDbRrZBJy5pWi_yLstExjdGeA) | A cute little monster will follow your mouse around like a good loyal pet. | [Example Link](/processing/workshop/VirtualPet/) | \*\* |
 | [Sound Waves](https://docs.google.com/document/pub?id=1cnU7bhEzVnjHDtq1-1FLzx42mj1PqbTkXJfoedlM0yM) | Clicking on the screen results in a sound playing and a colourful circular wave emanating from the click location. | [Example Link](/processing/workshop/SoundWaves/) | \*\* |
 | [Memory Game](https://docs.google.com/document/pub?id=1q0Q9D2hpmBAHHgOuIH10d70TokbI9geRBLWLItUGD0M) | Play a game where the computer highlights a sequence of circles that the user must mimic afterwards. | [Example Link](/processing/workshop/MemoryGame/) | \*\*\*\* |
-
- 
-
-### Examples of My Processing Projects
-
-- [Pirate Cooking Game](/processing/piratecooking/)
-- [Pianoman Game](/processing/pianoman/)
-- [Bottle Sort Game](/processing/bottlesort/)
-- [Graphics Theory Educational Applets](/academic/research/graphics-applets/)

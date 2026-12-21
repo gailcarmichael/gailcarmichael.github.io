@@ -9,7 +9,7 @@ source_nodes: [60]
 ---
 This page represents the 2011 version of the course. To see the course material from the summer 2010 version, please [go here](/archive/intro-for-arts-2010/).
 
-To get more details about the teaching assignment in general, including a link to a paper summarizing the 2010 course, [go here](/work/intro-computational-thinking/).
+To get more details about the teaching assignment in general, including a link to a paper summarizing the 2010 course, [go here](/learning-design/intro-computational-thinking/).
 
 ### Introduction
 

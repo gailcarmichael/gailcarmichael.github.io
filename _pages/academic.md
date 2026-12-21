@@ -10,4 +10,4 @@ permalink: /academic/
   <li><a href="/academic/recognition/">Recognition</a>: awards and media</li>
   <li><a href="/academic/community/">Community involvement</a></li>
 </ul>
-<p>The course and workshop design from this period is described as case studies under <a href="/work/">Work</a>.</p>
+<p>The course and workshop design from this period is described as case studies under <a href="/learning-design/">Learning Design</a>.</p>

@@ -167,7 +167,7 @@ I was interviewed and profiled for the [STEMinist](http://www.steminist.com/) we
 
 ### Honoured at Celebrate Her 2012
 
-It was announced on Twitter that Serena Ngai and I were nominated for [Celebrate Her](http://celebrateher.org/) for our work with [Girl Develop It Ottawa](/work/outreach-workshops/):
+It was announced on Twitter that Serena Ngai and I were nominated for [Celebrate Her](http://celebrateher.org/) for our work with [Girl Develop It Ottawa](/learning-design/outreach-workshops/):
 
 > Meet GirlDevelopItOttawa founders @[SerenaNgai](https://twitter.com/SerenaNgai) + @[GailCarmichael](https://twitter.com/GailCarmichael) nominated for [\#CHER2012](https://twitter.com/search/%2523CHER2012) by @[robdup](https://twitter.com/robdup) @[kristopherwong](https://twitter.com/kristopherwong) [ow.ly/8qlth](http://t.co/DRLzWU9l "http://ow.ly/8qlth")
 >

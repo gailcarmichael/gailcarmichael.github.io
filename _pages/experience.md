@@ -7,6 +7,7 @@ redirect_from:
   - /node/21/
   - /node/22/
   - /node/97/
+  - /work/
   - /work/employment/corel/
   - /work/employment/rossvideo/
   - /work/technical/

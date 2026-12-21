@@ -1,5 +1,5 @@
 primary:
-  - { title: Work, url: /work/ }
+  - { title: Learning Design, url: /learning-design/ }
   - { title: Experience, url: /experience/ }
   - { title: About, url: /about/ }
   - { title: Contact, url: /contact/ }

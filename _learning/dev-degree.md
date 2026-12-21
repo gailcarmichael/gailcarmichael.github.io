@@ -1,7 +1,9 @@
 ---
 title: Dev Degree at Shopify
-permalink: /work/dev-degree/
-order: 0
+permalink: /learning-design/dev-degree/
+category: courses
+list_page: false
+order: 1
 featured: true
 summary: "Placeholder: a case study on teaching in Shopify's Dev Degree program is still to be written."
 ---

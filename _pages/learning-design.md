@@ -1,0 +1,35 @@
+---
+title: Learning Design
+permalink: /learning-design/
+---
+<p class="note">Courses, games and programs I have designed and taught. Dev Degree and more recent work are still to come.</p>
+
+{% assign courses = site.learning | where: "category", "courses" | sort: "order" %}
+{% assign games = site.learning | where: "category", "games" | sort: "order" %}
+{% assign outreach = site.learning | where: "category", "outreach" | where: "list_page", false | sort: "order" %}
+{% assign outreach_all = site.learning | where: "list_page", true | first %}
+
+## Academic courses and programs
+<ul class="cards">
+{% for item in courses %}
+  <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
+{% endfor %}
+</ul>
+
+## Educational games
+<ul class="cards">
+{% for item in games %}
+  <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
+{% endfor %}
+</ul>
+
+## Outreach and workshops
+Selected projects:
+
+<ul class="cards">
+{% for item in outreach %}
+  <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
+{% endfor %}
+</ul>
+
+{% if outreach_all %}Looking for more? See the [full list of outreach workshops and events]({{ outreach_all.url }}).{% endif %}
