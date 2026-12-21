@@ -4,6 +4,9 @@ permalink: /academic/research/panoramas/
 redirect_from:
   - /node/45/
   - /research/projects/panoramas/
+section: research
+section_order: 6
+nav_title: "Panoramas and photos"
 generated: true
 source_nodes: [45]
 ---

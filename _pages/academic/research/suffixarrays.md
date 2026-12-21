@@ -4,6 +4,9 @@ permalink: /academic/research/suffixarrays/
 redirect_from:
   - /node/47/
   - /research/projects/suffixarrays/
+section: research
+section_order: 8
+nav_title: "Suffix arrays"
 generated: true
 source_nodes: [47]
 ---

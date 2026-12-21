@@ -11,6 +11,9 @@ redirect_from:
   - /work/employment/corel/
   - /work/employment/rossvideo/
   - /work/technical/
+section: experience
+section_order: 1
+nav_title: "Experience"
 generated: true
 source_nodes: [14, 21, 22, 16, 97]
 ---
@@ -111,7 +114,6 @@ Visit my [personal GitHub](https://github.com/gailcarmichael).
 
 **Other Languages** HTML, CSS, XML, Racket, Prolog
 
-###   
 Libraries and Frameworks
 
 ﻿**Ruby on Rails** Web development
@@ -122,24 +124,11 @@ Libraries and Frameworks
 
 **Microsoft XNA Framework** Game development
 
-###   
 Development Tools
 
 **Development Environments** Visual Studio, Xcode, Eclipse, Matlab
 
 **Version Control** SVN, CVS, git
-
-## Later career
-
-<article class="entry" markdown="1">
-
-### Joining Shopify
-
-<p class="meta"><time datetime="2015-07-06">July 6, 2015</time></p>
-
-On June 30, I wrapped up my two-year term as a faculty instructor in the [School of Computer Science](http://scs.carleton.ca), [Carleton University](http://carleton.ca).  On July 13, I am excited to be joining [Shopify](http://shopify.com) as a software developer on the Merchant Analytics team.
-
-</article>
 
 ## Earlier technical projects
 

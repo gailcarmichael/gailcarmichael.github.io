@@ -43,40 +43,51 @@ PAGES = [
  dict(dest="/learning-design/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", category="games", order=2,
       parts=[("main","75"),("sec","82","Version 2")]),
  # ---- Experience
- dict(dest="/experience/", kind="page", title="Experience",
-      parts=[("main","14"),("sec","21",None),("sec","22",None),("sec","16","Technical skills"),
-             ("entries","Later career",["97"]),
+ dict(dest="/experience/", kind="page", title="Experience", section="experience", sec_order=1, nav="Experience",
+      parts=[("main","14"),("sec","21",None),("sec","22",None),("sec","16","Technical skills"),("absorbed",["97"]),
              ("raw","<h2>Earlier technical projects</h2>\n<p>Course-era software projects are collected under <a href=\"/experience/projects/\">Selected projects</a>.</p>")]),
- dict(dest="/experience/projects/", kind="page", title="Selected Projects", parts=[("main","17")]),
- dict(dest="/experience/projects/eps/", kind="page", title=None, parts=[("main","15")]),
- dict(dest="/experience/projects/bms/", kind="page", title=None, parts=[("main","18")]),
- dict(dest="/experience/projects/streetsom/", kind="page", title=None, parts=[("main","19")]),
- dict(dest="/experience/projects/3dslice/", kind="page", title=None, parts=[("main","26")]),
- # ---- Academic
- dict(dest="/academic/research/", kind="page", title="Research",
-      parts=[("main","1"),("sec","51","Current projects"),("sec","44","Past projects"),("entries","News",["93","74"])]),
- dict(dest="/academic/research/cognitivear/", kind="page", title=None, parts=[("main","56"),("entries","News",["68"])]),
- dict(dest="/academic/research/nonlinear-story/", kind="page", title=None, parts=[("main","61"),("entries","News",["92"])]),
- dict(dest="/academic/research/storycsed/", kind="page", title=None, parts=[("main","72")]),
- dict(dest="/academic/research/emergentstories/", kind="page", title=None, parts=[("main","83")]),
- dict(dest="/academic/research/panoramas/", kind="page", title=None, parts=[("main","45")]),
- dict(dest="/academic/research/fingerprint/", kind="page", title=None, parts=[("main","46")]),
- dict(dest="/academic/research/suffixarrays/", kind="page", title=None, parts=[("main","47")]),
- dict(dest="/academic/research/graphics-applets/", kind="page", title=None, parts=[("main","57")]),
- dict(dest="/academic/publications/", kind="page", title="Publications and Talks",
-      parts=[("main","36"),("sec","96","Speaking"),("entries","Talk announcements",["71","73","95","80","100","101"])]),
- dict(dest="/academic/teaching/", kind="page", title="Teaching",
-      parts=[("main","2"),("sec","27",None),("sec","23",None),("sec","24",None),("tail","34","<h2>TA Mentor Workshops</h2>"),("sec","90",None),
-             ("entries","News",["81"]),("sec","33",None),
-             ("raw","<h2>More</h2>\n<ul><li><a href=\"/academic/teaching/philosophy/\">Teaching philosophy</a></li>\n<li><a href=\"/academic/teaching/feedback/\">Feedback from students and participants</a></li>\n<li>Course and workshop design: see <a href=\"/learning-design/\">Learning Design</a></li></ul>")]),
- dict(dest="/academic/teaching/philosophy/", kind="page", title=None, parts=[("main","39")]),
- dict(dest="/academic/teaching/feedback/", kind="page", title=None, parts=[("main","42")]),
- dict(dest="/academic/recognition/", kind="page", title="Recognition",
-      parts=[("main","8"),("sec","25","Media attention"),
-             ("entries","News",["43","49","53","54","58","65","66","67","84","87","98","99"])]),
- dict(dest="/academic/community/", kind="page", title="Community Involvement",
-      parts=[("main","4"),("sec","30",None),("sec","32",None),("sec","31",None)]),
- dict(dest="/creative/", kind="page", title="Creative", parts=[("main","10"),("entries","News",["38","59"])]),
+ dict(dest="/experience/projects/", kind="page", title="Selected Projects", section="experience", sec_order=2, nav="Selected projects", parts=[("main","17")]),
+ dict(dest="/experience/projects/eps/", kind="page", title=None, section="experience", sec_order=3, nav="Electronic poker system", parts=[("main","15")]),
+ dict(dest="/experience/projects/bms/", kind="page", title=None, section="experience", sec_order=4, nav="Bookstore management", parts=[("main","18")]),
+ dict(dest="/experience/projects/streetsom/", kind="page", title=None, section="experience", sec_order=5, nav="Street selection (SOM)", parts=[("main","19")]),
+ dict(dest="/experience/projects/3dslice/", kind="page", title=None, section="experience", sec_order=6, nav="3D slice reconstruction", parts=[("main","26")]),
+ # ---- Academic: research
+ dict(dest="/academic/research/", kind="page", title="Research", section="research", sec_order=1, nav="Overview",
+      parts=[("main","1"),("sec","51","Current projects"),("sec","44","Past projects"),("absorbed",["93","74"])]),
+ dict(dest="/academic/research/cognitivear/", kind="page", title=None, section="research", sec_order=2, nav="Augmented reality and learning", parts=[("main","56"),("absorbed",["68"])]),
+ dict(dest="/academic/research/nonlinear-story/", kind="page", title=None, section="research", sec_order=3, nav="Nonlinear story and games", parts=[("main","61"),("absorbed",["92"])]),
+ dict(dest="/academic/research/storycsed/", kind="page", title=None, section="research", sec_order=4, nav="Story and CS education", parts=[("main","72")]),
+ dict(dest="/academic/research/emergentstories/", kind="page", title=None, section="research", sec_order=5, nav="Coherent emergent stories", parts=[("main","83")]),
+ dict(dest="/academic/research/panoramas/", kind="page", title=None, section="research", sec_order=6, nav="Panoramas and photos", parts=[("main","45")]),
+ dict(dest="/academic/research/fingerprint/", kind="page", title=None, section="research", sec_order=7, nav="Open source IP detection", parts=[("main","46")]),
+ dict(dest="/academic/research/suffixarrays/", kind="page", title=None, section="research", sec_order=8, nav="Suffix arrays", parts=[("main","47")]),
+ dict(dest="/academic/research/graphics-applets/", kind="page", title=None, section="research", sec_order=9, nav="Graphics theory applets", parts=[("main","57")]),
+ # ---- Academic: publications and speaking
+ dict(dest="/academic/publications/", kind="page", title="Publications", section="publications", sec_order=1, nav="Publications",
+      parts=[("main","36"),("absorbed",["101","100"])]),
+ dict(dest="/academic/speaking/", kind="page", title="Speaking", section="publications", sec_order=2, nav="Speaking",
+      parts=[("main","96"),("absorbed",["71","73","95","80"])]),
+ # ---- Academic: teaching
+ dict(dest="/academic/teaching/", kind="page", title="Teaching", section="teaching", sec_order=1, nav="Overview",
+      parts=[("main","2"),("sec","27",None),
+             ("raw","<p>Course and workshop design from this period is described under <a href=\"/learning-design/\">Learning Design</a>.</p>")]),
+ dict(dest="/academic/teaching/ta/", kind="page", title=None, section="teaching", sec_order=2, nav="Teaching assistant", parts=[("main","23")]),
+ dict(dest="/academic/teaching/ta-mentor/", kind="page", title=None, section="teaching", sec_order=3, nav="TA mentor",
+      parts=[("main","24"),("tail","34","<h2>TA Mentor Workshops</h2>",0)]),
+ dict(dest="/academic/teaching/faculty-instructor/", kind="page", title=None, section="teaching", sec_order=4, nav="Faculty instructor", parts=[("main","90"),("absorbed",["81"])]),
+ dict(dest="/academic/teaching/certifications/", kind="page", title=None, section="teaching", sec_order=5, nav="Certifications", parts=[("main","33")]),
+ dict(dest="/academic/teaching/philosophy/", kind="page", title=None, section="teaching", sec_order=6, nav="Philosophy", parts=[("main","39")]),
+ dict(dest="/academic/teaching/feedback/", kind="page", title=None, section="teaching", sec_order=7, nav="Feedback", parts=[("main","42")]),
+ # ---- Academic: recognition
+ dict(dest="/academic/recognition/", kind="page", title="Awards and Recognition", section="recognition", sec_order=1, nav="Awards and honours",
+      parts=[("main","8"),("absorbed",["43","49","53","54","58","65","66","67","84","87","98","99"])]),
+ dict(dest="/academic/recognition/media/", kind="page", title=None, section="recognition", sec_order=2, nav="Media attention", parts=[("main","25")]),
+ # ---- Academic: community
+ dict(dest="/academic/community/", kind="page", title="Community Involvement", section="community", sec_order=1, nav="Overview", parts=[("main","4")]),
+ dict(dest="/academic/community/cuwise/", kind="page", title=None, section="community", sec_order=2, nav="CU-WISE", parts=[("main","30")]),
+ dict(dest="/academic/community/ccss/", kind="page", title=None, section="community", sec_order=3, nav="Computer Science Society", parts=[("main","32")]),
+ dict(dest="/academic/community/lets-talk-science/", kind="page", title=None, section="community", sec_order=4, nav="Let's Talk Science", parts=[("main","31")]),
+ dict(dest="/creative/", kind="page", title="Creative", parts=[("main","10"),("absorbed",["38","59"])]),
  # ---- Archive
  dict(dest="/archive/intro-for-arts-2010/", kind="page", title=None, parts=[("main","40")]),
  dict(dest="/archive/intro-for-arts-2011/", kind="page", title=None, parts=[("main","60")]),
@@ -93,11 +104,11 @@ SUMMARY_OVERRIDE = {
 }
 # Per-node edits applied to the source HTML before conversion
 BODY_EDITS = {
- # outreach page: TA Mentor workshops are not outreach; they move to the Teaching page
+ # outreach page: TA Mentor workshops are not outreach; they live on the TA Mentor page
  "34": [("cut_from_re", r"<h2>\s*TA Mentor Workshops</h2>")],
  # workshop materials: the personal Processing projects are unpublished (Java applets no longer run)
  "70": [("cut_from_re", r"<h2>\s*Examples of My Processing Projects")],
- # fold the 2011 update stories (52, 55, 88) into the Gram's House prototype section
+ # Gram's House: fold the 2011 update stories (52, 55, 88) into the prototype section
  "50": [("replace", "originally designed Gram's House together.</p>",
          "originally designed Gram's House together. It began as a prototype for Microsoft's Imagine Cup competition, and we submitted the first demo version in March 2011.</p>\n\n"
          "<p>The game did not make it through the first round of the competition, but I knew there was something special about the overall design that hadn't quite been done before. "
@@ -105,9 +116,37 @@ BODY_EDITS = {
  # applet demos are unpublished for now
  "57": [("re_sub", r'\s*<a href="http://gailcarmichael\.com/processing/learngraphics2?/">[^<]*</a>\.?', ""),
         ("prepend", "<p><em>Note: the online demos of these applets are currently unavailable, because Java applets no longer run in modern browsers.</em></p>\n")],
+ # Awards: fold in items that only existed as news stories (43, 49, 54, 65)
+ "8": [("replace", "<li>Celebrate HER Honoree (2012)</li>",
+        "<li>Celebrate HER Honoree (2012)</li>\n\t<li>Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science (<a href=\"http://nicolchallenge.ca/final-results/\">finalists</a>, <a href=\"http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html\">my blog post</a>)</li>\n"
+        "\t<li>Invited to join the <a href=\"http://anitaborg.org/about/who-we-are/\">Anita Borg Institute for Women in Technology Board of Advisors</a> (2010)</li>\n"
+        "\t<li>Official guest blogger for the <a href=\"http://cacm.acm.org/blogs/blog-cacm\">Communications of the ACM blog</a> at the <a href=\"http://www.gracehopper.org\">Grace Hopper Celebration of Women in Computing</a> (2010). Articles: "
+        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99428-the-impact-of-the-grace-hopper-celebration\">The Impact of the Grace Hopper Celebration</a>; "
+        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99569-dancing-with-hundreds-of-technical-women-at-grace-hopper\">Dancing with Hundreds of Technical Women at Grace Hopper</a>; "
+        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99667-ncwit-at-grace-hopper-recruiting-and-retaining-women\">NCWIT at Grace Hopper: Recruiting and Retaining Women</a>; "
+        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99791-hci-track-at-grace-hopper\">HCI Track at Grace Hopper</a></li>"),
+       ("replace", "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>",
+        "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>\n\t<li>Nominated for the Outstanding TA Award (2012), for TA work on the third-year 3D graphics game development course</li>")],
+ # Research: fold in the PhD proposal story (93); replace the stale 'at left' sentence
+ "1": [("replace", "<em>Publications and selected projects can be found at left.</em>",
+        "<em>Publications are listed on the <a href=\"/academic/publications/\">Publications</a> page; selected projects are below.</em>"),
+       ("replace", "<li>Thesis topic: emergent stories in games</li>",
+        "<li>Thesis topic: emergent stories in games</li>\n\t<li>Passed the thesis proposal requirement on December 15, 2014. My scope narrowed to focus more on the mechanics of arranging story events than on their use in games specifically (<a href=\"http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html\">I wrote about the experience</a>)</li>")],
+ # Nonlinear story: fold in the GitHub story (92)
+ "61": [("replace", "<h2>Publications</h2>",
+         "<h2>Game prototype</h2>\n\n<p>The current version of my <a href=\"https://github.com/gailcarmichael/goldenfleecegame\">Jason and the Golden Fleece game</a> is publicly available on GitHub. "
+         "The game is functional, but not complete: the user interface and story engine work, but the content is a placeholder.</p>\n\n<h2>Publications</h2>")],
+ # Publications: add the SIGCSE 2019 lightning talk (101), the only item not already listed
+ "36": [("replace", "Presentations</h3>\n\n<p>",
+         "Presentations</h3>\n\n<p>Carmichael, G. <strong>More than a Bootcamp, Less than a Degree: A One-Year Program to Retrain Industry Employees as Developers</strong>. <em>ACM SIGCSE Technical Symposium on Computer Science Education 2019</em>. Lightning talk. [<a href=\"https://whova.com/embedded/session/sigcs_201902/501730/\">session</a>]</p>\n\n<p>")],
+ # Creative: replace the 'will one day be expanded' stub with the photography items from stories 38 and 59
+ "10": [("set", "<p>A small selection of my photography. For more, see <a href=\"http://www.flickr.com/photos/gailcarmichael/sets/\">my Flickr photos</a>.</p>\n"
+         "<h2>Photography recognition</h2>\n<ul>\n"
+         "<li>Local winner of Scott Kelby's Worldwide Photowalk in Kemptville, Ontario (2010), with my photo of a used bookstore owner. I took part with the <a href=\"http://ngphotoclub.ca\">photo club</a>; the photo is on <a href=\"http://worldwidephotowalk.com/walk/kemptville-on-canada-downtown/\">the walk's page</a>.</li>\n"
+         "<li>\"<a href=\"http://www.flickr.com/photos/gailcarmichael/4280089110/\">Fishing at Sunset</a>\" was published in Our Canada magazine's \"More of Our Canada\" issue (2011), my first published photo.</li>\n</ul>")],
 }
 def body_of(n):
-    h = bodies.get(n, "")
+    h = bodies.get(n, "").replace("\r\n", "\n")
     for op in BODY_EDITS.get(n, []):
         if op[0]=="cut_from_re":
             m = re.search(op[1], h); assert m, f"edit marker not found in node {n}"; h = h[:m.start()]
@@ -115,6 +154,7 @@ def body_of(n):
             assert op[1] in h, f"replace target not found in node {n}"; h = h.replace(op[1], op[2])
         elif op[0]=="re_sub": h = re.sub(op[1], op[2], h)
         elif op[0]=="prepend": h = op[1] + h
+        elif op[0]=="set": h = op[1]
     return h
 # nodes that redirect somewhere without being rendered
 EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/experience/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
@@ -180,6 +220,7 @@ def rewrite_url(u, page_alias):
     for c in cands:
         if c.startswith(STATIC): return c.rstrip("/")+("/" if "." not in c.rsplit("/",1)[-1] else "")+frag
     c = cands[0]
+    if (c.rstrip("/")+"/") in NEW_URLS: return c.rstrip("/")+"/"+frag
     if c.startswith("/sites/default/files") or c.startswith(("/gocodegirl","/processing","/mini-course","/thesis","/images","/sites/")): return c + (("?"+u.split("?",1)[1]) if "?" in u else "") + frag
     if not pathpart.startswith("/") and "." in pathpart.rsplit("/",1)[-1] and not pathpart.endswith(".html"): return u+frag  # relative file: leave
     unresolved.append((page_alias, u)); return u+frag
@@ -199,6 +240,7 @@ def to_md(h):
                         input=h, capture_output=True, text=True, check=True).stdout
     md = re.sub(r"\\\n", "  \n", md)          # hard line breaks: backslash -> two spaces (kramdown)
     md = md.replace("\u00a0"," ")
+    md = re.sub(r"(?m)^#{1,6}[ \t\u00a0]*$\n?", "", md)   # drop empty headings left over from the old HTML
     return md.strip()
 
 def text_of(h): return html.unescape(re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",h))).strip()
@@ -230,7 +272,7 @@ def render(page):
             out.append("\n\n".join(ents))
         elif kind=="raw": out.append(to_md(part[1]))
         elif kind=="tail":
-            n,marker=part[1],part[2]; h=bodies[n]; assert marker in h; out.append(to_md(fix_body(h[h.index(marker):], nid_alias(n), 1)))
+            n,marker=part[1],part[2]; dem=part[3] if len(part)>3 else 1; h=bodies[n]; assert marker in h; out.append(to_md(fix_body(h[h.index(marker):], nid_alias(n), dem)))
     return "\n\n".join(x for x in out if x.strip()), srcs
 
 def redirects_for(page, srcs):
@@ -262,6 +304,8 @@ def write(page):
         fm += [f"layout: case-study", f"category: {page['category']}", f"list_page: {'true' if page.get('list_page') else 'false'}", f"order: {page['order']}", f"featured: {'true' if page.get('featured') else 'false'}", f"summary: {yml(summ)}"]
     rd = redirects_for(page, srcs)
     if rd: fm += ["redirect_from:"] + [f"  - {x}" for x in rd]
+    if page.get("section"):
+        fm += [f"section: {page['section']}", f"section_order: {page['sec_order']}", f"nav_title: {yml(page['nav'])}"]
     fm += ["generated: true", "source_nodes: [" + ", ".join(srcs) + "]", "---", ""]
     if page["kind"]=="work":
         fname = os.path.join(ROOT,"_learning", page["dest"].strip("/").split("/",1)[1].strip("/")+".md")

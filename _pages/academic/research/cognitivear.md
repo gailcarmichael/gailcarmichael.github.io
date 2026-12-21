@@ -5,6 +5,9 @@ redirect_from:
   - /node/56/
   - /node/68/
   - /research/projects/cognitivear/
+section: research
+section_order: 2
+nav_title: "Augmented reality and learning"
 generated: true
 source_nodes: [56, 68]
 ---
@@ -13,15 +16,3 @@ Augmented reality has recently become a popular interface for various learning a
 ## Downloads
 
 The preprint version of the paper published in *Proceedings of World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education 2012* can be [downloaded as a PDF](/sites/default/files/elearn2012.pdf).
-
-## News
-
-<article class="entry" markdown="1">
-
-### New Publication: Understanding the Power of Augmented Reality for Learning
-
-<p class="meta"><time datetime="2012-09-21">September 21, 2012</time></p>
-
-My work linking cognitive theories to augmented reality has been accepted to be published in *Proceedings of World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education 2012*.  Check out the abstract and download the paper on [this page](/academic/research/cognitivear/).
-
-</article>

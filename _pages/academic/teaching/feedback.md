@@ -4,6 +4,9 @@ permalink: /academic/teaching/feedback/
 redirect_from:
   - /node/42/
   - /teaching/feedback/
+section: teaching
+section_order: 7
+nav_title: "Feedback"
 generated: true
 source_nodes: [42]
 ---

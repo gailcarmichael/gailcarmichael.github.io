@@ -105,7 +105,6 @@ In an informal survey given to students, I gained insight into how successful my
 - Disagree: 1
 - Strongly disagree: 0
 
-###   
 Student Testimonials
 
 Here are some comments from students that show the usefulness of the non-software topics we covered (naturally, some students would have preferred to get the MS Office version of the course instead, but I'm not including them here):
@@ -122,7 +121,6 @@ Here are some comments from students that show the usefulness of the non-softwar
 - "Although I was expecting to be learning a lot about office, I did like learning programming, binary, and algorithms."
 - "I felt like all of the topics you covered were important to get a good overview of computer science today. It was well-rounded and accessible (for example, using a programming tool that a child can use)."
 
-###   
 Teaching Assistant Testimonials
 
 I asked my teaching assistants from the summer as well as a past teaching assistant (who only worked with the old course material) to write a few sentences on why they thought the course should be updated to include the topics I covered.  Here are a few excerpts:

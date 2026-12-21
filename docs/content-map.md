@@ -143,3 +143,12 @@ Static files that stay at their URLs: /gocodegirl/  /processing/  /mini-course/ 
 - **Update stories folded in or dropped:** nodes 52, 55 and 88 (Gram's House) are absorbed into the page (the Imagine Cup and Games for Change history is now in the prototype section; the NSF grants were already there). Nodes 63 and 79 (outreach) duplicated existing content and are dropped; their URLs redirect.
 - **TA Mentor workshops** moved from Outreach Workshops to the Teaching page, under TA Mentor.
 - **Personal Processing projects** (Pirate Cooking, Pianoman, Bottle Sort, Joneses, Sheep, the graphics applets) are unpublished. They live in `unpublished/processing-projects/` with a README, and their old URLs no longer resolve.
+
+## Revisions after the second review
+
+- **No more "News" or "Updates" sections.** Every dated story was checked against the page it sat on. Most were duplicates (the old pages were kept current), so they were dropped; their URLs redirect. Facts that were only in a story were folded into the page: ABI Board of Advisors, CACM guest blogging, Nicol Challenge and the TA award nomination (Awards and Recognition); the PhD proposal (Research overview); Jason and the Golden Fleece on GitHub (Nonlinear story); the SIGCSE 2019 lightning talk (Publications); the photography items (Creative).
+- **Long pages split into sections** with a right-hand secondary nav ("In this section" plus an "On this page" outline):
+  - Teaching: overview, teaching assistant, TA mentor (with its workshops), faculty instructor, certifications, philosophy, feedback
+  - Recognition: awards and honours; media attention
+  - Community: overview, CU-WISE, Computer Science Society, Let's Talk Science
+  - Publications and Speaking are now separate pages

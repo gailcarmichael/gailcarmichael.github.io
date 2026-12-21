@@ -4,6 +4,9 @@ permalink: /academic/research/graphics-applets/
 redirect_from:
   - /node/57/
   - /work/projects/learngraphics/
+section: research
+section_order: 9
+nav_title: "Graphics theory applets"
 generated: true
 source_nodes: [57]
 ---

@@ -4,6 +4,9 @@ permalink: /experience/projects/bms/
 redirect_from:
   - /node/18/
   - /work/projects/bms/
+section: experience
+section_order: 4
+nav_title: "Bookstore management"
 generated: true
 source_nodes: [18]
 ---

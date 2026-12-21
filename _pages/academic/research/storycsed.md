@@ -4,6 +4,9 @@ permalink: /academic/research/storycsed/
 redirect_from:
   - /node/72/
   - /research/projects/storycsed/
+section: research
+section_order: 4
+nav_title: "Story and CS education"
 generated: true
 source_nodes: [72]
 ---

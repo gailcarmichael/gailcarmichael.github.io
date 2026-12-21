@@ -4,6 +4,9 @@ permalink: /experience/projects/eps/
 redirect_from:
   - /node/15/
   - /work/projects/eps/
+section: experience
+section_order: 3
+nav_title: "Electronic poker system"
 generated: true
 source_nodes: [15]
 ---

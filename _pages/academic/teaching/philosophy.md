@@ -4,6 +4,9 @@ permalink: /academic/teaching/philosophy/
 redirect_from:
   - /node/39/
   - /teaching/philosophy/
+section: teaching
+section_order: 6
+nav_title: "Philosophy"
 generated: true
 source_nodes: [39]
 ---

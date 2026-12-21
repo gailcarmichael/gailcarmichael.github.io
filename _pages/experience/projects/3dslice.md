@@ -4,6 +4,9 @@ permalink: /experience/projects/3dslice/
 redirect_from:
   - /node/26/
   - /work/projects/3dslice/
+section: experience
+section_order: 6
+nav_title: "3D slice reconstruction"
 generated: true
 source_nodes: [26]
 ---

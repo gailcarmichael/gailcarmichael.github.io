@@ -4,6 +4,9 @@ permalink: /experience/projects/
 redirect_from:
   - /node/17/
   - /work/projects/
+section: experience
+section_order: 2
+nav_title: "Selected projects"
 generated: true
 source_nodes: [17]
 ---

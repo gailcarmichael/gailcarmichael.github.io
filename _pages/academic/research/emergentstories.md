@@ -4,6 +4,9 @@ permalink: /academic/research/emergentstories/
 redirect_from:
   - /node/83/
   - /research/projects/emergentstories/
+section: research
+section_order: 5
+nav_title: "Coherent emergent stories"
 generated: true
 source_nodes: [83]
 ---
