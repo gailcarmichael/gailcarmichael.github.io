@@ -6,10 +6,10 @@ _pages/ and _work/ following docs/content-map.md. Re-runnable: it only
 overwrites files it generated (marked `generated: true`). Hand-written pages
 (home, about, contact, hubs, dev-degree placeholder) are never touched.
 
-Body HTML is kept as HTML inside the .md files (lossless); internal links are
+Bodies are converted to Markdown with pandoc; internal links are
 rewritten to the new URLs and old URLs become redirect_from entries.
 """
-import os, re, sys, html, datetime, urllib.parse, glob
+import os, re, sys, html, datetime, urllib.parse, glob, subprocess, shutil
 sys.path.insert(0, os.path.dirname(__file__))
 import dbparse as d
 
@@ -82,6 +82,10 @@ PAGES = [
  dict(dest="/archive/intro-for-arts-2011/", kind="page", title=None, parts=[("main","60")]),
  dict(dest="/archive/previous-teaching-philosophy/", kind="page", title=None, parts=[("main","64")]),
 ]
+SUMMARY_OVERRIDE = {
+ "/work/cs1-cs2/": "Design of the first two programming courses for computer science majors, including calendar descriptions, goals and structure.",
+ "/work/processing-workshops/": "One-day workshops that teach beginners programming concepts through interactive art with Processing.",
+}
 # nodes that redirect somewhere without being rendered
 EXTRA_REDIRECTS = {"69": "/work/processing-workshops/", "20": "/experience/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
@@ -156,6 +160,16 @@ def fix_body(h, page_alias, demote):
     h = re.sub(r"<(/?)h([1-6])", lambda m: f"<{m.group(1)}h{min(max(int(m.group(2))+demote,2),6)}", h)
     return h.strip()
 
+PANDOC = shutil.which("pandoc")
+def to_md(h):
+    """HTML fragment -> kramdown-friendly Markdown via pandoc (falls back to raw HTML)."""
+    if not PANDOC or not h.strip(): return h
+    md = subprocess.run([PANDOC,"-f","html-native_divs-native_spans","-t","gfm-raw_html+pipe_tables","--wrap=none"],
+                        input=h, capture_output=True, text=True, check=True).stdout
+    md = re.sub(r"\\\n", "  \n", md)          # hard line breaks: backslash -> two spaces (kramdown)
+    md = md.replace("\u00a0"," ")
+    return md.strip()
+
 def text_of(h): return html.unescape(re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",h))).strip()
 def nid_alias(n): return alias.get(n)
 def yml(s): return '"' + s.replace("\\","\\\\").replace('"','\\"') + '"'
@@ -171,18 +185,18 @@ def render(page):
     for part in page["parts"]:
         kind=part[0]
         if kind=="main":
-            n=part[1]; out.append(fix_body(bodies.get(n,""), nid_alias(n), 0))
+            n=part[1]; out.append(to_md(fix_body(bodies.get(n,""), nid_alias(n), 0)))
         elif kind=="sec":
             n,head=part[1],part[2]; head = head or html.unescape(nodes[n]["title"])
-            out.append(f"<h2>{html.escape(head)}</h2>\n"+fix_body(bodies.get(n,""), nid_alias(n), 1))
+            out.append(f"## {head}\n\n"+to_md(fix_body(bodies.get(n,""), nid_alias(n), 1)))
         elif kind=="entries":
             head,ids=part[1],part[2]
             ids=sorted(ids,key=lambda i:int(nodes[i]["created"]),reverse=True)
-            ents=[f"<h2>{html.escape(head)}</h2>"]
+            ents=[f"## {head}"]
             for n in ids:
-                ents.append(f'<article class="entry">\n<h3>{html.escape(html.unescape(nodes[n]["title"]))}</h3>\n<p class="meta"><time datetime="{dateiso(n)}">{datestr(n)}</time></p>\n'+fix_body(bodies.get(n,""), nid_alias(n), 2)+"\n</article>")
+                ents.append(f'<article class="entry" markdown="1">\n\n### {html.unescape(nodes[n]["title"])}\n\n<p class="meta"><time datetime="{dateiso(n)}">{datestr(n)}</time></p>\n\n'+to_md(fix_body(bodies.get(n,""), nid_alias(n), 2))+"\n\n</article>")
             out.append("\n\n".join(ents))
-        elif kind=="raw": out.append(part[1])
+        elif kind=="raw": out.append(to_md(part[1]))
     return "\n\n".join(x for x in out if x.strip()), srcs
 
 def redirects_for(page, srcs):
@@ -199,8 +213,16 @@ def write(page):
     body, srcs = render(page)
     title = page["title"] or html.unescape(nodes[srcs[0]]["title"])
     summ = ""
-    m = re.search(r"<p>(.*?)</p>", body, re.S)
-    if m: summ = text_of(m.group(1))[:220].rsplit(" ",1)[0] + ("…" if len(text_of(m.group(1)))>220 else "")
+    summ = ""
+    for para in re.split(r"\n\s*\n", body):
+        para = para.strip()
+        if not para or para[0] in "#-*>|<!" : continue
+        t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", para)       # [text](url) -> text
+        t = re.sub(r"[*_`\\]", "", re.sub(r"\s+", " ", t)).strip()
+        if len(t) > 30:
+            summ = t if len(t) <= 220 else t[:220].rsplit(" ",1)[0] + "…"
+            break
+    summ = SUMMARY_OVERRIDE.get(page["dest"], summ)
     fm = ["---", f"title: {yml(title)}", f"permalink: {page['dest']}"]
     if page["kind"]=="work":
         fm += [f"layout: case-study", f"order: {page['order']}", f"featured: {'true' if page.get('featured') else 'false'}", f"summary: {yml(summ)}"]

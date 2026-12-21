@@ -4,7 +4,7 @@ permalink: /work/cu-there/
 layout: case-study
 order: 8
 featured: false
-summary: "Thanks for your interest in CU There, a QR-code enabled journey that helps you learn Carleton University 's buildings and"
+summary: "Thanks for your interest in CU There, a QR-code enabled journey that helps you learn Carleton University's buildings and services."
 redirect_from:
   - /carletonquest/
   - /cuthere/
@@ -13,21 +13,22 @@ redirect_from:
 generated: true
 source_nodes: [75, 82]
 ---
-<p>Thanks for your interest in CU There, a QR-code enabled journey that helps you learn <a href="https://www.carleton.ca/">Carleton University</a>'s buildings and services.</p>
+Thanks for your interest in CU There, a QR-code enabled journey that helps you learn [Carleton University](https://www.carleton.ca/)'s buildings and services.
 
-<p>CU There is brought to you in part by Carleton's <a href="http://www6.carleton.ca/seo/">Student Experience Office</a> and <a href="http://www1.carleton.ca/studentsupport/">Office of the Associate Vice-President (Students and Enrolment)</a>.&nbsp; Special thanks to Vanessa King and <a href="http://revinity.com/">Andrew Heaton</a> for design advice.</p>
+CU There is brought to you in part by Carleton's [Student Experience Office](http://www6.carleton.ca/seo/) and [Office of the Associate Vice-President (Students and Enrolment)](http://www1.carleton.ca/studentsupport/).  Special thanks to Vanessa King and [Andrew Heaton](http://revinity.com/) for design advice.
 
-<h2>QR Codes</h2>
+## QR Codes
 
-<p>If you would like to download the QR codes needed for the app, you can do so <a href="/sites/default/files/CU-There-QR-Codes.zip">here</a>.</p>
+If you would like to download the QR codes needed for the app, you can do so [here](/sites/default/files/CU-There-QR-Codes.zip).
 
-<h2>Survey</h2>
+## Survey
 
-<p>If you are a Carleton student who has tried some or all of the app, and would like to access the survey away from your mobile device, you can find it <a href="http://bit.ly/CarletonAppSurvey">here</a>.</p>
+If you are a Carleton student who has tried some or all of the app, and would like to access the survey away from your mobile device, you can find it [here](http://bit.ly/CarletonAppSurvey).
 
-<h2>Support</h2>
+## Support
 
-<p>If you run into issues with the app or find that any of the posters on campus have been removed, please <a href="/contact/">contact me</a>.</p>
+If you run into issues with the app or find that any of the posters on campus have been removed, please [contact me](/contact/).
 
-<h2>Version 2</h2>
-<p>Version two of this app is almost out! It will be called CU There is currently under review with Apple.&nbsp; Stay tuned!</p>
+## Version 2
+
+Version two of this app is almost out! It will be called CU There is currently under review with Apple.  Stay tuned!

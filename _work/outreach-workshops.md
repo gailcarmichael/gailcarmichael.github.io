@@ -4,7 +4,7 @@ permalink: /work/outreach-workshops/
 layout: case-study
 order: 5
 featured: false
-summary: "Following are some of the workshops I have designed and delivered through Shopify,  CU-WISE and other independent opportunities. (This list does not include the mini-course mentioned here"
+summary: "Following are some of the workshops I have designed and delivered through Shopify, CU-WISE and other independent opportunities. (This list does not include the mini-course mentioned here.)"
 redirect_from:
   - /extracurricular/gdiottawa/
   - /node/34/
@@ -15,133 +15,123 @@ redirect_from:
 generated: true
 source_nodes: [34, 62, 63, 79]
 ---
-<h2>Computer Science Outreach</h2>
+## Computer Science Outreach
 
-<h4>Girls and Women</h4>
+#### Girls and Women
 
-<p>Following are some of the workshops I have designed and delivered through Shopify,&nbsp;<a href="/academic/community/">CU-WISE</a> and other independent opportunities. (This list does not include the mini-course <a href="/work/mini-course/">mentioned here</a>.)</p>
+Following are some of the workshops I have designed and delivered through Shopify, [CU-WISE](/academic/community/) and other independent opportunities. (This list does not include the mini-course [mentioned here](/work/mini-course/).)
 
-<ul>
-	<li><a href="https://github.com/gailcarmichael/course-designs/tree/master/anitaborg-birthday-processing">Anita&nbsp;Borg Birthday Celebration</a> - via Shopify and Google (February 2016)</li>
-	<li>Go Code Girl - for Carleton University's School of Computer Science and University of Ottawa Faculty of Engineering (March 2015)</li>
-	<li>Learn to Program With Python - for <a href="/work/outreach-workshops/">Girl Develop it Ottawa</a> (June 2014)</li>
-	<li>Go Code Girl - for Carleton University's School of Computer Science and University of Ottawa Faculty of Engineering (March 2014)</li>
-	<li>Computer Science and Searching Algorithms - for <a href="https://web3.uottawa.ca/01/adventures/_engsci/engsci_girlsci_en.html">GirlSci Camp</a> (August 2013)</li>
-	<li>Computer Science and Searching Algorithms - for <a href="http://carleton.ca/vv/programs/summer-camps/">Girls @ Virtual Ventures</a> (July 2013)</li>
-	<li>Go Code Girl - for The University of Ottawa Faculty of Engineering (April 2013)</li>
-	<li>Create Interactive Art and More! Introduction to Programming with Processing - for <a href="/work/outreach-workshops/">Girl Develop it Ottawa</a> (September 2012)</li>
-	<li>Computer Science and Public Key Cryptography - for <a href="http://carleton.ca/vv/programs/summer-camps/">Girls @ Virtual Ventures</a> (July 2012, August 2012)</li>
-	<li>Intro to Scratch Programming - for <a href="/work/outreach-workshops/">Girl Develop it Ottawa</a> (September 2011)</li>
-	<li>Computer Science, Minimal Spanning Trees, and Finite State Machines - for <a href="http://carleton.ca/vv/programs/summer-camps/">Girls @ Virtual Ventures</a> (July 2011, August 2011)</li>
-	<li>Computer Science, Finite State Machines, and Searching - for IBM E.X.I.T.E. Camp (August 2010)</li>
-	<li>Computer Science, Programming Languages, Cryptographic Protocols, and Image Representation - for <a href="http://carleton.ca/vv/programs/summer-camps/">Girls @ Virtual Ventures</a> (July 2010, August 2010)</li>
-	<li>Computer Science, Image Representation, and Searching - for <a href="http://carleton.ca/vv/programs/summer-camps/">Girls @ Virtual Ventures</a> (November 2009)</li>
-	<li>Women in Computer Science and Finite State Machines - for&nbsp; IBM E.X.I.T.E. Camp (August 2009)</li>
-	<li>Women in Computer Science and Finite State Machines - for <a href="http://carleton.ca/vv/programs/summer-camps/">Girls @ Virtual Ventures</a> (August 2009)</li>
-</ul>
+- [Anita Borg Birthday Celebration](https://github.com/gailcarmichael/course-designs/tree/master/anitaborg-birthday-processing) - via Shopify and Google (February 2016)
+- Go Code Girl - for Carleton University's School of Computer Science and University of Ottawa Faculty of Engineering (March 2015)
+- Learn to Program With Python - for [Girl Develop it Ottawa](/work/outreach-workshops/) (June 2014)
+- Go Code Girl - for Carleton University's School of Computer Science and University of Ottawa Faculty of Engineering (March 2014)
+- Computer Science and Searching Algorithms - for [GirlSci Camp](https://web3.uottawa.ca/01/adventures/_engsci/engsci_girlsci_en.html) (August 2013)
+- Computer Science and Searching Algorithms - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2013)
+- Go Code Girl - for The University of Ottawa Faculty of Engineering (April 2013)
+- Create Interactive Art and More! Introduction to Programming with Processing - for [Girl Develop it Ottawa](/work/outreach-workshops/) (September 2012)
+- Computer Science and Public Key Cryptography - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2012, August 2012)
+- Intro to Scratch Programming - for [Girl Develop it Ottawa](/work/outreach-workshops/) (September 2011)
+- Computer Science, Minimal Spanning Trees, and Finite State Machines - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2011, August 2011)
+- Computer Science, Finite State Machines, and Searching - for IBM E.X.I.T.E. Camp (August 2010)
+- Computer Science, Programming Languages, Cryptographic Protocols, and Image Representation - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2010, August 2010)
+- Computer Science, Image Representation, and Searching - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (November 2009)
+- Women in Computer Science and Finite State Machines - for  IBM E.X.I.T.E. Camp (August 2009)
+- Women in Computer Science and Finite State Machines - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (August 2009)
 
-<h4>General Audiences</h4>
+#### General Audiences
 
-<ul>
-	<li>Computer Science is Everywhere! (Even Photography) - for <a href="http://www.science.gc.ca/default.asp?lang=En&amp;n=70F5D90C-1">National Science and Technology Week</a> at the <a href="http://www.sciencetech.technomuses.ca/english/index.cfm">Canadian Museum of Science and Technology</a> (October 2011)</li>
-	<li>Connecting Computer Science to Games - for <a href="http://letstalkscience.ca/">Let's Talk Science</a> (March 2011)</li>
-	<li>Computer Science and Photography - for <a href="http://letstalkscience.ca/">Let's Talk Science</a> (January 2011)</li>
-	<li>CS and Passion Career Talk with Professor Dwight Deugo - for Osgoode Township High School (December 2010)</li>
-	<li>Computer Science, Binary Numbers, and Cryptography - for <a href="http://letstalkscience.ca/">Let's Talk Science</a> (January 2010)</li>
-	<li>Career Day Talk with Professor Prosenjit Bose - for Lester B Pearson High School (December 2007)</li>
-</ul>
+- Computer Science is Everywhere! (Even Photography) - for [National Science and Technology Week](http://www.science.gc.ca/default.asp?lang=En&n=70F5D90C-1) at the [Canadian Museum of Science and Technology](http://www.sciencetech.technomuses.ca/english/index.cfm) (October 2011)
+- Connecting Computer Science to Games - for [Let's Talk Science](http://letstalkscience.ca/) (March 2011)
+- Computer Science and Photography - for [Let's Talk Science](http://letstalkscience.ca/) (January 2011)
+- CS and Passion Career Talk with Professor Dwight Deugo - for Osgoode Township High School (December 2010)
+- Computer Science, Binary Numbers, and Cryptography - for [Let's Talk Science](http://letstalkscience.ca/) (January 2010)
+- Career Day Talk with Professor Prosenjit Bose - for Lester B Pearson High School (December 2007)
 
-<h4>Teacher and Student Support</h4>
+#### Teacher and Student Support
 
-<ul>
-	<li><a href="http://compscigail.blogspot.com/2011/05/why-computer-science-is-relevant-no.html">Why Computer Science is Relevant No Matter What You are Teaching</a> - for Discover WISE at Carleton University (April 2011)</li>
-	<li><a href="http://compscigail.blogspot.com/2011/02/unlocking-clubhouse-for-women-in.html">Unlocking the Clubhouse for Women in Computing</a> - for Carleton IEEE WIE Book Club (February 2011)</li>
-	<li>How to Build a Women in Science/Engineering/Technology Support Group - for National Conference on Women in Engineering (November 2008)</li>
-</ul>
+- [Why Computer Science is Relevant No Matter What You are Teaching](http://compscigail.blogspot.com/2011/05/why-computer-science-is-relevant-no.html) - for Discover WISE at Carleton University (April 2011)
+- [Unlocking the Clubhouse for Women in Computing](http://compscigail.blogspot.com/2011/02/unlocking-clubhouse-for-women-in.html) - for Carleton IEEE WIE Book Club (February 2011)
+- How to Build a Women in Science/Engineering/Technology Support Group - for National Conference on Women in Engineering (November 2008)
 
-<h2>Let's Talk Science Activities</h2>
+## Let's Talk Science Activities
 
-<p>These Let's Talk Science activities were prepared and delivered by me while I volunteered for the partnership program.&nbsp; Details on these workshops as well as an article I prepared for an Aboriginal youth newsletter can be found on the extra-curricular page detailing my <a href="/academic/community/">volunteer time with LTS</a>.</p>
+These Let's Talk Science activities were prepared and delivered by me while I volunteered for the partnership program.  Details on these workshops as well as an article I prepared for an Aboriginal youth newsletter can be found on the extra-curricular page detailing my [volunteer time with LTS](/academic/community/).
 
-<ul>
-	<li>Computer science outreach workshops for LTS are listed above</li>
-	<li>Physics: Mirrors and Lenses (November 2009)</li>
-	<li>Physics Olympics (January 2009)</li>
-</ul>
+- Computer science outreach workshops for LTS are listed above
+- Physics: Mirrors and Lenses (November 2009)
+- Physics Olympics (January 2009)
 
-<h2>TA Mentor Workshops</h2>
+## TA Mentor Workshops
 
-<p>These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as <a href="/academic/teaching/">TA Mentor</a>.&nbsp; (I also held workshops lead by other facilitators, including faculty members.)</p>
+These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as [TA Mentor](/academic/teaching/).  (I also held workshops lead by other facilitators, including faculty members.)
 
-<ul>
-	<li>TA Day: Enhancing Student Learning (January 2011)</li>
-	<li>TA Day: Relearning and Reviewing Old Material (January 2011)</li>
-	<li>Handling Difficult Situations (November 2010)</li>
-	<li>Assessment: Creating Assignments, Grading Consistently (October 2010)</li>
-	<li>Teaching During Office Hours (September 2010)</li>
-	<li>Help! Nobody Understands My Lecture! (March 2010)</li>
-	<li>Techniques for Teaching Computer Science Concepts (November 2009) [<a href="http://compscigail.blogspot.com/2009/11/teaching-cs-concepts.html">more info</a>]</li>
-	<li>Grading (with faculty guest speaker) (October 2009)</li>
-	<li>Effective Office Hours (September 2009)</li>
-</ul>
+- TA Day: Enhancing Student Learning (January 2011)
+- TA Day: Relearning and Reviewing Old Material (January 2011)
+- Handling Difficult Situations (November 2010)
+- Assessment: Creating Assignments, Grading Consistently (October 2010)
+- Teaching During Office Hours (September 2010)
+- Help! Nobody Understands My Lecture! (March 2010)
+- Techniques for Teaching Computer Science Concepts (November 2009) \[[more info](http://compscigail.blogspot.com/2009/11/teaching-cs-concepts.html)\]
+- Grading (with faculty guest speaker) (October 2009)
+- Effective Office Hours (September 2009)
 
-<h2>Girl Develop It Ottawa</h2>
-<p>I am the chapter lead and an instructor for the <a href="http://www.meetup.com/Girl-Develop-It-Ottawa">local Ottawa branch</a> of <a href="http://girldevelopit.com/">Girl Develop It</a>, formerly lead by <a href="http://about.me/serenangai">Serena Ngai</a>.&nbsp; We are currently working on incorporating GDI in Canada before we continue to run workshops.</p>
+## Girl Develop It Ottawa
 
-<p>As described on the main webpage:</p>
+I am the chapter lead and an instructor for the [local Ottawa branch](http://www.meetup.com/Girl-Develop-It-Ottawa) of [Girl Develop It](http://girldevelopit.com/), formerly lead by [Serena Ngai](http://about.me/serenangai).  We are currently working on incorporating GDI in Canada before we continue to run workshops.
 
-<blockquote>
-<p>It can be intimidating for women to learn and ask questions when they are in an extreme minority. While open and welcoming, today's budding developer community is up to 91% male. If we can empower more females with the confidence in their technological capabilities we can begin to change this landscape.</p>
-</blockquote>
+As described on the main webpage:
 
-<p>You can follow the happenings of Girl Develop It Ottawa via <a href="http://www.meetup.com/Girl-Develop-It-Ottawa/">Meetup</a>, <a href="https://www.facebook.com/pages/Girl-Develop-It-Ottawa/255738244454489?sk=info">Facebook</a>, <a href="http://twitter.com/#!/gdiottawa">Twitter</a>, or <a href="http://girldevelopitottawa.tumblr.com/">Tumblr</a>.</p>
+> It can be intimidating for women to learn and ask questions when they are in an extreme minority. While open and welcoming, today's budding developer community is up to 91% male. If we can empower more females with the confidence in their technological capabilities we can begin to change this landscape.
 
-<h3>Intro to Scratch Programming</h3>
+You can follow the happenings of Girl Develop It Ottawa via [Meetup](http://www.meetup.com/Girl-Develop-It-Ottawa/), [Facebook](https://www.facebook.com/pages/Girl-Develop-It-Ottawa/255738244454489?sk=info), [Twitter](http://twitter.com/#!/gdiottawa), or [Tumblr](http://girldevelopitottawa.tumblr.com/).
 
-<p>To kick off the new chapter, we decided to host a free, three hour workshop that introduced programming in <a href="http://scratch.mit.edu">Scratch</a>, a popular visual drag and drop interface.</p>
+### Intro to Scratch Programming
 
-<p>I designed and lead the workshop with great success.&nbsp; You can download the slides and notes (<a href="/sites/default/files/GDIOttawa-IntroductiontoScratch.pdf">PDF</a>, <a href="/sites/default/files/GDIOttawa-IntroductiontoScratch.pptx">PPTX</a>), and read about our experience from <a href="http://girldevelopitottawa.tumblr.com/post/10202242065/teaching-at-girl-develop-it-ottawas-kickoff-event">my perspective</a> and <a href="http://girldevelopitottawa.tumblr.com/post/10396252762/recap-of-our-first-event-and-lessons-learnt">Serena's</a>.&nbsp; I also <a href="http://compscigail.blogspot.ca/2011/05/programming-concepts-in-scratch.html">wrote about teaching programming concepts with Scratch</a>.</p>
+To kick off the new chapter, we decided to host a free, three hour workshop that introduced programming in [Scratch](http://scratch.mit.edu), a popular visual drag and drop interface.
 
-<h3>Create Interactive Art and More! Learn to Program With Processing</h3>
+I designed and lead the workshop with great success.  You can download the slides and notes ([PDF](/sites/default/files/GDIOttawa-IntroductiontoScratch.pdf), [PPTX](/sites/default/files/GDIOttawa-IntroductiontoScratch.pptx)), and read about our experience from [my perspective](http://girldevelopitottawa.tumblr.com/post/10202242065/teaching-at-girl-develop-it-ottawas-kickoff-event) and [Serena's](http://girldevelopitottawa.tumblr.com/post/10396252762/recap-of-our-first-event-and-lessons-learnt).  I also [wrote about teaching programming concepts with Scratch](http://compscigail.blogspot.ca/2011/05/programming-concepts-in-scratch.html).
 
-<p>In September 2012, I designed and taught a one-day workshop aimed at teaching programming fundamentals with Processing.&nbsp; The majority of the day was spent looking at concepts and trying them out in code after each concept.&nbsp; Then, the students worked on a tutorial of their choosing with the help of myself and our teaching assistants.</p>
+### Create Interactive Art and More! Learn to Program With Processing
 
-<p>The workshop material is available <a href="/work/processing-workshops/">here</a>.</p>
+In September 2012, I designed and taught a one-day workshop aimed at teaching programming fundamentals with Processing.  The majority of the day was spent looking at concepts and trying them out in code after each concept.  Then, the students worked on a tutorial of their choosing with the help of myself and our teaching assistants.
 
-<h3>Learn to Program With Python</h3>
+The workshop material is available [here](/work/processing-workshops/).
 
-<p>In June 2014, I designed and taught a Python programming class, split into two three-hour sessions.&nbsp; As per the description:</p>
+### Learn to Program With Python
 
-<blockquote>
-<p><span class="full" style="">This class is for complete beginners. In the first class, you will draw pictures with Python's Turtle module to learn core programming concepts including loops, if-statements, variables, and functions. In the second class, we will use these concepts to build a small text adventure game.</span></p>
-</blockquote>
+In June 2014, I designed and taught a Python programming class, split into two three-hour sessions.  As per the description:
 
-<p>The class material is available <a href="/work/learn-python/">here</a>.</p>
+> This class is for complete beginners. In the first class, you will draw pictures with Python's Turtle module to learn core programming concepts including loops, if-statements, variables, and functions. In the second class, we will use these concepts to build a small text adventure game.
 
-<h2>Updates</h2>
+The class material is available [here](/work/learn-python/).
 
-<article class="entry">
-<h3>Go Code Girl</h3>
+## Updates
+
+<article class="entry" markdown="1">
+
+### Go Code Girl
+
 <p class="meta"><time datetime="2013-04-12">April 12, 2013</time></p>
-<p>Are you a high school girl who ever wondered about programming? Or do you know one that might benefit from seeing what it&#39;s all about? Then be sure to <a href="http://www.engineering.uottawa.ca/en/gocodegirl/">sign up for Go Code Girl</a>, a one day workshop being help at the University of Ottawa on April 20!</p>
 
-<p><img alt="" src="/sites/default/files/ENGoCode_page.jpg" /></p>
+Are you a high school girl who ever wondered about programming? Or do you know one that might benefit from seeing what it's all about? Then be sure to [sign up for Go Code Girl](http://www.engineering.uottawa.ca/en/gocodegirl/), a one day workshop being help at the University of Ottawa on April 20!
+
+![](/sites/default/files/ENGoCode_page.jpg)
+
 </article>
 
-<article class="entry">
-<h3>Girl Develop It Ottawa: Intro to Scratch Programming</h3>
+<article class="entry" markdown="1">
+
+### Girl Develop It Ottawa: Intro to Scratch Programming
+
 <p class="meta"><time datetime="2011-09-12">September 12, 2011</time></p>
-<p>
-	A good friend and colleague of mine, <a href="http://about.me/serenangai">Serena <span data-scayt_word="Ngai" data-scaytid="1">Ngai</span></a>, recently started an Ottawa chapter for <a href="http://girldevelopit.com/">Girl Develop It</a>.&nbsp; I have been helping her get things off the ground and recently taught at our very first event.</p>
-<p>
-	We decided to hold a free, one-day workshop that would give attendees a taste of programming and have them wanting to come back for the more extensive, multi-day classes to be offered later on.&nbsp; Our workshop was called <a href="http://www.meetup.com/Girl-Develop-It-Ottawa/events/31343152/">Intro to Scratch Programming</a> and was a great success!</p>
-<p>
-	The slides I used at the event are available for download in the following formats:</p>
-<ul>
-	<li>
-		<a href="/sites/default/files/GDIOttawa-IntroductiontoScratch.pptx">PowerPoint 2007</a> (includes extra information in the notes section)</li>
-	<li>
-		<a href="/sites/default/files/GDIOttawa-IntroductiontoScratch.pdf">PDF</a></li>
-</ul>
-<!--break-->
+
+A good friend and colleague of mine, [Serena Ngai](http://about.me/serenangai), recently started an Ottawa chapter for [Girl Develop It](http://girldevelopit.com/).  I have been helping her get things off the ground and recently taught at our very first event.
+
+We decided to hold a free, one-day workshop that would give attendees a taste of programming and have them wanting to come back for the more extensive, multi-day classes to be offered later on.  Our workshop was called [Intro to Scratch Programming](http://www.meetup.com/Girl-Develop-It-Ottawa/events/31343152/) and was a great success!
+
+The slides I used at the event are available for download in the following formats:
+
+- [PowerPoint 2007](/sites/default/files/GDIOttawa-IntroductiontoScratch.pptx) (includes extra information in the notes section)
+- [PDF](/sites/default/files/GDIOttawa-IntroductiontoScratch.pdf)
+
 </article>

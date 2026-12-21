@@ -13,125 +13,133 @@ redirect_from:
 generated: true
 source_nodes: [14, 21, 22, 16, 97]
 ---
-<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>
+Below is my software development employment history.  A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.
 
-<p>It is worth noting that both my <a href="/academic/teaching/">teaching</a> and <a href="/academic/research/">research</a> experience has also contributed to my technical skills.</p>
+It is worth noting that both my [teaching](/academic/teaching/) and [research](/academic/research/) experience has also contributed to my technical skills.
 
-<h2>Software Development Work Experience</h2>
+## Software Development Work Experience
 
-<p>July 2015 – December 2016<br />
-<strong>Software Developer</strong> – <a href="http://shopify.ca/">Shopify</a>, Ottawa, ON</p>
+July 2015 – December 2016  
+**Software Developer** – [Shopify](http://shopify.ca/), Ottawa, ON
 
-<p>September 2011 - December 2011<br />
-<strong>Mobile Web Developer </strong>– Heritage Passages Live Virtual Museum, <a href="http://www.carleton.ca/">Carleton University</a>, Ottawa, ON</p>
+September 2011 - December 2011  
+**Mobile Web Developer** – Heritage Passages Live Virtual Museum, [Carleton University](http://www.carleton.ca/), Ottawa, ON
 
-<p>May 2007 - August 2007<br />
-<strong>Google Summer of Code Participan</strong>t – <a href="http://code.google.com/soc/2007/">Google</a> / <a href="http://inkscape.org/">Inkscape</a></p>
+May 2007 - August 2007  
+**Google Summer of Code Participan**t – [Google](http://code.google.com/soc/2007/) / [Inkscape](http://inkscape.org/)
 
-<p>May 2004 – December 2004, May 2006 – September 2006<br />
-<strong>Software Developer (Co-op)</strong> – <a href="http://rossvideo.com/">Ross Video</a>, Ottawa, ON<br />
-<a href="/experience/">[<em>more info</em>]</a></p>
+May 2004 – December 2004, May 2006 – September 2006  
+**Software Developer (Co-op)** – [Ross Video](http://rossvideo.com/), Ottawa, ON  
+[\[*more info*\]](/experience/)
 
-<p>May 2005 – September 2005, January 2006 – April 2006<br />
-<strong>Software Developer (Co-op)</strong> – <a href="http://corel.com/">Corel Corporation</a>, Ottawa, ON<br />
-<a href="/experience/">[<em>more info</em>]</a></p>
+May 2005 – September 2005, January 2006 – April 2006  
+**Software Developer (Co-op)** – [Corel Corporation](http://corel.com/), Ottawa, ON  
+[\[*more info*\]](/experience/)
 
-<h2>Corel Corporation</h2>
-<p>I had two non-consecutive work terms at <a href="http://corel.com/">Corel</a> working on the graphics applications team. More specifically, I worked on the text engine of CorelDRAW. This was a very exciting opportunity for me since I have been using DRAW since its early days (Version 3) and enjoy graphics as a hobby.</p>
+## Corel Corporation
 
-<p>While at Corel, I worked on bug fixes and new features. Development was done in C++ with Visual Studio. A custom database in Rational ClearQuest was used to track bugs and new feature ideas.</p>
+I had two non-consecutive work terms at [Corel](http://corel.com/) working on the graphics applications team. More specifically, I worked on the text engine of CorelDRAW. This was a very exciting opportunity for me since I have been using DRAW since its early days (Version 3) and enjoy graphics as a hobby.
 
-<p>My <a href="/sites/default/files/corelreport.pdf">second work term report</a> at Corel took what was learned in a computer science course, User Interface Architecture, to analyze the usability of DRAW.</p>
+While at Corel, I worked on bug fixes and new features. Development was done in C++ with Visual Studio. A custom database in Rational ClearQuest was used to track bugs and new feature ideas.
 
-<p>During the first work term I spent a lot of time with the RTF import filter. All text imported into Corel eventually passes through this filter before being placed into a drawing. Following are some examples of improvements I made.</p>
+My [second work term report](/sites/default/files/corelreport.pdf) at Corel took what was learned in a computer science course, User Interface Architecture, to analyze the usability of DRAW.
 
-<p>First, bulleted lists needed attention. In the following image, on the left side, a list is incorrectly imported before my code changes. The list on the right was imported correctly after the changes.</p>
+During the first work term I spent a lot of time with the RTF import filter. All text imported into Corel eventually passes through this filter before being placed into a drawing. Following are some examples of improvements I made.
 
-<p class="rtecenter"><img alt="" src="/sites/default/files/rtf-01.png" /></p>
+First, bulleted lists needed attention. In the following image, on the left side, a list is incorrectly imported before my code changes. The list on the right was imported correctly after the changes.
 
-<p align="left">Another major improvement was to the layout of embedded graphics. In previous versions, the text and graphics imported all together instead of on separate pages as they should have been. Furthermore, the elements of the imported graphics were not grouped together, making them nearly impossible to separate from the other images. The next image shows this situation.</p>
+![](/sites/default/files/rtf-01.png)
 
-<p class="rtecenter"><img alt="" src="/sites/default/files/rtf-02.png" /></p>
+Another major improvement was to the layout of embedded graphics. In previous versions, the text and graphics imported all together instead of on separate pages as they should have been. Furthermore, the elements of the imported graphics were not grouped together, making them nearly impossible to separate from the other images. The next image shows this situation.
 
-<p align="left">The following image shows the text and graphics laid out across two pages, as they should be, after the code changes.</p>
+![](/sites/default/files/rtf-02.png)
 
-<p class="rtecenter"><img alt="" src="/sites/default/files/rtf-03.png" /></p>
+The following image shows the text and graphics laid out across two pages, as they should be, after the code changes.
 
-<p align="left">Other improvements included importing tables and drop caps properly.</p>
+![](/sites/default/files/rtf-03.png)
 
-<p align="left">The second work term involved better supporting vertical and bidirectional text.</p>
+Other improvements included importing tables and drop caps properly.
 
-<h2>Ross Video</h2>
-<p>I spent three work terms at Ross Video (the first two consecutively) for a total of twelve months. During my first eight months of employment, I contributed to the first beta and first full release of Ross Video's multi-definition live video production switchers. My last work term took place a year and half later when the product was more mature.</p>
+The second work term involved better supporting vertical and bidirectional text.
 
-<p>My work involved real-time embedded systems programming in C to be run on Linux for Power PC. We developed on Linux workstations. CVS, Bugzilla, and TWiki were integral aspects of our project's management.</p>
+## Ross Video
 
-<p>Most of my work revolved around two-dimensional video processing, including fade to black, pattern washes, and utility bus effects. The largest project for both terms, however, was the <a href="http://en.wikipedia.org/wiki/Colour_Separation_Overlay">chroma keyer</a>.</p>
+I spent three work terms at Ross Video (the first two consecutively) for a total of twelve months. During my first eight months of employment, I contributed to the first beta and first full release of Ross Video's multi-definition live video production switchers. My last work term took place a year and half later when the product was more mature.
 
-<p>During my first term the goal was to finish what a previous co-op student had started. A Ross Video engineer had designed the chroma keyer and implemented the <a href="http://en.wikipedia.org/wiki/Fpga">FPGA</a> portion of it while the student had developed the software (Linux) portion of it. The software portion includes the user interface, controlling the FPGA, and performing important mathematical calculations that define the model used by the FPGA. By the end of my term, we had a fully functional chroma keyer.</p>
+My work involved real-time embedded systems programming in C to be run on Linux for Power PC. We developed on Linux workstations. CVS, Bugzilla, and TWiki were integral aspects of our project's management.
 
-<p>When I returned to Ross Video for my last work term, time was allotted to improve the usability of the chroma keyer. I designed a new menu system that included a basic mode, intended to help the user get a good key with fewer, simpler controls. Working with the chroma key's designer, I also helped improve the quality of the key dramatically.</p>
+Most of my work revolved around two-dimensional video processing, including fade to black, pattern washes, and utility bus effects. The largest project for both terms, however, was the [chroma keyer](http://en.wikipedia.org/wiki/Colour_Separation_Overlay).
 
-<p>Following is a set of images that demonstrate the use of the chroma key with a still image. First is an image of a woman in front of a blue background that will be cut out. Notice the complicated aspects of the image, such as shadows and transparencies.</p>
+During my first term the goal was to finish what a previous co-op student had started. A Ross Video engineer had designed the chroma keyer and implemented the [FPGA](http://en.wikipedia.org/wiki/Fpga) portion of it while the student had developed the software (Linux) portion of it. The software portion includes the user interface, controlling the FPGA, and performing important mathematical calculations that define the model used by the FPGA. By the end of my term, we had a fully functional chroma keyer.
 
-<p align="center"><img src="/sites/default/files/ckey-01.png" /></p>
+When I returned to Ross Video for my last work term, time was allotted to improve the usability of the chroma keyer. I designed a new menu system that included a basic mode, intended to help the user get a good key with fewer, simpler controls. Working with the chroma key's designer, I also helped improve the quality of the key dramatically.
 
-<p align="left">Next is the background that the woman, once cut out, will be layered over top of.</p>
+Following is a set of images that demonstrate the use of the chroma key with a still image. First is an image of a woman in front of a blue background that will be cut out. Notice the complicated aspects of the image, such as shadows and transparencies.
 
-<p align="center"><img src="/sites/default/files/ckey-02.png" /></p>
+![](/sites/default/files/ckey-01.png)
 
-<p align="left">Finally, the end result.</p>
+Next is the background that the woman, once cut out, will be layered over top of.
 
-<p align="center"><img src="/sites/default/files/ckey-03.png" /></p>
+![](/sites/default/files/ckey-02.png)
 
-<h2>Technical skills</h2>
-<p>Visit my <a href="https://github.com/gailcarmichael">personal&nbsp;GitHub</a>.</p>
+Finally, the end result.
 
-<h3>Programming Languages</h3>
+![](/sites/default/files/ckey-03.png)
 
-<p><strong>Ruby</strong>&nbsp;Web development with Rails</p>
+## Technical skills
 
-<p><strong>Java</strong> Academic implementation projects, course instruction</p>
+Visit my [personal GitHub](https://github.com/gailcarmichael).
 
-<p><strong>C/C++</strong> Embedded software for video switchers, text engine for graphics software, computer vision research, academic implementation projects, course instruction</p>
+### Programming Languages
 
-<p><strong>Python</strong> Research project scripting and prototyping, course instruction</p>
+**Ruby** Web development with Rails
 
-<p><strong>Objective C </strong>iOS development</p>
+**Java** Academic implementation projects, course instruction
 
-<p><strong>JavaScript</strong> Mobile web development</p>
+**C/C++** Embedded software for video switchers, text engine for graphics software, computer vision research, academic implementation projects, course instruction
 
-<p><strong>C#</strong> Game development with Microsoft's XNA Framework</p>
+**Python** Research project scripting and prototyping, course instruction
 
-<p><strong>Matlab</strong> Computer vision research</p>
+**Objective C** iOS development
 
-<p><strong>Other Languages</strong> HTML, CSS, XML, Racket, Prolog</p>
+**JavaScript** Mobile web development
 
-<h3><br />
-Libraries and Frameworks</h3>
+**C#** Game development with Microsoft's XNA Framework
 
-<p><span class="rangySelectionBoundary" id="selectionBoundary_1429107691155_2915156959864561" style="line-height: 0; display: none;">﻿</span><strong>Ruby on Rails</strong>&nbsp;Web development</p>
+**Matlab** Computer vision research
 
-<p><strong>Processing</strong> Game design prototyping, course instruction</p>
+**Other Languages** HTML, CSS, XML, Racket, Prolog
 
-<p><strong>OpenCV</strong> Computer vision research</p>
+###   
+Libraries and Frameworks
 
-<p><strong>Microsoft XNA Framework</strong> Game development</p>
+﻿**Ruby on Rails** Web development
 
-<h3><br />
-Development Tools</h3>
+**Processing** Game design prototyping, course instruction
 
-<p><strong>Development Environments</strong> Visual Studio, Xcode, Eclipse, Matlab</p>
+**OpenCV** Computer vision research
 
-<p><strong>Version Control</strong> SVN, CVS, git</p>
+**Microsoft XNA Framework** Game development
 
-<h2>Later career</h2>
+###   
+Development Tools
 
-<article class="entry">
-<h3>Joining Shopify</h3>
+**Development Environments** Visual Studio, Xcode, Eclipse, Matlab
+
+**Version Control** SVN, CVS, git
+
+## Later career
+
+<article class="entry" markdown="1">
+
+### Joining Shopify
+
 <p class="meta"><time datetime="2015-07-06">July 6, 2015</time></p>
-<p>On June 30, I wrapped up my two-year term as a faculty instructor in the <a href="http://scs.carleton.ca">School of Computer Science</a>, <a href="http://carleton.ca">Carleton University</a>.&nbsp; On July 13, I am excited to be joining <a href="http://shopify.com">Shopify</a> as a software developer on the Merchant Analytics team.</p>
+
+On June 30, I wrapped up my two-year term as a faculty instructor in the [School of Computer Science](http://scs.carleton.ca), [Carleton University](http://carleton.ca).  On July 13, I am excited to be joining [Shopify](http://shopify.com) as a software developer on the Merchant Analytics team.
+
 </article>
 
-<h2>Earlier technical projects</h2>
-<p>Course-era software projects are collected under <a href="/experience/projects/">Selected projects</a>.</p>
+## Earlier technical projects
+
+Course-era software projects are collected under [Selected projects](/experience/projects/).

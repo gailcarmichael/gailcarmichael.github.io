@@ -4,7 +4,7 @@ permalink: /work/learn-python/
 layout: case-study
 order: 4
 featured: false
-summary: "I created a two-part course for beginners to learn programming using Python, where each session lasted three hours.  The course was first offered through Girl Develop It! Ottawa in June 2014.  Day 1 of the course was…"
+summary: "I created a two-part course for beginners to learn programming using Python, where each session lasted three hours. The course was first offered through Girl Develop It! Ottawa in June 2014. Day 1 of the course was also…"
 redirect_from:
   - /learn-python/
   - /node/85/
@@ -13,98 +13,74 @@ redirect_from:
 generated: true
 source_nodes: [86, 85]
 ---
-<p>I created a two-part course for beginners to learn programming using Python, where each session lasted three hours.&nbsp; The course was <a href="http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/">first offered</a> through <a href="/work/outreach-workshops/">Girl Develop It! Ottawa</a> in June 2014. &nbsp;Day 1 of the course was also use for <a href="http://www.onwie.ca/programs/go-code-girl">Go Code Girl</a> in 2014 and 2015.</p>
+I created a two-part course for beginners to learn programming using Python, where each session lasted three hours.  The course was [first offered](http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/) through [Girl Develop It! Ottawa](/work/outreach-workshops/) in June 2014.  Day 1 of the course was also use for [Go Code Girl](http://www.onwie.ca/programs/go-code-girl) in 2014 and 2015.
 
-<p>The goal of the course is to give participants a basic understanding of four key concepts in programming: variables, conditionals, iteration, and functions.&nbsp; The first session uses <a href="https://docs.python.org/3/library/turtle.html">Python's turtle module</a> to give a visual context to the concepts, and the second session reinforces these concepts by building up a simple text adventure game.&nbsp; In both sessions, lots of time to try small challenges and experiment is given in between relatively short bursts of instruction.</p>
+The goal of the course is to give participants a basic understanding of four key concepts in programming: variables, conditionals, iteration, and functions.  The first session uses [Python's turtle module](https://docs.python.org/3/library/turtle.html) to give a visual context to the concepts, and the second session reinforces these concepts by building up a simple text adventure game.  In both sessions, lots of time to try small challenges and experiment is given in between relatively short bursts of instruction.
 
-<h2>Course Outline</h2>
+## Course Outline
 
-<h3>Day 1: Turtle Graphics</h3>
+### Day 1: Turtle Graphics
 
-<ul>
-	<li>Introduction to computer science and computational thinking</li>
-	<li>Thinking like a computer: <a href="http://csunplugged.org/programming-languages">CS Unplugged activity on programming languages</a></li>
-	<li>Turtle Graphics</li>
-	<li>Repetition</li>
-	<li>Variables</li>
-	<li>More Turtle Commands</li>
-	<li>Challenges (more complex drawings to try)</li>
-	<li>True, False, If</li>
-	<li>Functions</li>
-	<li>Exercises</li>
-	<li>Challenges</li>
-</ul>
+- Introduction to computer science and computational thinking
+- Thinking like a computer: [CS Unplugged activity on programming languages](http://csunplugged.org/programming-languages)
+- Turtle Graphics
+- Repetition
+- Variables
+- More Turtle Commands
+- Challenges (more complex drawings to try)
+- True, False, If
+- Functions
+- Exercises
+- Challenges
 
-<h3>Day 2: Text Adventure</h3>
+### Day 2: Text Adventure
 
-<ul>
-	<li>Introduction to Text Adventures</li>
-	<li>Basic User Input
-	<ul>
-		<li>Review of variables</li>
-	</ul>
-	</li>
-	<li>Lists</li>
-	<li>Checking User Input
-	<ul>
-		<li>Review of if/else</li>
-		<li>Addition of elif</li>
-	</ul>
-	</li>
-	<li>Loops and User Input
-	<ul>
-		<li>Review of reptition</li>
-		<li>Introduction of while loop</li>
-	</ul>
-	</li>
-	<li>User Input Functions
-	<ul>
-		<li>Review of functions with parameters</li>
-	</ul>
-	</li>
-	<li>Functions for Places to Go</li>
-	<li>Putting it All Together
-	<ul>
-		<li>Game Loop</li>
-	</ul>
-	</li>
-</ul>
+- Introduction to Text Adventures
+- Basic User Input
+  - Review of variables
+- Lists
+- Checking User Input
+  - Review of if/else
+  - Addition of elif
+- Loops and User Input
+  - Review of reptition
+  - Introduction of while loop
+- User Input Functions
+  - Review of functions with parameters
+- Functions for Places to Go
+- Putting it All Together
+  - Game Loop
 
-<h2>Course Materials</h2>
+## Course Materials
 
-<p>Slides and links are available on the <a href="/work/learn-python/">GDI course's webpage</a>. &nbsp;An updated version of Day 1 is available on <a href="/gocodegirl/">my Go Code Girl course page</a>.</p>
+Slides and links are available on the [GDI course's webpage](/work/learn-python/).  An updated version of Day 1 is available on [my Go Code Girl course page](/gocodegirl/).
 
-<h2>Lesson materials</h2>
-<p>Welcome to <a href="http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/">Learn to Program With Python</a>, hosted by Girl Develop It Ottawa!</p>
+## Lesson materials
 
-<h3>Day 1: Drawing With Turtles</h3>
+Welcome to [Learn to Program With Python](http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/), hosted by Girl Develop It Ottawa!
 
-<p><a href="/sites/default/files/LearnToProgramWithPython-Day1_0.pdf">Download the slides</a>.</p>
+### Day 1: Drawing With Turtles
 
-<h3>Day 2: Building a Text Adventure</h3>
+[Download the slides](/sites/default/files/LearnToProgramWithPython-Day1_0.pdf).
 
-<p><a href="/sites/default/files/LearnToProgramWithPython-Day2.pdf">Download the slides</a>.</p>
+### Day 2: Building a Text Adventure
 
-<h3>Python Resources</h3>
+[Download the slides](/sites/default/files/LearnToProgramWithPython-Day2.pdf).
 
-<p>Check out these interactive online tutorials:</p>
+### Python Resources
 
-<ul>
-	<li><a href="http://www.codecademy.com/tracks/python">Codecademy Python Track</a></li>
-	<li><a href="http://www.learnpython.org/">Learn Python</a></li>
-	<li><a href="http://www.pyschools.com/">PySchools</a></li>
-	<li><a href="https://www.learnstreet.com/lessons/study/python">LearnStreet's Python Course</a></li>
-	<li><a href="https://www.learnstreet.com/lessons/study/python">Python Tutor</a></li>
-</ul>
+Check out these interactive online tutorials:
 
-<p>Here are some free Python books:</p>
+- [Codecademy Python Track](http://www.codecademy.com/tracks/python)
+- [Learn Python](http://www.learnpython.org/)
+- [PySchools](http://www.pyschools.com/)
+- [LearnStreet's Python Course](https://www.learnstreet.com/lessons/study/python)
+- [Python Tutor](https://www.learnstreet.com/lessons/study/python)
 
-<ul>
-	<li><a href="http://openbookproject.net/thinkcs/python/english2e/">How to Think Like a Computer Scientist: Learning with Python</a></li>
-	<li><a href="http://learnpythonthehardway.org/book/">Learn Python the Hard Way</a></li>
-	<li><a href="http://www.greenteapress.com/thinkpython/thinkpython.html">Think Python</a></li>
-	<li><a href="http://inventwithpython.com/">Invent With Python</a></li>
-	<li><a href="https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md#python">Big list of free books</a> maintained on GitHub</li>
-</ul>
+Here are some free Python books:
 
-<p>&nbsp;</p>
+- [How to Think Like a Computer Scientist: Learning with Python](http://openbookproject.net/thinkcs/python/english2e/)
+- [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
+- [Think Python](http://www.greenteapress.com/thinkpython/thinkpython.html)
+- [Invent With Python](http://inventwithpython.com/)
+- [Big list of free books](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md#python) maintained on GitHub
