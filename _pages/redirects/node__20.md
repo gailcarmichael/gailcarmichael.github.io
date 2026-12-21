@@ -1,6 +1,6 @@
 ---
 permalink: /node/20/
-redirect_to: /experience/
+redirect_to: /technical-experience/industry/
 generated: true
 sitemap: false
 ---

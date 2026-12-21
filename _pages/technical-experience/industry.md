@@ -1,23 +1,19 @@
 ---
-title: "Experience"
-permalink: /experience/
+title: "Industry Experience"
+permalink: /technical-experience/industry/
 redirect_from:
-  - /node/14/
-  - /node/16/
   - /node/21/
   - /node/22/
   - /node/97/
-  - /work/
   - /work/employment/corel/
   - /work/employment/rossvideo/
-  - /work/technical/
-section: experience
-section_order: 1
-nav_title: "Experience"
+section: technical
+section_order: 2
+nav_title: "Industry experience"
 generated: true
-source_nodes: [14, 21, 22, 16, 97]
+source_nodes: [14, 21, 22, 97]
 ---
-Below is my software development employment history.  A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.
+Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.
 
 It is worth noting that both my [teaching](/academic/teaching/) and [research](/academic/research/) experience has also contributed to my technical skills.
 
@@ -30,15 +26,15 @@ September 2011 - December 2011
 **Mobile Web Developer** – Heritage Passages Live Virtual Museum, [Carleton University](http://www.carleton.ca/), Ottawa, ON
 
 May 2007 - August 2007  
-**Google Summer of Code Participan**t – [Google](http://code.google.com/soc/2007/) / [Inkscape](http://inkscape.org/)
+**Google Summer of Code Participant** – [Google](http://code.google.com/soc/2007/) / [Inkscape](http://inkscape.org/)
 
 May 2004 – December 2004, May 2006 – September 2006  
 **Software Developer (Co-op)** – [Ross Video](http://rossvideo.com/), Ottawa, ON  
-[\[*more info*\]](/experience/)
+[More about my work at Ross Video](#ross-video)
 
 May 2005 – September 2005, January 2006 – April 2006  
 **Software Developer (Co-op)** – [Corel Corporation](http://corel.com/), Ottawa, ON  
-[\[*more info*\]](/experience/)
+[More about my work at Corel](#corel-corporation)
 
 ## Corel Corporation
 
@@ -89,47 +85,3 @@ Next is the background that the woman, once cut out, will be layered over top of
 Finally, the end result.
 
 ![](/sites/default/files/ckey-03.png)
-
-## Technical skills
-
-Visit my [personal GitHub](https://github.com/gailcarmichael).
-
-### Programming Languages
-
-**Ruby** Web development with Rails
-
-**Java** Academic implementation projects, course instruction
-
-**C/C++** Embedded software for video switchers, text engine for graphics software, computer vision research, academic implementation projects, course instruction
-
-**Python** Research project scripting and prototyping, course instruction
-
-**Objective C** iOS development
-
-**JavaScript** Mobile web development
-
-**C#** Game development with Microsoft's XNA Framework
-
-**Matlab** Computer vision research
-
-**Other Languages** HTML, CSS, XML, Racket, Prolog
-
-Libraries and Frameworks
-
-﻿**Ruby on Rails** Web development
-
-**Processing** Game design prototyping, course instruction
-
-**OpenCV** Computer vision research
-
-**Microsoft XNA Framework** Game development
-
-Development Tools
-
-**Development Environments** Visual Studio, Xcode, Eclipse, Matlab
-
-**Version Control** SVN, CVS, git
-
-## Earlier technical projects
-
-Course-era software projects are collected under [Selected projects](/experience/projects/).

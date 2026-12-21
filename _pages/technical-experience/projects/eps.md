@@ -1,12 +1,13 @@
 ---
 title: "Electronic Poker System"
-permalink: /experience/projects/eps/
+permalink: /technical-experience/projects/eps/
 redirect_from:
   - /node/15/
   - /work/projects/eps/
-section: experience
+section: technical
 section_order: 3
 nav_title: "Electronic poker system"
+parent: /technical-experience/projects/
 generated: true
 source_nodes: [15]
 ---

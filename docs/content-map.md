@@ -152,3 +152,11 @@ Static files that stay at their URLs: /gocodegirl/  /processing/  /mini-course/ 
   - Recognition: awards and honours; media attention
   - Community: overview, CU-WISE, Computer Science Society, Let's Talk Science
   - Publications and Speaking are now separate pages
+
+## Revisions after the third review
+
+- **Experience** became **Technical Experience** (`/technical-experience/`). The top page is a hand-written summary of work history and skills, with links to the sub-sections.
+- Sub-sections: Industry Experience (`/industry/`: work history, Corel, Ross Video), Technical Skills (`/skills/`, from node 16), and Selected Projects (`/projects/`), which has four project pages beneath it.
+- The right-hand rail supports two levels: a page with `parent: <url>` in its front matter is listed under that parent, and the parent expands whenever the visitor is on it or one of its children.
+- The top navigation highlights the current section by URL prefix, so child pages keep their section lit.
+- Old `/work` and `/node/14` redirect to the overview, `/work/technical` to Skills, `/work/employment*` to Industry Experience, and `/work/projects*` to the matching project pages.

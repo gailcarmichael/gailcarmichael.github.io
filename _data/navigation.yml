@@ -1,6 +1,6 @@
 primary:
   - { title: Learning Design, url: /learning-design/ }
-  - { title: Experience, url: /experience/ }
+  - { title: Technical Experience, url: /technical-experience/ }
   - { title: About, url: /about/ }
   - { title: Contact, url: /contact/ }
 academic:

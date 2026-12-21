@@ -42,15 +42,15 @@ PAGES = [
       parts=[("main","35"),("sec","94","CS1"),("sec","91","CS2")]),
  dict(dest="/learning-design/cu-there/", kind="work", title="CU There: A QR-Code Campus Journey", category="games", order=2,
       parts=[("main","75"),("sec","82","Version 2")]),
- # ---- Experience
- dict(dest="/experience/", kind="page", title="Experience", section="experience", sec_order=1, nav="Experience",
-      parts=[("main","14"),("sec","21",None),("sec","22",None),("sec","16","Technical skills"),("absorbed",["97"]),
-             ("raw","<h2>Earlier technical projects</h2>\n<p>Course-era software projects are collected under <a href=\"/experience/projects/\">Selected projects</a>.</p>")]),
- dict(dest="/experience/projects/", kind="page", title="Selected Projects", section="experience", sec_order=2, nav="Selected projects", parts=[("main","17")]),
- dict(dest="/experience/projects/eps/", kind="page", title=None, section="experience", sec_order=3, nav="Electronic poker system", parts=[("main","15")]),
- dict(dest="/experience/projects/bms/", kind="page", title=None, section="experience", sec_order=4, nav="Bookstore management", parts=[("main","18")]),
- dict(dest="/experience/projects/streetsom/", kind="page", title=None, section="experience", sec_order=5, nav="Street selection (SOM)", parts=[("main","19")]),
- dict(dest="/experience/projects/3dslice/", kind="page", title=None, section="experience", sec_order=6, nav="3D slice reconstruction", parts=[("main","26")]),
+ # ---- Technical Experience (overview page /technical-experience/ is hand-written)
+ dict(dest="/technical-experience/industry/", kind="page", title="Industry Experience", section="technical", sec_order=2, nav="Industry experience",
+      parts=[("main","14"),("sec","21",None),("sec","22",None),("absorbed",["97"])]),
+ dict(dest="/technical-experience/skills/", kind="page", title="Technical Skills", section="technical", sec_order=3, nav="Technical skills", parts=[("main","16")]),
+ dict(dest="/technical-experience/projects/", kind="page", title="Selected Projects", section="technical", sec_order=4, nav="Selected projects", parts=[("main","17")]),
+ dict(dest="/technical-experience/projects/3dslice/", kind="page", title=None, section="technical", sec_order=1, parent="/technical-experience/projects/", nav="3D slice reconstruction", parts=[("main","26")]),
+ dict(dest="/technical-experience/projects/streetsom/", kind="page", title=None, section="technical", sec_order=2, parent="/technical-experience/projects/", nav="Street selection (SOM)", parts=[("main","19")]),
+ dict(dest="/technical-experience/projects/eps/", kind="page", title=None, section="technical", sec_order=3, parent="/technical-experience/projects/", nav="Electronic poker system", parts=[("main","15")]),
+ dict(dest="/technical-experience/projects/bms/", kind="page", title=None, section="technical", sec_order=4, parent="/technical-experience/projects/", nav="Bookstore management", parts=[("main","18")]),
  # ---- Academic: research
  dict(dest="/academic/research/", kind="page", title="Research", section="research", sec_order=1, nav="Overview",
       parts=[("main","1"),("sec","51","Current projects"),("sec","44","Past projects"),("absorbed",["93","74"])]),
@@ -104,6 +104,19 @@ SUMMARY_OVERRIDE = {
 }
 # Per-node edits applied to the source HTML before conversion
 BODY_EDITS = {
+ "51": [("replace", "Work section's", "Technical Experience section's")],
+ "44": [("replace", "Work section's", "Technical Experience section's")],
+ # Technical Experience: industry page intro, typo, in-page links to the Corel and Ross Video sections
+ "14": [("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
+         "<p>Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.</p>"),
+        ("replace", "Participan</strong>t", "Participant</strong>"),
+        ("replace", '<a href="work/employment/rossvideo">[<em>more info</em>]</a>', '<a href="#ross-video">More about my work at Ross Video</a>'),
+        ("replace", '<a href="work/employment/corel">[<em>more info</em>]</a>', '<a href="#corel-corporation">More about my work at Corel</a>')],
+ # Technical Skills: real headings, drop editor debris
+ "16": [("re_sub", r'<h2><br />\s*Libraries and Frameworks</h2>', "<h2>Libraries and frameworks</h2>"),
+        ("re_sub", r'<h2><br />\s*Development Tools</h2>', "<h2>Development tools</h2>"),
+        ("re_sub", r'<span class="rangySelectionBoundary".*?</span>', ""),
+        ("replace", "<h2>Programming Languages</h2>", "<h2>Programming languages</h2>")],
  # outreach page: TA Mentor workshops are not outreach; they live on the TA Mentor page
  "34": [("cut_from_re", r"<h2>\s*TA Mentor Workshops</h2>")],
  # workshop materials: the personal Processing projects are unpublished (Java applets no longer run)
@@ -197,7 +210,7 @@ def body_of(n):
         elif op[0]=="regroup_media": h = regroup_media(h)
     return h
 # nodes that redirect somewhere without being rendered
-EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/experience/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
+EXTRA_REDIRECTS = {"69": "/learning-design/processing-workshops/", "20": "/technical-experience/industry/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
 
 # ----------------------------------------------------------------- url maps
@@ -213,7 +226,7 @@ for i,dst in EXTRA_REDIRECTS.items(): node_dest.setdefault(i, dst)
 # node 27 and 16 split / skip: ensure every node has a destination
 missing = [i for i in nodes if i not in node_dest]
 assert not missing, f"nodes without destination: {missing}"
-node_dest["27"] = "/academic/teaching/"; node_dest["16"] = "/experience/"
+node_dest["27"] = "/academic/teaching/"; node_dest["14"] = "/technical-experience/"
 alias_dest = {"/"+a: node_dest[n] for n,a in alias.items() if n in node_dest}
 alias_dest["/"] = "/"
 alias_dest["/contact"] = "/contact/"
@@ -229,7 +242,7 @@ def real_paths():
             s.add(rel); s.add(rel+"/")
     return s
 REAL = real_paths()
-NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/about/","/contact/","/","/archive/","/learning-design/dev-degree/","/experience/"}
+NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/about/","/contact/","/","/archive/","/learning-design/dev-degree/","/technical-experience/"}
 
 unresolved = []
 def norm(path):
@@ -321,7 +334,7 @@ def redirects_for(page, srcs):
         for old in ([f"/{alias[n]}"] if n in alias else []) + [f"/node/{n}"]:
             old=norm(old)
             if old+"/"==page["dest"] or old in REAL or old+"/" in REAL or old+"/" in NEW_URLS: continue
-            if node_dest.get(n)!=page["dest"] and n!=srcs[0]: pass
+            if n=="14" and page["dest"]!=node_dest["14"]: continue      # node 14 redirects to the overview page, not the industry page
             r.append(old+"/")
     return sorted(set(r))
 
@@ -346,6 +359,7 @@ def write(page):
     if rd: fm += ["redirect_from:"] + [f"  - {x}" for x in rd]
     if page.get("section"):
         fm += [f"section: {page['section']}", f"section_order: {page['sec_order']}", f"nav_title: {yml(page['nav'])}"]
+    if page.get("parent"): fm += [f"parent: {page['parent']}"]
     fm += ["generated: true", "source_nodes: [" + ", ".join(srcs) + "]", "---", ""]
     if page["kind"]=="work":
         fname = os.path.join(ROOT,"_learning", page["dest"].strip("/").split("/",1)[1].strip("/")+".md")
@@ -373,8 +387,8 @@ for n,dst in EXTRA_REDIRECTS.items():
         if old in REAL or old+"/" in REAL or old+"/" in NEW_URLS or old+"/"==dst: continue
         rd_pages.setdefault(dst,[]).append(old+"/")
 # node 27 / 20 aliases: also redirect (their content is split/dropped)
-for n in ("27","16"):
-    for old in ([f"/{alias[n]}"] if n in alias else []):
+for n in ("27","14"):
+    for old in ([f"/{alias[n]}"] if n in alias else []) + ([f"/node/{n}"] if n=="14" else []):
         old=norm(old)
         if old+"/" in NEW_URLS: continue
         rd_pages.setdefault(node_dest[n],[]).append(old+"/")

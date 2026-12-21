@@ -1,12 +1,13 @@
 ---
 title: "An Implementation of Piecewise-Linear Interpolation for 3D Slice Reconstruction"
-permalink: /experience/projects/3dslice/
+permalink: /technical-experience/projects/3dslice/
 redirect_from:
   - /node/26/
   - /work/projects/3dslice/
-section: experience
-section_order: 6
+section: technical
+section_order: 1
 nav_title: "3D slice reconstruction"
+parent: /technical-experience/projects/
 generated: true
 source_nodes: [26]
 ---

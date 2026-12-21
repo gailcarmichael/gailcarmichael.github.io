@@ -1,6 +1,6 @@
 ---
 permalink: /work/employment/
-redirect_to: /experience/
+redirect_to: /technical-experience/industry/
 generated: true
 sitemap: false
 ---

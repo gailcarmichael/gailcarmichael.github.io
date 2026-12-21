@@ -1,12 +1,13 @@
 ---
 title: "Bookstore Management System"
-permalink: /experience/projects/bms/
+permalink: /technical-experience/projects/bms/
 redirect_from:
   - /node/18/
   - /work/projects/bms/
-section: experience
+section: technical
 section_order: 4
 nav_title: "Bookstore management"
+parent: /technical-experience/projects/
 generated: true
 source_nodes: [18]
 ---

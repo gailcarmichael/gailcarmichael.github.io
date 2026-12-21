@@ -1,13 +1,22 @@
 {% comment %}Right-hand rail: sibling pages ("In this section") and a script-built outline ("On this page").{% endcomment %}
 <aside class="rail" aria-label="Secondary navigation">
   {% if page.section %}
-  {% assign siblings = site.documents | where: "section", page.section | sort: "section_order" %}
+  {% assign members = site.documents | where: "section", page.section | sort: "section_order" %}
+  {% assign open_parent = page.parent | default: page.url %}
   <nav class="rail-section" aria-label="In this section">
     <h2>{{ site.data.sections[page.section] }}</h2>
     <ul>
-      {% for p in siblings %}
-      <li{% if p.url == page.url %} class="current"{% endif %}><a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.nav_title | default: p.title }}</a></li>
-      {% endfor %}
+      {% for p in members %}{% unless p.parent %}
+      <li class="{% if p.url == page.url %}current{% elsif p.url == page.parent %}ancestor{% endif %}"><a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.nav_title | default: p.title }}</a>
+        {% if p.url == open_parent %}{% assign kids = members | where: "parent", p.url %}{% if kids.size > 0 %}
+        <ul class="rail-sub">
+          {% for k in kids %}
+          <li{% if k.url == page.url %} class="current"{% endif %}><a href="{{ k.url }}"{% if k.url == page.url %} aria-current="page"{% endif %}>{{ k.nav_title | default: k.title }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}{% endif %}
+      </li>
+      {% endunless %}{% endfor %}
     </ul>
   </nav>
   {% endif %}

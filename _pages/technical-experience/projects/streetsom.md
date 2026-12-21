@@ -1,12 +1,13 @@
 ---
 title: "Street Selection Using Self-Organizing Maps"
-permalink: /experience/projects/streetsom/
+permalink: /technical-experience/projects/streetsom/
 redirect_from:
   - /node/19/
   - /work/projects/streetsom/
-section: experience
-section_order: 5
+section: technical
+section_order: 2
 nav_title: "Street selection (SOM)"
+parent: /technical-experience/projects/
 generated: true
 source_nodes: [19]
 ---
