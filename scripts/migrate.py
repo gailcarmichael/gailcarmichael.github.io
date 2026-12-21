@@ -91,7 +91,8 @@ PAGES = [
  dict(dest="/creative/", kind="page", title="Creative", parts=[("main","10"),("absorbed",["38","59"])]),
  # ---- Archive
  dict(dest="/archive/intro-for-arts-2010/", kind="page", title=None, parts=[("main","40")]),
- dict(dest="/archive/intro-for-arts-2011/", kind="page", title=None, parts=[("main","60")]),
+ dict(dest="/archive/intro-for-arts-2011/", kind="page", title=None, parts=[("main","60")],
+      post=[(r"(?m)^((?:Student|Teaching Assistant) Testimonials)$", r"## \1")]),
  dict(dest="/archive/previous-teaching-philosophy/", kind="page", title=None, parts=[("main","64")]),
 ]
 SUMMARY_OVERRIDE = {
