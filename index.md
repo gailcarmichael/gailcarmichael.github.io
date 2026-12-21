@@ -10,7 +10,7 @@ title: Home
 <section class="overview" aria-label="Site overview">
   <div class="panel">
     <h2><a href="/learning-design/">Learning Design</a></h2>
-    <p>Courses, educational games and outreach programs I have designed and taught.</p>
+    <p>Courses, educational games, and outreach programs I have designed and taught.</p>
     <ul>
       <li><a href="/learning-design/#academic-courses-and-programs">Courses and programs</a></li>
       <li><a href="/learning-design/#educational-games">Educational games</a></li>
@@ -27,7 +27,7 @@ title: Home
   </div>
   <div class="panel">
     <h2><a href="/academic/">Academic</a></h2>
-    <p>The research, publications and teaching behind my approach to learning.</p>
+    <p>The research, publications, and teaching behind my approach to learning.</p>
     <ul>
       <li><a href="/academic/research/">Research</a></li>
       <li><a href="/academic/publications/">Publications</a> and <a href="/academic/speaking/">speaking</a></li>

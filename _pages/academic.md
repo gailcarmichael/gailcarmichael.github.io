@@ -6,7 +6,7 @@ permalink: /academic/
 <ul>
   <li><a href="/academic/research/">Research</a>: projects and theses</li>
   <li><a href="/academic/publications/">Publications</a> and <a href="/academic/speaking/">speaking</a></li>
-  <li><a href="/academic/teaching/">Teaching</a>: positions, philosophy and feedback</li>
+  <li><a href="/academic/teaching/">Teaching</a>: positions, philosophy, and feedback</li>
   <li><a href="/academic/recognition/">Recognition</a>: awards and media</li>
   <li><a href="/academic/community/">Community involvement</a></li>
 </ul>

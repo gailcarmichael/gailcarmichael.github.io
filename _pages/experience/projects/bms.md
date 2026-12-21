@@ -22,7 +22,7 @@ The document produced as a result of our initial analysis constituted the first 
 
 - identification of potential users
 - assumptions about the users' characteristics
-- detailed analysis of users, environments (physical, social and cultural), and tasks
+- detailed analysis of users, environments (physical, social, and cultural), and tasks
 - user/task matrix
 
 The [first assignment document](/sites/default/files/Assignment%201.pdf) is available in PDF format.

@@ -12,7 +12,7 @@ nav_title: "Overview"
 generated: true
 source_nodes: [2, 27]
 ---
-Below is my employment history as it relates to teaching and education. Learn more about my teaching philosophy, course designs and more via the menu at left, or visit my [technical experience page](/experience/).
+Below is my employment history as it relates to teaching and education. Learn more about my teaching philosophy, course designs, and more through the links in this section, or visit my [technical experience page](/experience/).
 
 ## Teaching and Education Experience
 

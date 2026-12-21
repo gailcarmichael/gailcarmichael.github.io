@@ -2,7 +2,7 @@
 title: Learning Design
 permalink: /learning-design/
 ---
-<p class="note">Courses, games and programs I have designed and taught. Dev Degree and more recent work are still to come.</p>
+<p class="note">Courses, games, and programs I have designed and taught. Dev Degree and more recent work are still to come.</p>
 
 {% assign courses = site.learning | where: "category", "courses" | sort: "order" %}
 {% assign games = site.learning | where: "category", "games" | sort: "order" %}

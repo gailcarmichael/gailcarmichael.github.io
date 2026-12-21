@@ -27,7 +27,7 @@ The [course outline is available online](http://www.scs.carleton.ca/courses/cour
 - Introduction to Microsoft Word and Powerpoint
 - Algorithms
 - Human computer interaction
-- Using the Internet effectively: security, software and tools
+- Using the Internet effectively: security, software, and tools
 - Open source software
 
 ### Course Notes (Summer 2010)
@@ -40,7 +40,7 @@ These slides are not completely representative of what I did in class (I don't l
 - [Introduction to Microsoft Word and Powerpoint](/sites/default/files/4-WordAndPowerPoint.pdf)
 - [Algorithms](/sites/default/files/5-Algorithms.pdf)
 - [Human computer interaction](/sites/default/files/6-HumanComputerInteraction.pdf%20%20%20%20%20%20%20%206)
-- [Using the Internet effectively: security, software and tools](/sites/default/files/7-Internet.pdf)
+- [Using the Internet effectively: security, software, and tools](/sites/default/files/7-Internet.pdf)
 - [Open source software](/sites/default/files/8-OpenSource.pdf)
 
 ### Assignments
@@ -71,7 +71,7 @@ A better order of topics might be:
 - Basic programming with [Scratch](http://scratch.mit.edu/)
 - Binary numbers and data representation (nothing depends on teaching this)
 - Human computer interaction (this is where the "How Can Computing Help?" assignment could be given)
-- Using the Internet effectively: security, software and tools
+- Using the Internet effectively: security, software, and tools
 - Open source software
 
 Along with the topic shuffle, the assignments would be shuffled. I would probably add another assignment or two that relate to topics not covered in the original assignment.

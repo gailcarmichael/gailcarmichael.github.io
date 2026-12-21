@@ -127,8 +127,9 @@ BODY_EDITS = {
         "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99791-hci-track-at-grace-hopper\">HCI Track at Grace Hopper</a></li>"),
        ("replace", "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>",
         "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>\n\t<li>Nominated for the Outstanding TA Award (2012), for TA work on the third-year 3D graphics game development course</li>")],
- # Research: fold in the PhD proposal story (93); replace the stale 'at left' sentence
- "1": [("replace", "<em>Publications and selected projects can be found at left.</em>",
+ # Research: fold in the PhD proposal story (93); replace the stale 'at left' sentence; Oxford comma in the leave list
+ "1": [("replace", "work leave September 2013 - April 2014 and September 2015 - present)", "work leave September 2013 - April 2014, and September 2015 - present)"),
+       ("replace", "<em>Publications and selected projects can be found at left.</em>",
         "<em>Publications are listed on the <a href=\"/academic/publications/\">Publications</a> page; selected projects are below.</em>"),
        ("replace", "<li>Thesis topic: emergent stories in games</li>",
         "<li>Thesis topic: emergent stories in games</li>\n\t<li>Passed the thesis proposal requirement on December 15, 2014. My scope narrowed to focus more on the mechanics of arranging story events than on their use in games specifically (<a href=\"http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html\">I wrote about the experience</a>)</li>")],
@@ -141,6 +142,10 @@ BODY_EDITS = {
          "Presentations</h3>\n\n<p>Carmichael, G. <strong>More than a Bootcamp, Less than a Degree: A One-Year Program to Retrain Industry Employees as Developers</strong>. <em>ACM SIGCSE Technical Symposium on Computer Science Education 2019</em>. Lightning talk. [<a href=\"https://whova.com/embedded/session/sigcs_201902/501730/\">session</a>]</p>\n\n<p>")],
  # Creative: replace the 'will one day be expanded' stub with the photography items from stories 38 and 59
  "25": [("regroup_media",)],
+ # Oxford comma / stale layout reference
+ "18": [("replace", "(physical, social and cultural)", "(physical, social, and cultural)")],
+ "2":  [("replace", "course designs and more via the menu at left,", "course designs, and more through the links in this section,")],
+ "40": [("replace", "security, software and tools", "security, software, and tools")],
  "10": [("set", "<p>A small selection of my photography. For more, see <a href=\"http://www.flickr.com/photos/gailcarmichael/sets/\">my Flickr photos</a>.</p>\n"
          "<h2>Photography recognition</h2>\n<ul>\n"
          "<li>Local winner of Scott Kelby's Worldwide Photowalk in Kemptville, Ontario (2010), with my photo of a used bookstore owner. I took part with the <a href=\"http://ngphotoclub.ca\">photo club</a>; the photo is on <a href=\"http://worldwidephotowalk.com/walk/kemptville-on-canada-downtown/\">the walk's page</a>.</li>\n"
