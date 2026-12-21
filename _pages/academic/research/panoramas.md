@@ -7,6 +7,7 @@ redirect_from:
 section: research
 section_order: 6
 nav_title: "Panoramas and photos"
+group: "Past projects"
 generated: true
 source_nodes: [45]
 ---

@@ -6,8 +6,9 @@ redirect_from:
   - /node/92/
   - /research/projects/nonlinearstory/
 section: research
-section_order: 3
+section_order: 4
 nav_title: "Nonlinear story and games"
+group: "Past projects"
 generated: true
 source_nodes: [61, 92]
 ---

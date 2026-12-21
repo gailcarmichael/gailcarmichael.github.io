@@ -5,8 +5,9 @@ redirect_from:
   - /node/83/
   - /research/projects/emergentstories/
 section: research
-section_order: 5
+section_order: 2
 nav_title: "Coherent emergent stories"
+group: "Recent projects"
 generated: true
 source_nodes: [83]
 ---

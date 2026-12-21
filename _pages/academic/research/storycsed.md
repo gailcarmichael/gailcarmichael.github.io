@@ -5,8 +5,9 @@ redirect_from:
   - /node/72/
   - /research/projects/storycsed/
 section: research
-section_order: 4
+section_order: 3
 nav_title: "Story and CS education"
+group: "Recent projects"
 generated: true
 source_nodes: [72]
 ---

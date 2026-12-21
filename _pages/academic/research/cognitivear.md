@@ -6,8 +6,9 @@ redirect_from:
   - /node/68/
   - /research/projects/cognitivear/
 section: research
-section_order: 2
+section_order: 5
 nav_title: "Augmented reality and learning"
+group: "Past projects"
 generated: true
 source_nodes: [56, 68]
 ---

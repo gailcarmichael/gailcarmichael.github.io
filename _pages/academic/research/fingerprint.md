@@ -5,8 +5,9 @@ redirect_from:
   - /node/46/
   - /research/projects/fingerprint/
 section: research
-section_order: 7
+section_order: 8
 nav_title: "Open source IP detection"
+group: "Past projects"
 generated: true
 source_nodes: [46]
 ---

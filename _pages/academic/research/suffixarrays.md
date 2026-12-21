@@ -5,8 +5,9 @@ redirect_from:
   - /node/47/
   - /research/projects/suffixarrays/
 section: research
-section_order: 8
+section_order: 7
 nav_title: "Suffix arrays"
+group: "Past projects"
 generated: true
 source_nodes: [47]
 ---
