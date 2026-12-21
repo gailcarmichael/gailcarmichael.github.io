@@ -58,7 +58,7 @@ In our vision, what is needed to solve the problems of under-representation and 
 
 A team of researchers in the United States and Canada works on the Gram's House project:
 
-- Gail Carmichael (this site), Carleton University
+- Gail Carmichael, Carleton University
 - [Elisabeth Gee](http://education.asu.edu/faculty/view/elisabeth-hayes), Arizona State University
 - [Carolee Stewart-Gardiner](http://www.kean.edu/~cstewart/), Kean University
 - [Gillian Smith](http://sokath.com/main/), Northeastern University

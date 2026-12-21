@@ -106,6 +106,10 @@ SUMMARY_OVERRIDE = {
 BODY_EDITS = {
  "51": [("replace", "Work section's", "Technical Experience section's")],
  "44": [("replace", "Work section's", "Technical Experience section's")],
+ # CS1 and CS2: the old "In this section" sibling list linked to itself; replace it with related designs
+ "35": [("re_sub", r'(?s)<p>In this section:</p>\s*<ul>.*?</ul>',
+         '<p>Related course and workshop designs: <a href="/teaching/coursedesign/introforarts">Introduction to Computational Thinking</a>, <a href="/teaching/coursedesign/learnpython">Learning to Program With Python</a>, '
+         '<a href="/teaching/coursedesign/processing">One-Day Programming Workshops Using Processing</a>, and <a href="/teaching/coursedesign/mini-course">the mini-course</a>.</p>')],
  # Technical Experience: industry page intro, typo, in-page links to the Corel and Ross Video sections
  "14": [("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
          "<p>Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.</p>"),
@@ -125,7 +129,8 @@ BODY_EDITS = {
  "50": [("replace", "originally designed Gram's House together.</p>",
          "originally designed Gram's House together. It began as a prototype for Microsoft's Imagine Cup competition, and we submitted the first demo version in March 2011.</p>\n\n"
          "<p>The game did not make it through the first round of the competition, but I knew there was something special about the overall design that hadn't quite been done before. "
-         "In June 2011 I demoed it at the Games for Change Festival to get feedback and look for collaborators who could help develop it further, since the best parts of the design never made it into the demo.</p>")],
+         "In June 2011 I demoed it at the Games for Change Festival to get feedback and look for collaborators who could help develop it further, since the best parts of the design never made it into the demo.</p>"),
+        ("replace", "Gail Carmichael (this site), Carleton University", "Gail Carmichael, Carleton University")],
  # applet demos are unpublished for now
  "57": [("re_sub", r'\s*<a href="http://gailcarmichael\.com/processing/learngraphics2?/">[^<]*</a>\.?', ""),
         ("prepend", "<p><em>Note: the online demos of these applets are currently unavailable, because Java applets no longer run in modern browsers.</em></p>\n")],

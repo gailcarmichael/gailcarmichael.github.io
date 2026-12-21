@@ -21,14 +21,7 @@ group: "Academic courses and programs"
 generated: true
 source_nodes: [35, 94, 91]
 ---
-In this section:
-
-- [Introduction to Computer Science I](/learning-design/cs1-cs2/)
-- [Introduction to Computer Science II](/learning-design/cs1-cs2/)
-- [Introduction to Computational Thinking for Arts and Social Science Students](/learning-design/intro-computational-thinking/)
-- [Learning to Program With Python](/learning-design/learn-python/)
-- [One-Day Programming Workshops Using Processing](/learning-design/processing-workshops/ "Create Interactive Art and More! Learn to Program with Processing")
-- [Computer Science and Games: Just for Girls!](/learning-design/mini-course/)
+Related course and workshop designs: [Introduction to Computational Thinking](/learning-design/intro-computational-thinking/), [Learning to Program With Python](/learning-design/learn-python/), [One-Day Programming Workshops Using Processing](/learning-design/processing-workshops/), and [the mini-course](/learning-design/mini-course/).
 
 ## CS1
 
