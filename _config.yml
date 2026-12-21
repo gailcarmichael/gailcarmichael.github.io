@@ -21,12 +21,9 @@ defaults:
     values: { layout: "post" }
 
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
   - jekyll-redirect-from
 
-feed:
-  path: rss.xml
 
 # Keep migration backups and tooling out of the built site
 exclude:
@@ -36,3 +33,4 @@ exclude:
   - Gemfile.lock
   - README.md
   - scripts
+  - docs
