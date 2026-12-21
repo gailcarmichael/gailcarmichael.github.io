@@ -58,6 +58,11 @@ main.wrap { padding-bottom: 4rem; min-height: 60vh; }
 .cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; max-width: 64rem; }
 .cards li { background: #fff; border: 1px solid var(--sage-300); border-radius: 6px; padding: 1rem 1.2rem; }
 .cards a { text-decoration: none; }
+/* Rules under headings: a stronger green rule for h2, a lighter one for h3.
+   When an h3 comes straight after an h2, only the h2 keeps its rule. */
+.prose h2 { padding-bottom: .3rem; border-bottom: 2px solid var(--green-600); }
+.prose h2 + h3 { border-bottom: 0; padding-bottom: 0; margin-top: 1.2rem; }
+.prose .entry h2, .prose .featured h2 { border-bottom: 0; padding-bottom: 0; }
 /* Sub-headings inside prose: sans-serif, green, with a rule, so they stand apart from body text */
 .prose h3, main h3 { font-family: var(--sans); font-size: 1.05rem; font-weight: 700; color: var(--forest-900); margin: 2rem 0 .6rem; padding-bottom: .25rem; border-bottom: 1px solid var(--sage-300); }
 .prose h4, main h4 { font-family: var(--sans); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--forest-700); margin: 1.5rem 0 .4rem; }
