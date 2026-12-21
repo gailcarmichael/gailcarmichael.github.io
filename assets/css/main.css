@@ -30,11 +30,14 @@ h2 { font-size: 1.6rem; margin: 2.2rem 0 .6rem; }
 .header-inner { display: flex; flex-wrap: wrap; gap: .75rem 2rem; align-items: baseline; justify-content: space-between; padding-top: 1.1rem; padding-bottom: 1.1rem; }
 .site-name { font-family: var(--serif); font-size: 1.4rem; color: var(--paper); text-decoration: none; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: .4rem 2rem; align-items: baseline; }
-.nav { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.2rem; }
+.site-header .nav a { display: inline-block; line-height: 1.4; }
+.nav { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.2rem; }
 .site-header a { color: var(--mint-100); text-decoration: none; }
 .site-header a:hover, .site-header a[aria-current] { color: #fff; text-decoration: underline; text-underline-offset: .3em; }
-.nav-academic { font-size: .85rem; border-left: 1px solid var(--green-600); padding-left: 1.2rem; }
-.nav-label { color: var(--sage-300); text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; }
+.nav-academic { font-size: .85rem; padding-left: 1.2rem; position: relative; }
+.nav-academic::before { content: ""; position: absolute; left: 0; top: .15em; bottom: .15em; border-left: 1px solid var(--green-600); }
+.nav-label, .nav-label a { color: var(--sage-300); text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; }
+.nav-label a:hover { color: #fff; }
 .site-header a:focus-visible { outline-color: var(--mint-100); }
 
 main { padding-bottom: 4rem; min-height: 60vh; }
