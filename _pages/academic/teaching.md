@@ -22,7 +22,7 @@ All of these were at the [School of Computer Science](http://www.scs.carleton.ca
 
 In addition to formal teaching assignments, I led many outreach activities, described in the [Learning Design Portfolio](/learning-design/):
 
-- [Outreach workshops](/learning-design/outreach-workshops/), including Girl Develop It!
+- [Outreach workshops](/learning-design/outreach-workshops/)
 - [Let's Talk Science](/academic/community/lets-talk-science/)
 
 ## Feedback

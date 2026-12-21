@@ -110,6 +110,10 @@ BODY_EDITS = {
  "35": [("re_sub", r'(?s)<p>In this section:</p>\s*<ul>.*?</ul>',
          '<p>Related course and workshop designs: <a href="/teaching/coursedesign/introforarts">Introduction to Computational Thinking</a>, <a href="/teaching/coursedesign/learnpython">Learning to Program With Python</a>, '
          '<a href="/teaching/coursedesign/processing">One-Day Programming Workshops Using Processing</a>, and <a href="/teaching/coursedesign/mini-course">the mini-course</a>.</p>')],
+ # Girl Develop It: keep the workshops, drop the chapter-leader role history
+ "62": [("re_sub", r'(?s)\A<p>I am the chapter lead.*?(?=<h2>Intro to Scratch)',
+         '<p>I designed and taught workshops for the Ottawa chapter of <a href="http://girldevelopit.com/">Girl Develop It</a>, which offers programming classes for women.</p>\n\n')],
+ "4": [("re_sub", r'\s*<li><a href="/extracurricular/gdiottawa">Girl Develop It! Ottawa</a>[^<]*</li>', "")],
  # Technical Experience: industry page intro, typo, in-page links to the Corel and Ross Video sections
  "14": [("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
          "<p>Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.</p>"),
@@ -236,7 +240,7 @@ node_dest["27"] = "/academic/teaching/"; node_dest["14"] = "/technical-experienc
 alias_dest = {"/"+a: node_dest[n] for n,a in alias.items() if n in node_dest}
 alias_dest["/"] = "/"
 alias_dest["/contact"] = "/contact/"
-alias_dest["/about"] = "/about/"
+alias_dest["/about"] = "/"
 
 def real_paths():
     """URL paths that already exist as static folders/files (redirects must not shadow them)."""
@@ -248,7 +252,7 @@ def real_paths():
             s.add(rel); s.add(rel+"/")
     return s
 REAL = real_paths()
-NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/about/","/contact/","/","/archive/","/learning-design/dev-degree/","/technical-experience/","/academic/teaching/","/education-experience/","/education-experience/work-history/","/education-experience/skills/"}
+NEW_URLS = {p["dest"] for p in PAGES} | {"/learning-design/","/academic/","/contact/","/","/archive/","/learning-design/dev-degree/","/technical-experience/","/academic/teaching/","/education-experience/","/education-experience/work-history/","/education-experience/skills/"}
 
 unresolved = []
 def norm(path):

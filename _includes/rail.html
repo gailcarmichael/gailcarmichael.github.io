@@ -1,4 +1,4 @@
-{% comment %}Right-hand rail: sibling pages ("In this section") and a script-built outline ("On this page").{% endcomment %}
+{% comment %}Right-hand rail: sibling pages ("In this section"), with one level of children.{% endcomment %}
 <aside class="rail" aria-label="Secondary navigation">
   {% if page.section %}
   {% assign members = site.documents | where: "section", page.section | sort: "section_order" %}
@@ -22,8 +22,4 @@
     </ul>
   </nav>
   {% endif %}
-  <nav class="rail-toc" aria-label="On this page" hidden>
-    <h2>On this page</h2>
-    <ul></ul>
-  </nav>
 </aside>

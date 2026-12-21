@@ -21,7 +21,6 @@ Some of the links below go to descriptions found on this website.  Others simply
 
 ## Outreach and Education
 
-- [Girl Develop It! Ottawa](/learning-design/outreach-workshops/) (Chapter Leader, instructor)
 - Carleton University Women in Science and Engineering Mentor (2010-2013)
 - [Let's Talk Science](/academic/community/lets-talk-science/), volunteer presenter (2008-2011)
 

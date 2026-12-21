@@ -69,13 +69,7 @@ These Let's Talk Science activities were prepared and delivered by me while I vo
 
 ## Girl Develop It Ottawa
 
-I am the chapter lead and an instructor for the [local Ottawa branch](http://www.meetup.com/Girl-Develop-It-Ottawa) of [Girl Develop It](http://girldevelopit.com/), formerly lead by [Serena Ngai](http://about.me/serenangai).  We are currently working on incorporating GDI in Canada before we continue to run workshops.
-
-As described on the main webpage:
-
-> It can be intimidating for women to learn and ask questions when they are in an extreme minority. While open and welcoming, today's budding developer community is up to 91% male. If we can empower more females with the confidence in their technological capabilities we can begin to change this landscape.
-
-You can follow the happenings of Girl Develop It Ottawa via [Meetup](http://www.meetup.com/Girl-Develop-It-Ottawa/), [Facebook](https://www.facebook.com/pages/Girl-Develop-It-Ottawa/255738244454489?sk=info), [Twitter](http://twitter.com/#!/gdiottawa), or [Tumblr](http://girldevelopitottawa.tumblr.com/).
+I designed and taught workshops for the Ottawa chapter of [Girl Develop It](http://girldevelopit.com/), which offers programming classes for women.
 
 ### Intro to Scratch Programming
 

@@ -2,7 +2,6 @@ primary:
   - { title: Learning Design Portfolio, url: /learning-design/ }
   - { title: Education Experience, url: /education-experience/ }
   - { title: Technical Experience, url: /technical-experience/ }
-  - { title: About, url: /about/ }
   - { title: Contact, url: /contact/ }
 academic:
   - { title: Research, url: /academic/research/ }

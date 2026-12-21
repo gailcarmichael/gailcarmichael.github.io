@@ -87,11 +87,10 @@ main { padding-bottom: 4rem; min-height: 60vh; }
 .rail .rail-group { font-family: var(--sans); font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); padding: .9rem 0 .15rem .8rem; }
 .rail ul.rail-sub { margin: 0 0 .4rem .8rem; }
 .rail .ancestor > a { color: var(--forest-900); font-weight: 600; }
-.rail .current a, .rail a.active { border-left-color: var(--green-600); color: var(--forest-900); font-weight: 600; }
+.rail .current a { border-left-color: var(--green-600); color: var(--forest-900); font-weight: 600; }
 @media (max-width: 62rem) {
-  .page-grid { display: block; }
+  .page-grid { display: flex; flex-direction: column; }
   .rail { position: static; max-height: none; overflow: visible; margin: 1.5rem 0 0; order: -1; }
-  .rail-toc { display: none; }
   .rail-section ul { display: flex; flex-wrap: wrap; gap: .1rem 1rem; border-left: 0; }
   .rail-section li { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
   .rail ul.rail-sub { margin: 0; }

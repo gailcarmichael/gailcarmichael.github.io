@@ -14,7 +14,7 @@ nav_title: "Skills"
 ## Technical enablement and programs
 
 - Teaching programming and computer science concepts
-- Running and managing education programs, including Dev Degree and computing education at Shopify, and enablement at Splunk
+- Running and managing education programs, including Dev Degree and computing education at Shopify, and enablement at Splunk / Cisco
 - Training and mentoring instructors
 
 ## Delivery and facilitation

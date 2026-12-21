@@ -10,7 +10,7 @@ My employment history in teaching, learning design, and education programs. The 
 ## Teaching and education roles
 
 June 2022 – present  
-**Principal Instructional Engineer, Engineering Enablement and Education** – Splunk, Remote (based in Ottawa, ON)
+**Senior Staff Technical Enablement Architect** – Splunk / Cisco, Remote (based in Ottawa, ON)
 
 January 2019 – May 2022  
 **Senior Technical Educator, R&D Learning and Development** – Shopify, Ottawa, ON
@@ -21,10 +21,6 @@ January 2016 – December 2018
 September 2016 – December 2018  
 **Instructor, Dev Degree** (Shopify and Carleton University partnership)  
 [More about Dev Degree](/learning-design/dev-degree/)
-
-September 2011 – present  
-**Instructor and Chapter Leader** (chapter on hold) – Girl Develop It! Ottawa, Ottawa, ON  
-[More about my outreach workshops](/learning-design/outreach-workshops/)
 
 July 2013 – June 2015  
 **Faculty Instructor** – [School of Computer Science](http://www.scs.carleton.ca/), [Carleton University](http://www.carleton.ca/), Ottawa, ON  
