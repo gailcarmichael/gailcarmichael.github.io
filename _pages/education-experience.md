@@ -4,6 +4,7 @@ permalink: /education-experience/
 section: education
 section_order: 1
 nav_title: "Overview"
+description: "My roles in teaching, learning design, and education programs."
 ---
 <p class="note">My software development background is under <a href="/technical-experience/">Technical Experience</a>.</p>
 

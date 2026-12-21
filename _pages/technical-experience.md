@@ -41,6 +41,7 @@ I have worked as a software developer in industry and in open source, on everyth
 ## See also
 
 <ul class="cards">
-  <li><a href="/education-experience/"><strong>Education Experience</strong></a><br>My roles in teaching, learning design, and education programs.</li>
+  {% assign d = site.documents | where: "url", "/education-experience/" | first %}
+  <li><a href="{{ d.url }}"><strong>{{ d.title }}</strong></a><br>{{ d.description }}</li>
   <li><a href="/academic/research/"><strong>Research</strong></a><br>Academic projects in computer vision, graphics, games, and computer science education.</li>
 </ul>

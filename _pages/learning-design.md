@@ -4,6 +4,7 @@ permalink: /learning-design/
 section: learning
 section_order: 1
 nav_title: "Overview"
+description: "Courses, games, and outreach programs I have designed and taught."
 ---
 <p class="note">Selected projects: courses, games, and programs I have designed and taught. Dev Degree and more recent work are still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>.</p>
 
