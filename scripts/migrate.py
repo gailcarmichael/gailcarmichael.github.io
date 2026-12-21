@@ -149,8 +149,8 @@ BODY_EDITS = {
          "In June 2011 I demoed it at the Games for Change Festival to get feedback and look for collaborators who could help develop it further, since the best parts of the design never made it into the demo.</p>"),
         ("replace", "Gail Carmichael (this site), Carleton University", "Gail Carmichael, Carleton University")],
  # applet demos are unpublished for now
- "57": [("re_sub", r'\s*<a href="http://gailcarmichael\.com/processing/learngraphics2?/">[^<]*</a>\.?', ""),
-        ("prepend", "<p><em>Note: the online demos of these applets are currently unavailable, because Java applets no longer run in modern browsers.</em></p>\n")],
+ "57": [("re_sub", r'(?s)(?:<p>\s*)?(?:<strong>\s*)?<a href="[^"]*processing/learngraphics2?/?">.*?</a>(?:\s*</strong>)?\.?(?:\s*</p>)?', ""),
+        ("prepend", "<p><em>Note: these applets are no longer available online, because Java applets no longer run in modern browsers.</em></p>\n")],
  # Awards: fold in items that only existed as news stories (43, 49, 54, 65)
  "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n'),
        ("re_sub", r"\Z", "\n<h2>Competitions</h2>\n<ul>\n<li><a href=\"http://www.greatcanadianappathon.com/\">Great Canadian Appathon</a>: 48 hour mobile game development competition, Top 15 (2011)</li>\n<li><a href=\"http://imaginecup.com/\">Microsoft Imagine Cup</a>: Game Design (2011)</li>\n<li>Computer Science Games (2007)</li>\n<li>ACM Programming Contest (2006)</li>\n</ul>\n"),
