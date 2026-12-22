@@ -27,16 +27,9 @@ I have worked as a software developer in industry and in open source, on everyth
 
 [See all technical skills](/technical-experience/skills/).
 
-## Selected projects
+## Early coursework projects
 
-<ul class="cards">
-  <li><a href="/technical-experience/projects/3dslice/"><strong>3D Slice Reconstruction</strong></a><br>A C++ and OpenGL implementation of piecewise-linear interpolation for rebuilding 3D objects from CT and MRI slices.</li>
-  <li><a href="/technical-experience/projects/streetsom/"><strong>Street Selection Using Self-Organizing Maps</strong></a><br>A Java demo that uses self-organizing maps to choose which streets to show on a map.</li>
-  <li><a href="/technical-experience/projects/eps/"><strong>Electronic Poker System</strong></a><br>A client/server Texas Hold'em system for up to seven players on handheld devices, built from Rational Rose RT models.</li>
-  <li><a href="/technical-experience/projects/bms/"><strong>Bookstore Management System</strong></a><br>User and task analysis, and a click-through prototype, for an independent bookstore.</li>
-</ul>
-
-[See all selected projects](/technical-experience/projects/).
+Earlier software engineering and HCI coursework: [3D reconstruction, a machine-learning demo, a poker system, and a bookstore prototype](/technical-experience/projects/).
 
 ## See also
 

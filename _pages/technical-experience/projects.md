@@ -1,15 +1,15 @@
 ---
-title: "Selected Projects"
+title: "Early Coursework Projects"
 permalink: /technical-experience/projects/
 redirect_from:
   - /node/17/
   - /work/projects/
 section: technical
 section_order: 4
-nav_title: "Selected projects"
+nav_title: "Early coursework projects"
 source_nodes: [17]
 ---
-This section includes details of a few projects that were selected to showcase practical technical skills useful for work in the field of computer science.
+These are projects from my university coursework and PhD comprehensive exams, kept here as examples of hands-on software engineering and human-computer interaction fundamentals. They are older work, so for recent technical work, see my [work history](/technical-experience/work-history/).
 
 - [Graphics Theory Educational Applets](/academic/research/graphics-applets/ "Graphics Theory Applets") (Processing, graphics theory)
 - [3D Slice Reconstruction](/technical-experience/projects/3dslice/ "An 

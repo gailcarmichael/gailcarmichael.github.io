@@ -41,7 +41,7 @@ source_nodes: [1, 51, 44, 93, 74]
 
 ## Recent projects
 
-This section includes information about a few of my recent research projects.  Projects that are implementation-based can be found in the Technical Experience section's [Selected Projects](/technical-experience/projects/).
+This section includes information about a few of my recent research projects.  Projects that are implementation-based can be found in the Technical Experience section's [Early Coursework Projects](/technical-experience/projects/).
 
 - [Coherent Emergent Stories](/academic/research/emergentstories/)
 - [Gram's House: A Game For Girls and Computer Science](/learning-design/grams-house/)
@@ -49,7 +49,7 @@ This section includes information about a few of my recent research projects.  P
 
 ## Past projects
 
-This section includes information about a few of the research projects I've worked on that are no longer active. Projects that were implementation-based can be found in the Technical Experience section's [Selected Projects](/technical-experience/projects/).
+This section includes information about a few of the research projects I've worked on that are no longer active. Projects that were implementation-based can be found in the Technical Experience section's [Early Coursework Projects](/technical-experience/projects/).
 
 - [Nonlinear Story and Games](/academic/research/nonlinear-story/)
 - [Understanding the Power of Augmented Reality for Learning](/academic/research/cognitivear/)
