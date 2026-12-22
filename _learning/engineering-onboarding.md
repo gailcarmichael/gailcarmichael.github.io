@@ -106,10 +106,10 @@ A newly hired senior executive said:
 
 Two new executives who went through the sessions together wrote:
 
-> The training was engaging, hands on and fun! Couldn't have asked for anything else in our first week.
+> … The training was engaging, hands on and fun! Couldn't have asked for anything else in our first week. …
 
 > Thanks so much, Gail, for leading such an awesome onboarding bootcamp! I really appreciated all the key learnings and insights. You were fantastic at handling our questions and making sure we got every answer we needed.
 
 Another new executive wrote:
 
-> I really enjoyed our sessions and I felt much more confident and equipped to jump into my role.
+> … I really enjoyed our sessions and I felt much more confident and equipped to jump into my role. …
