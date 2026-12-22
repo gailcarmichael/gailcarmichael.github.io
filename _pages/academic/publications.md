@@ -72,3 +72,8 @@ Carmichael, G. **A Taxonomy of Techniques in Nonlinear Fiction**.  *Experiencing
 Carmichael, G. **Cognitive Theories and the Value of Augmented Reality**. *CRA-W Grad Cohort*, 2011. Poster.
 
 Carmichael, G. **Cognitive Theories and the Value of Augmented Reality**. *Ontario Celebration of Women in Computing*, 2010. Poster.
+
+## Writing
+
+I also wrote a blog for many years. See a [selection of my writing](/writing/).
+

@@ -64,7 +64,8 @@ PAGES = [
  dict(dest="/academic/research/graphics-applets/", kind="page", title=None, section="research", sec_order=9, group="Past projects", nav="Graphics theory applets", parts=[("main","57")]),
  # ---- Academic: publications and speaking
  dict(dest="/academic/publications/", kind="page", title="Publications", nav="Publications",
-      parts=[("main","36"),("absorbed",["101","100"])]),
+      parts=[("main","36"),("absorbed",["101","100"])],
+      post=[(r"\Z", "\n\n## Writing\n\nI also wrote a blog for many years. See a [selection of my writing](/writing/).\n")]),
  dict(dest="/academic/speaking/", kind="page", title="Speaking", nav="Speaking",
       parts=[("main","96"),("absorbed",["71","73","95","80"])]),
  # ---- Academic: teaching (the overview /academic/teaching/ is hand-written; certifications are archived in unpublished/)
@@ -332,7 +333,7 @@ def yml(s): return '"' + s.replace("\\","\\\\").replace('"','\\"') + '"'
 def datestr(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"])).strftime("%B %-d, %Y")
 def dateiso(n): return datetime.datetime.fromtimestamp(int(nodes[n]["created"])).strftime("%Y-%m-%d")
 
-WORK_NAV = {"/learning-design/intro-computational-thinking/": "Computational thinking course", "/learning-design/cs1/": "CS1", "/learning-design/cs2/": "CS2",
+WORK_NAV = {"/learning-design/intro-computational-thinking/": "Intro to Computational Thinking", "/learning-design/cs1/": "CS1", "/learning-design/cs2/": "CS2",
             "/learning-design/grams-house/": "Gram's House", "/learning-design/mini-course/": "Mini-course",
             "/learning-design/processing-workshops/": "Processing workshops", "/learning-design/learn-python/": "Learn to program with Python",
             "/learning-design/outreach-workshops/": "Outreach workshops"}
