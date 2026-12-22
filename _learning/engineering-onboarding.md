@@ -22,13 +22,13 @@ The existing bootcamp was a collection of presentations by guest speakers and te
 
 ## Starting with research
 
-Before designing anything, I made a research plan. It asked what skills and background new engineers arrive with, what "how we do engineering here" looks like across teams, what everyone should learn early about the products, and what becoming productive looks like in the first 30, 60, and 90 days.
+Before designing anything, I made a research plan. It asked what skills new engineers arrive with, what "how we do engineering here" looks like across teams, what everyone should learn early about the products, and what becoming productive looks like in the first 30, 60, and 90 days.
 
-I interviewed engineers of different tenures, roles, and product areas, from people two months in to those who had been there more than a year. I also read earlier survey results and gap-analysis work, then open-coded the interviews to find patterns. I summarized the findings in a research report, with recommendations after each section, and shared it with a steering committee of stakeholders. Later, a learning needs analysis for engineering teams grew out of the same kind of work.
+I interviewed engineers of different tenures, roles, and product areas, then open-coded the interviews to find patterns. I summarized the findings in a research report, with recommendations after each section, and shared it with a steering committee of stakeholders.
 
 The interviews told a fairly consistent story. Engineers wanted a more technical bootcamp designed for their persona. They wanted the big picture and the "why" before the details. They wanted both company-wide and team-specific onboarding, less density, protected time to learn, and a sense of community with other new hires.
 
-From there I wrote a program design summary, which stakeholders and other interested parties reviewed before we built anything. I also made a project plan, and I stayed in regular contact with the people running onboarding for the company overall and for individual product areas, so our programs fit together.
+From there I wrote a program design summary, which stakeholders reviewed before we built anything. I stayed in regular contact with the people running onboarding for the company overall and for individual product areas, so our programs fit together.
 
 ## The design
 
@@ -36,11 +36,11 @@ The program spreads onboarding over three months. The first week is structured, 
 
 The design rests on seven principles that came straight out of the research:
 
-1. **Make learning active.** New hires do things with the product and the ideas, instead of sitting through lectures.
+1. **Make learning active.** New hires do things instead of sitting through lectures.
 2. **Build community.** A cohort that gets to know each other early has people to ask later, and a buddy adds one-on-one support.
 3. **Provide coherency.** Each session builds on the last, so the pieces add up to a picture, not a pile of topics.
-4. **Reduce density.** Fewer topics, taught better, with the detail left for later.
-5. **Assume skills gaps.** Strong engineers still arrive without some of the skills a role needs, so the program doesn't assume they have them.
+4. **Reduce density.** Fewer topics, taught better.
+5. **Assume skills gaps.** Strong engineers still arrive without some of the skills a role needs.
 6. **Protect new hires' onboarding time.** Time to learn is built into the plan and communicated to managers.
 7. **Set expectations with managers and buddies.** Their part is spelled out, with a communications plan to match.
 
@@ -53,34 +53,29 @@ The first release was a set of six sessions in the first week:
 - The product ecosystem
 - The software development lifecycle
 
-For each session, I wrote a detailed design in the same format: a few action-oriented, assessable learning objectives, the activities that tie back to them, delivery considerations (such as cohorts that span time zones), and a set of key takeaways learners can come back to. I also listed the outcomes that aren't about learning, such as feeling welcome and starting to form relationships. I found subject matter experts and met with each of them, with my questions prepared in advance. I also mentored a colleague through the learning design process as they designed two of the sessions.
+For each session, I wrote a detailed design in the same format: a few action-oriented learning objectives, the activities that tie back to them, delivery considerations, and key takeaways learners can come back to. I also listed the outcomes that aren't about learning, such as feeling welcome and starting to form relationships. I met with subject matter experts, with my questions prepared in advance, and I mentored a colleague through the learning design process as they designed two of the sessions.
 
-Hands-on activities are at the heart of every session. In the culture session, new hires compare what they've experienced at past companies with what they're hearing. In the customer session, small groups work out who a typical user is for each part of the business. In the introduction to the core product, new hires complete diagrams before they've been taught the answers, then work with the product itself. In the software development lifecycle session, they make and deploy a small change in a sandbox repository, so their first real change isn't their first practice.
+Every session is hands-on. In the customer session, small groups work out who a typical user is for each part of the business. In the software development lifecycle session, new hires make and deploy a small change in a sandbox repository, so their first real change isn't their first practice.
 
-One of my favorite pieces is the product ecosystem session, built around a diagram I created. It's a systems-design diagram at a middle level of abstraction. It's more specific than a list of products from the customer's point of view, and far less detailed than the architecture diagrams individual teams work with. That's a level most companies don't attempt, and it's what ties everything together. The diagram shows how the major pieces connect and how data flows between them. It isn't about features or use cases.
+One of my favorite pieces is the product ecosystem session, built around a diagram I created. It's a systems-design diagram at a middle level of abstraction: more specific than a list of products from the customer's point of view, and far less detailed than the architecture diagrams individual teams work with. That's a level most companies don't attempt, and it's what ties everything together. It shows how the major pieces connect and how data flows between them, not features or use cases.
 
 New hires build the diagram up over the session, filling in blanks and guessing before they're told the answers. It earned very good feedback, and in the pilot, participants singled out the fill-in-the-diagram activities.
-
-I also worked out how to run the program on the company's internal learning platform. Live sessions and social events are events, self-paced learning is articles, and checklist items are tasks. The plan has new hires enrolled in the right track automatically, based on their business unit and hire date, and celebrated when they finish.
 
 ## Delivering it, and growing it
 
 The first release launched in the first week of November 2022, about five months after I started. A second release followed soon after, and an intern bootcamp in January 2023. Since then, more than 1,200 engineers have gone through the program, in more than 25 live and self-paced cohorts. Colleagues joined the work as it grew, so this list describes what we do today, not just what I did:
 
-- **Interns.** We run summer intern onboarding as scheduled cohorts on a track in the learning platform, and we've kept refining the in-person and virtual experience.
+- **Interns.** We run summer intern onboarding as scheduled cohorts, and we've kept refining the in-person and virtual experience.
 - **International cohorts.** A self-paced version, with its own communication plan, serves new engineers at an international site. The first cohorts gave us positive feedback.
 - **New content.** We've added and reworked modules over time, including a redesigned software development lifecycle module, and replaced outdated videos with interactive self-paced courses.
-- **Live bootcamps.** We run the bootcamp live for cohorts of full-time hires, and update it as the company's strategy changes.
-- **New instructors.** More people have learned to teach it, and they've updated the core sessions and designed new ones, with guidance and feedback along the way.
-- **Strategy.** We wrote an onboarding strategy for a large stakeholder group, backed by survey analysis, dashboard analysis, and interviews, along with a list of strategic updates to carry out.
+- **New instructors.** More people have learned to teach it, and they've updated the core sessions and designed new ones.
+- **Strategy.** We wrote an onboarding strategy for a large stakeholder group, backed by survey analysis, dashboard analysis, and interviews.
 
 ## White-glove onboarding for executives
 
-New executives need the same technical grounding as new engineers, but they can't spend a week in a cohort. So I adapted the bootcamp for them. I condensed the most important material into two two-hour sessions, and I work one-on-one with each executive, tailoring the conversation to their questions. The sessions cover the product's history and architecture.
+New executives need the same technical grounding as new engineers, but they can't spend a week in a cohort. So I condensed the most important material into two two-hour sessions, and I work one-on-one with each executive, tailoring the conversation to their questions. The sessions cover the product's history and architecture. The hands-on part stays: executives still fill in the ecosystem diagram, because guessing, checking, and discussing is how the picture sticks, no matter how senior you are.
 
-The hands-on part stays. Executives still fill in the ecosystem diagram and do the hands-on activities, because guessing, checking, and discussing is how the picture sticks, no matter how senior you are.
-
-To make this repeatable, I worked with an intern to create an onboarding guide for executives, along with an AI skill that customizes it for each person and checks that its links and references are still current. That makes the sessions easier to prepare for each new executive, and it keeps the guide current between hires.
+To make this repeatable, I worked with an intern to create an onboarding guide for executives, along with an AI skill that customizes it for each person and checks that its links and references are still current.
 
 ## What people said
 
