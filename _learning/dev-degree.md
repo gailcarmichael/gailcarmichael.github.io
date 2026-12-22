@@ -11,7 +11,7 @@ section: learning
 section_order: 8
 nav_title: "Dev Degree at Shopify"
 group: "Industry enablement"
-summary: "A work-integrated computer science degree I led the design and launch of at Shopify, in partnership with Carleton University. It is still running ten years later."
+summary: "A work-integrated computer science degree I led the design and launch of at Shopify, in partnership with Carleton University. It is still running more than ten years later."
 ---
 <p class="note">Dev Degree is a computer science degree run by Shopify together with partner universities. Students are paid Shopify employees throughout the degree, and their tuition is covered. I led the design and launch of the program, and I taught in it.</p>
 
@@ -65,7 +65,7 @@ These come from the [paper we published](/sites/default/files/cawil-sigcse2018.p
 
 The design has kept evolving since that paper. According to the program's [website](https://devdegree.ca/), the first year is now developer skills training led by Shopify, followed by rotating team placements. Students take about three university courses per term while working around 25 hours a week at Shopify, and they finish with more than 3,800 hours of work experience.
 
-Ten years after launch, Dev Degree is still running and still welcoming new cohorts, which I'm very proud of. It has expanded to York University, and for a time it also ran online with Dominican University of California. Shopify reports that its first graduates, who finished in 2020, [accepted full-time positions](https://shopify.engineering/dev-degree-behind-the-scenes) within six months.
+More than ten years after launch, Dev Degree is still running and still welcoming new cohorts, which I'm very proud of. It has expanded to York University, and for a time it also ran online with Dominican University of California. Shopify reports that its first graduates, who finished in 2020, [accepted full-time positions](https://shopify.engineering/dev-degree-behind-the-scenes) within six months.
 
 ## What people said
 
