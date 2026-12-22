@@ -29,7 +29,7 @@ A few decisions shaped the design:
 - **Reframe around problems.** Instead of walking through features, each course sets practical scenarios and introduces concepts as they're needed to solve them. That's how engineers think.
 - **Keep the labs, drop the lectures.** I borrowed the hands-on labs, quiz questions, and videos that worked, and cut the rest.
 - **Active, not passive.** Learners predict what a search will return before running it, sort the parts of a search pipeline, and draw the path data takes through a deployment before comparing it to a sample solution.
-- **Standalone, in any order.** Engineers can take just what they need. Two sessions from the engineering bootcamp serve as the on-ramp.
+- **Standalone, in any order.** Engineers can take just what they need. Two sessions from engineering onboarding serve as the on-ramp.
 - **Release as ready.** Courses went out as they were finished, about two sprints each.
 
 I also set up a formal relationship with the team behind the original training, so we could share material and ideas back and forth.
