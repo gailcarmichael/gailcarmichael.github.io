@@ -19,6 +19,16 @@ Service, volunteering, and leadership roles from my student years onward.
 - Carleton University Women in Science and Engineering Mentor (2010-2013)
 - [Let's Talk Science](/academic/service/lets-talk-science/), volunteer presenter (2008-2011)
 
+## Industry Service and Volunteering
+
+- Women of Cisco Canada, communications co-lead on the board (2024–present)
+- Women in Products and Technology employee community at Splunk / Cisco: events committee co-lead, International Women's Day mentoring program, and two virtual LEGO workshops (2024–2025)
+- Workshops on algorithms and programming for a women's employee group at Splunk (2024)
+- Speed mentor, International Girls in ICT Day (2025)
+- Contributor to the NCWIT Aspirations in Computing awards committee, which brought the award to Canada (2019)
+- Expert participant in a workshop on Canada Learning Code's K-12 computer science framework (2020)
+- Guest session for a girls' engineering camp, Virtual Ventures at Carleton University (2019)
+
 ## Leadership
 
 - [Anita Borg Institute for Women and Technology](http://anitaborg.org/) Advisory Board (2010-2014, board disbanded)
