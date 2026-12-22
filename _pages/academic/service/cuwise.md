@@ -7,6 +7,7 @@ redirect_from:
 section: service
 section_order: 2
 nav_title: "CU-WISE"
+group: "Selected details"
 generated: true
 source_nodes: [30]
 ---

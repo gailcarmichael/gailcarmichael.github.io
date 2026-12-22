@@ -7,6 +7,7 @@ redirect_from:
 section: service
 section_order: 3
 nav_title: "Computer Science Society"
+group: "Selected details"
 generated: true
 source_nodes: [32]
 ---

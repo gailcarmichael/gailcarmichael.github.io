@@ -85,9 +85,9 @@ PAGES = [
  dict(dest="/academic/recognition/media/", kind="page", title=None, section="recognition", sec_order=2, nav="Media attention", parts=[("main","25")]),
  # ---- Academic: community
  dict(dest="/academic/service/", kind="page", title="Service and Leadership", section="service", sec_order=1, nav="Overview", parts=[("main","4")]),
- dict(dest="/academic/service/cuwise/", kind="page", title=None, section="service", sec_order=2, nav="CU-WISE", parts=[("main","30")]),
- dict(dest="/academic/service/ccss/", kind="page", title=None, section="service", sec_order=3, nav="Computer Science Society", parts=[("main","32")]),
- dict(dest="/academic/service/lets-talk-science/", kind="page", title=None, section="service", sec_order=4, nav="Let's Talk Science", parts=[("main","31")]),
+ dict(dest="/academic/service/cuwise/", kind="page", title=None, section="service", sec_order=2, group="Selected details", nav="CU-WISE", parts=[("main","30")]),
+ dict(dest="/academic/service/ccss/", kind="page", title=None, section="service", sec_order=3, group="Selected details", nav="Computer Science Society", parts=[("main","32")]),
+ dict(dest="/academic/service/lets-talk-science/", kind="page", title=None, section="service", sec_order=4, group="Selected details", nav="Let's Talk Science", parts=[("main","31")]),
  dict(dest="/creative/", kind="page", title="Creative", parts=[("main","10"),("absorbed",["38","59"])]),
  # ---- Archive
  dict(dest="/archive/intro-for-arts-2010/", kind="page", title=None, parts=[("main","40")]),

@@ -7,6 +7,7 @@ redirect_from:
 section: service
 section_order: 4
 nav_title: "Let's Talk Science"
+group: "Selected details"
 generated: true
 source_nodes: [31]
 ---
