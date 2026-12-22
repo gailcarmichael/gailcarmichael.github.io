@@ -82,11 +82,9 @@ The hands-on part stays. Executives still fill in the ecosystem diagram and do t
 
 To make this repeatable, I worked with an intern to create an onboarding guide for executives, along with an AI skill that customizes it for each person and checks that its links and references are still current. That makes the sessions easier to prepare for each new executive, and it keeps the guide current between hires.
 
-One new executive wrote:
-
-> Quite simply, Gail is providing THE best tech onboarding I have ever experienced over my entire career, on any product in Tech!!
-
 ## What people said
+
+### New engineers
 
 After the second release, a product team member who had attended the earlier bootcamp as a new hire wrote:
 
@@ -100,6 +98,18 @@ A new engineer in a later cohort said:
 
 > I've actually never worked for a company that provided such good training during onboarding. … which makes me feel much more confident asking questions and participating even if I might not know the exact right answer.
 
-## Beyond engineering
+### New executives
 
-Teams in other parts of the company asked how I'd approached it. I shared my design process and materials with the people redesigning onboarding for IT program management, sales engineering, and finance. I've also spoken publicly about this work, in a conference talk on instructional engineering and technical onboarding and on a podcast about engineering onboarding.
+A newly hired senior executive said:
+
+> Quite simply, Gail is providing THE best tech onboarding I have ever experienced over my entire career, on any product in Tech!!
+
+Two new executives who went through the sessions together wrote:
+
+> The training was engaging, hands on and fun! Couldn't have asked for anything else in our first week.
+
+> Thanks so much, Gail, for leading such an awesome onboarding bootcamp! I really appreciated all the key learnings and insights. You were fantastic at handling our questions and making sure we got every answer we needed.
+
+Another new executive wrote:
+
+> I really enjoyed our sessions and I felt much more confident and equipped to jump into my role.
