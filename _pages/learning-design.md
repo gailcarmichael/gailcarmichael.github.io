@@ -8,10 +8,18 @@ description: "Courses, games, and outreach programs I have designed and taught."
 ---
 <p class="note">Selected projects: courses, games, and programs I have designed and taught. More recent work is still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>.</p>
 
+{% assign enablement = site.learning | where: "category", "enablement" | sort: "order" %}
 {% assign courses = site.learning | where: "category", "courses" | sort: "order" %}
 {% assign games = site.learning | where: "category", "games" | sort: "order" %}
 {% assign outreach = site.learning | where: "category", "outreach" | where: "list_page", false | sort: "order" %}
 {% assign outreach_all = site.learning | where: "list_page", true | first %}
+
+## Technical enablement
+<ul class="cards">
+{% for item in enablement %}
+  <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
+{% endfor %}
+</ul>
 
 ## Academic courses and programs
 <ul class="cards">
