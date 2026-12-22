@@ -29,12 +29,14 @@ May 2007 - August 2007
 **Google Summer of Code Participant** – [Google](http://code.google.com/soc/2007/) / [Inkscape](http://inkscape.org/)
 
 May 2004 – December 2004, May 2006 – September 2006  
-**Software Developer (Co-op)** – [Ross Video](http://rossvideo.com/), Ottawa, ON  
-[More about my work at Ross Video](#ross-video)
+**Software Developer (Co-op)** – [Ross Video](http://rossvideo.com/), Ottawa, ON
+
+- [More about my work at Ross Video](#ross-video)
 
 May 2005 – September 2005, January 2006 – April 2006  
-**Software Developer (Co-op)** – [Corel Corporation](http://corel.com/), Ottawa, ON  
-[More about my work at Corel](#corel-corporation)
+**Software Developer (Co-op)** – [Corel Corporation](http://corel.com/), Ottawa, ON
+
+- [More about my work at Corel](#corel-corporation)
 
 ## Corel Corporation
 
