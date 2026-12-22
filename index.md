@@ -4,7 +4,7 @@ title: Home
 ---
 <section class="hero">
   <h1>Designing learning that helps people build technical skills.</h1>
-  <p>I design technical enablement and learning programs, and I come from a computer science education research background.</p>
+  <p>I design technical enablement and learning programs, and I come from a computer science plus research background.</p>
 </section>
 
 <section class="overview" aria-label="Site overview">
