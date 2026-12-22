@@ -23,7 +23,7 @@ I have worked as a software developer in industry and in open source, on everyth
 
 - **Languages:** Ruby, Java, C/C++, Python, JavaScript, C#, Objective-C, and Matlab.
 - **Libraries and frameworks:** Ruby on Rails, Processing, OpenCV, and the Microsoft XNA Framework.
-- **Tools:** Visual Studio, Xcode, Eclipse, git, SVN, and CVS.
+- **Tools:** Visual Studio, Xcode, Eclipse, git, SVN, CVS, and AI coding assistants such as Claude Code and Codex.
 
 [See all technical skills](/technical-experience/skills/).
 

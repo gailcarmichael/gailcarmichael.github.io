@@ -46,3 +46,5 @@ Visit my [personal GitHub](https://github.com/gailcarmichael).
 **Development Environments** Visual Studio, Xcode, Eclipse, Matlab
 
 **Version Control** SVN, CVS, git
+
+**AI Coding Assistants** Claude Code, Codex

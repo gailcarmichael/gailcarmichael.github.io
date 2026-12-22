@@ -25,6 +25,8 @@ I design backward from learning goals and assessment, and I favour active learni
 
 - **Learning design:** backward course design, curriculum for varied audiences, and educational game design.
 - **Technical enablement:** teaching programming, running education programs, and training instructors.
+- **Program management:** planning and running multi-team learning programs, from timelines to stakeholder updates.
+- **AI-assisted learning design:** feedback assistants, and AI that writes within a structure and guidelines I define.
 - **Delivery:** active learning, inclusive teaching, and communities of learners and instructors.
 
 [See all education skills](/education-experience/skills/).
