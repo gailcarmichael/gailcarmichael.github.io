@@ -1,5 +1,5 @@
 ---
-title: "Engineering Onboarding Program"
+title: "Engineering Onboarding"
 permalink: /learning-design/engineering-onboarding/
 layout: case-study
 category: enablement
@@ -80,35 +80,7 @@ To make this repeatable, I worked with an intern to create an onboarding guide f
 
 ## What people said
 
-### New engineers
-
-After the second release, a product team member who had attended the earlier bootcamp as a new hire wrote:
-
-> This bootcamp was much more effective than bootcampV1, which I attended last year as a new hire. … the material was very relevant and up-to-date … The structure and flow of the session was very well organized and helped me learn in a way that worked for me. I loved this class!
-
-They also wrote:
-
-> I wish I'd had these classes last year when I started.
-
-A new engineer in a later cohort said:
-
-> I've actually never worked for a company that provided such good training during onboarding. … which makes me feel much more confident asking questions and participating even if I might not know the exact right answer.
-
-### New executives
-
-A newly hired senior executive said:
-
-> Quite simply, Gail is providing THE best tech onboarding I have ever experienced over my entire career, on any product in Tech!!
-
-Two new executives who went through the sessions together wrote:
-
-> … The training was engaging, hands on and fun! Couldn't have asked for anything else in our first week. …
-
-> Thanks so much, Gail, for leading such an awesome onboarding bootcamp! I really appreciated all the key learnings and insights. You were fantastic at handling our questions and making sure we got every answer we needed.
-
-Another new executive wrote:
-
-> … I really enjoyed our sessions and I felt much more confident and equipped to jump into my role. …
+New engineers, new executives, and interns share their comments in my [selected enablement feedback](/learning-design/enablement-feedback/).
 
 ## What I learned
 

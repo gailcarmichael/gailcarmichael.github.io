@@ -30,7 +30,7 @@ Each update had the same shape: a two-minute article and a five-minute video, bu
 
 Once the source of truth settled, the course could be released.
 
-## The course
+## A comprehensive, hands-on course
 
 The course was already underway when the methodology was reworked, so it was put on hold while the team that owns the methodology updated it. When the official documentation moved to a new home, I finished the course against the new sources, and we worked together to launch it. Finishing meant updating it for the new process, including go-to-market work, which now starts at the concept stage instead of late in the game. The goals hadn't changed: point everyone to the official documentation, and have them practice the key parts of the process.
 

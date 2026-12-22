@@ -52,9 +52,7 @@ Each foundations course has up to 260 completions, and each app course up to 96,
 
 ## What people said
 
-In the survey sent to new engineers 45 days into their jobs, one wrote that these two programs were among the most useful courses they'd taken:
-
-> … I think these two provide a lot of valuable technical details and hands-on app creation was great
+See a [selected comment](/learning-design/enablement-feedback/#splunk-platform-and-app-courses) from the new-engineer survey.
 
 ## What I learned
 

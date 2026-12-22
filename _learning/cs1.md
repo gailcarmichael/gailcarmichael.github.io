@@ -16,6 +16,8 @@ section_order: 13
 nav_title: "CS1"
 source_nodes: [94]
 ---
+<p class="note">The design of the first programming course for computer science majors, including its calendar description, learning objectives, and topics.</p>
+
 Our CS1 course has the following calendar description:
 
 > A first course in programming \[for B.C.S. students\] emphasizing problem solving and computational thinking. Topics include pseudocode, variables, conditionals, iteration, arrays, objects, functions, sorting, searching, and simulation.

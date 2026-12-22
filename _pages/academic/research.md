@@ -15,9 +15,9 @@ section_order: 1
 nav_title: "Overview"
 source_nodes: [1, 51, 44, 93, 74]
 ---
-*Publications are listed on the [Publications](/academic/publications/) page; selected projects are below.*
+<p class="note">My research has focused on storytelling in games, educational games, and computer science education, with earlier work in computer vision and augmented reality. My PhD, currently on pause, is about emergent stories: how to give players a sense of coherence in open-world games. Implementation-based projects are in the Technical Experience section's <a href="/technical-experience/projects/">Early Coursework Projects</a>.</p>
 
-## PhD Summary
+## PhD summary
 
 - PhD is ABD, currently on pause
 - Carleton University, [School of Computer Science](http://www.scs.carleton.ca)
@@ -26,14 +26,11 @@ source_nodes: [1, 51, 44, 93, 74]
 - Thesis topic: emergent stories in games
 - Passed the thesis proposal requirement on December 15, 2014 ([I wrote about the experience](http://compscigail.blogspot.ca/2015/01/on-completing-phd-proposal.html))
 
-## Research Interests
+## Research interests
 
 - Storytelling in games
 - Educational games
 - Computer science education
-
-## Earlier Research Interests
-
 - Computer vision
 - Feature detection, description, and matching
 - Panoramic image matching
@@ -41,7 +38,7 @@ source_nodes: [1, 51, 44, 93, 74]
 
 ## Recent projects
 
-This section includes information about a few of my recent research projects.  Projects that are implementation-based can be found in the Technical Experience section's [Early Coursework Projects](/technical-experience/projects/).
+This section includes information about a few of my recent research projects.
 
 - [Coherent Emergent Stories](/academic/research/emergentstories/)
 - [Gram's House: A Game For Girls and Computer Science](/learning-design/grams-house/)
@@ -49,7 +46,7 @@ This section includes information about a few of my recent research projects.  P
 
 ## Past projects
 
-This section includes information about a few of the research projects I've worked on that are no longer active. Projects that were implementation-based can be found in the Technical Experience section's [Early Coursework Projects](/technical-experience/projects/).
+This section includes information about a few of the research projects I've worked on that are no longer active.
 
 - [Nonlinear Story and Games](/academic/research/nonlinear-story/)
 - [Understanding the Power of Augmented Reality for Learning](/academic/research/cognitivear/)

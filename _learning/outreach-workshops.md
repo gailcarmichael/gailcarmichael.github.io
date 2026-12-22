@@ -20,6 +20,8 @@ nav_title: "Workshops and programs"
 group: "Outreach"
 source_nodes: [34, 62, 63, 79]
 ---
+<p class="note">The workshops I have designed and delivered through Shopify, CU-WISE, and other opportunities.</p>
+
 ## Computer Science Outreach
 
 ### Girls and women

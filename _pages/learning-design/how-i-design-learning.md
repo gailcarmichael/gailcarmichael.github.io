@@ -7,7 +7,7 @@ nav_title: "How I design learning"
 group: "Approach"
 description: "The process I use to design technical enablement, from research to ongoing maintenance."
 ---
-My [teaching philosophy](/learning-design/philosophy/) explains what I believe about how people learn. This page covers what I do about it. I follow these steps whether I'm designing a multi-week program, a self-paced course, or training for a new process, and I scale how much I write down to the size of the project. I always capture the learning objectives.
+<p class="note">My <a href="/learning-design/philosophy/">teaching philosophy</a> explains what I believe about how people learn. This page covers what I do about it. I follow these steps whether I'm designing a multi-week program, a self-paced course, or training for a new process, and I scale how much I write down to the size of the project. I always capture the learning objectives.</p>
 
 ## 1. Start with the people and the problem
 

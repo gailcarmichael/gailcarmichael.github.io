@@ -19,7 +19,7 @@ nav_title: "Gram's House"
 group: "Educational games"
 source_nodes: [50, 52, 55, 88]
 ---
-Gram's House is a game designed to encourage middle school girls to see computer science in a new, positive light as well as learn real computer science skills through story and puzzle-based gameplay.
+<p class="note">Gram's House is a game designed to encourage middle school girls to see computer science in a new, positive light as well as learn real computer science skills through story and puzzle-based gameplay.</p>
 
 ## The concept
 

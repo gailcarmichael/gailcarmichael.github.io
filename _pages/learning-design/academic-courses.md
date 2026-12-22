@@ -7,7 +7,7 @@ nav_title: "All courses"
 group: "Academic courses"
 description: "University courses I have designed and taught."
 ---
-University courses I have designed and taught.
+<p class="note">University courses I have designed and taught.</p>
 
 {% assign courses = site.learning | where: "category", "courses" | sort: "order" %}
 <ul class="cards">

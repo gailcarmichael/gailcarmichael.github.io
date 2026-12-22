@@ -16,6 +16,8 @@ section_order: 14
 nav_title: "CS2"
 source_nodes: [91]
 ---
+<p class="note">The design of the second programming course for computer science majors, including its calendar description, learning objectives, and topics.</p>
+
 Our CS2 course has the following calendar description:
 
 > A second course in programming emphasizing problem solving and computational thinking in an object-oriented language. Topics include abstraction, mutable data structures, methods, inheritance, polymorphism, recursion, program efficiency, testing and debugging.

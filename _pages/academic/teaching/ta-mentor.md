@@ -43,13 +43,7 @@ Some of the things I did during my two years as TA Mentor:
 
 ## Feedback
 
-I received the following email from the Dean of Graduate Studies after the department's TA Orientation:
-
-> I’ve just had forwarded to me the note that \[the School administrator\] sent you following the TA orientation session in the School of Computer Science. So – I just wanted to add my thanks for the excellent job that you are clearly doing as the TA mentor in the School.
->
-> The TA mentorship program is very important to us in the Faculty of Graduate Studies and Research, and it is very encouraging when we see how well appreciated the work of our TA mentors is in the academic units in which they work.
->
-> With best wishes for the coming academic year.
+See [selected comments](/learning-design/teaching-feedback/) from teaching assistants and from the Dean of Graduate Studies about my work as TA mentor.
 
 ## TA mentor workshops
 

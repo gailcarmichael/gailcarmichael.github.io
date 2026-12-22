@@ -69,11 +69,7 @@ More than ten years after launch, Dev Degree is still running and still welcomin
 
 ## What people said
 
-A former Dev Degree student wrote to me years later:
-
-> You constantly taught us to think big and emphasized the importance of diversity, communication, team work and general outlook.
-
-> …I am very grateful for the framework you developed to allow me to be successful.
+A former student's words, and more selected feedback, are on my [enablement feedback page](/learning-design/enablement-feedback/#shopify-dev-degree).
 
 ## Read more
 

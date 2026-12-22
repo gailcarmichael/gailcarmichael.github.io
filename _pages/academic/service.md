@@ -9,7 +9,7 @@ section_order: 1
 nav_title: "Overview"
 source_nodes: [4]
 ---
-Service, volunteering, and leadership roles from my student years onward.
+<p class="note">Service, volunteering, and leadership roles from my student years onward.</p>
 
 ## Outreach and education
 

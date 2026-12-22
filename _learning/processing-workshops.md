@@ -18,6 +18,8 @@ section_order: 32
 nav_title: "Processing workshops"
 source_nodes: [78, 70]
 ---
+<p class="note">One-day workshops that teach beginners programming concepts through interactive art with Processing.</p>
+
 This one-day workshop begins with the following basic programming concepts:
 
 - data types

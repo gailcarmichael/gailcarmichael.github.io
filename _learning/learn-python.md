@@ -18,7 +18,7 @@ section_order: 33
 nav_title: "Learn to program with Python"
 source_nodes: [86, 85]
 ---
-I created a two-part course for beginners to learn programming using Python, where each session lasted three hours.  The course was [first offered](http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/) through [Girl Develop It! Ottawa](http://www.meetup.com/Girl-Develop-It-Ottawa/) in June 2014.  Day 1 of the course was also used for [Go Code Girl](http://www.onwie.ca/programs/go-code-girl) in 2014 and 2015.
+<p class="note">I created a two-part course for beginners to learn programming using Python, where each session lasted three hours.  The course was <a href="http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/">first offered</a> through <a href="http://www.meetup.com/Girl-Develop-It-Ottawa/">Girl Develop It! Ottawa</a> in June 2014.  Day 1 of the course was also used for <a href="http://www.onwie.ca/programs/go-code-girl">Go Code Girl</a> in 2014 and 2015.</p>
 
 The goal of the course is to give participants a basic understanding of four key concepts in programming: variables, conditionals, iteration, and functions.  The first session uses [Python's turtle module](https://docs.python.org/3/library/turtle.html) to give a visual context to the concepts, and the second session reinforces these concepts by building up a simple text adventure game.  In both sessions, lots of time to try small challenges and experiment is given in between relatively short bursts of instruction.
 

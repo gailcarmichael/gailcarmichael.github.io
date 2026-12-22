@@ -9,9 +9,8 @@ section_order: 4
 nav_title: "Early coursework projects"
 source_nodes: [17]
 ---
-These are projects from my university coursework and PhD comprehensive exams, kept here as examples of hands-on software engineering and human-computer interaction fundamentals. They are older work, so for recent technical work, see my [work history](/technical-experience/work-history/).
+<p class="note">These are projects from my university coursework, kept here as examples of hands-on software engineering and human-computer interaction fundamentals. They are older work, so for recent technical work, see my <a href="/technical-experience/work-history/">work history</a>.</p>
 
-- [Graphics Theory Educational Applets](/academic/research/graphics-applets/ "Graphics Theory Applets") (Processing, graphics theory)
 - [3D Slice Reconstruction](/technical-experience/projects/3dslice/ "An 
   Implementation of Piecewise-Linear Interpolation for 3D Slice 
   Reconstruction") (OpenGL, 3D graphics)
@@ -19,3 +18,5 @@ These are projects from my university coursework and PhD comprehensive exams, ke
   Selection Using Self-Organizing Maps") (AI, GIS)
 - [Electronic Poker System](/technical-experience/projects/eps/) (software engineering)
 - [Bookstore Management System](/technical-experience/projects/bms/) (user and task analysis)
+
+I also built two [graphics theory educational applets](/academic/research/graphics-applets/) in Processing for my PhD comprehensive exams. They are listed with my research.
