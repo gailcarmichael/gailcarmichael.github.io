@@ -26,7 +26,7 @@ Most of the roughly 300 product managers and technical program managers who were
 
 ## A course, then a pause
 
-The team that owns the process knows it thoroughly, but learning design isn't their specialty, so I partnered with them on a course.
+Getting product managers and technical program managers to follow the process had always been a problem at Splunk. At the request of our organization's leader at the time, our team set out to help. The goals of the course were to point everyone to the official documentation so they knew it existed and how to use it, and to have them practice the key parts of the process. The team that owns the process knows it thoroughly, but learning design isn't their specialty, so I partnered with them on the course.
 
 I started on it before the process owner joined, at a time when it was believed the move to the new methodology was nearly done. When the current owner joined and began reworking the process, the course was paused. There was no point finishing a course on content that was about to change.
 
@@ -45,7 +45,7 @@ Everything lived in a learning track on the company's learning platform. People 
 
 ## Finishing the course
 
-By autumn, the process owner had decided the old web pages that documented the process would be retired, and that the official deck templates would be the source of truth. That gave me something stable to build on, so I finished the course against the new sources and we worked together to launch it.
+By autumn, the process owner had decided the old web pages that documented the process would be retired, and that the official deck templates would be the source of truth. That gave me something stable to build on. The goals stayed the same, but the source of truth had changed, and so had the process, so the practice changed with them. I finished the course against the new sources and we worked together to launch it.
 
 First I did a gap analysis, comparing every lesson against the current process and the real deck templates. It found two big problems. The course kept sending learners to the pages being retired, so every one of those prompts needed a new destination. It also still taught the old shape of the process, with go-to-market work concentrated late.
 
