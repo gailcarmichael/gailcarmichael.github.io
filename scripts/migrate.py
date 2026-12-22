@@ -153,7 +153,7 @@ BODY_EDITS = {
  "57": [("re_sub", r'(?s)(?:<p>\s*)?(?:<strong>\s*)?<a href="[^"]*processing/learngraphics2?/?">.*?</a>(?:\s*</strong>)?\.?(?:\s*</p>)?', ""),
         ("prepend", "<p><em>Note: these applets are no longer available online, because Java applets no longer run in modern browsers.</em></p>\n")],
  # Awards: fold in items that only existed as news stories (43, 49, 54, 65)
- "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n'),
+ "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n<h2>Industry Recognition</h2>\n<ul>\n<li>Innovative Living Our Values Award, Splunk (2025)</li>\n<li>Nominated for a Living Our Values Award, Splunk (2024)</li>\n</ul>\n'),
        ("re_sub", r"\Z", "\n<h2>Competitions</h2>\n<ul>\n<li><a href=\"http://www.greatcanadianappathon.com/\">Great Canadian Appathon</a>: 48 hour mobile game development competition, Top 15 (2011)</li>\n<li><a href=\"http://imaginecup.com/\">Microsoft Imagine Cup</a>: Game Design (2011)</li>\n<li>Computer Science Games (2007)</li>\n<li>ACM Programming Contest (2006)</li>\n</ul>\n"),
        ("replace", "<li>Celebrate HER Honoree (2012)</li>",
         "<li>Celebrate HER Honoree (2012)</li>\n\t<li>Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science (<a href=\"http://nicolchallenge.ca/final-results/\">finalists</a>, <a href=\"http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html\">my blog post</a>)</li>\n"
