@@ -238,7 +238,7 @@ def body_of(n):
         elif op[0]=="regroup_media": h = regroup_media(h)
     return h
 # nodes that redirect somewhere without being rendered
-EXTRA_REDIRECTS = {"75": "/learning-design/", "82": "/learning-design/", "69": "/learning-design/processing-workshops/", "20": "/technical-experience/work-history/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "35": "/learning-design/", "42": "/academic/teaching/feedback/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
+EXTRA_REDIRECTS = {"75": "/learning-design/", "82": "/learning-design/", "69": "/learning-design/processing-workshops/", "20": "/technical-experience/work-history/", "11": "/", "13": "/", "37": "/", "48": "/academic/research/", "35": "/learning-design/", "42": "/learning-design/teaching-feedback/", "2": "/academic/teaching/", "27": "/academic/teaching/", "33": "/academic/teaching/"}
 # nodes dropped from the body but whose URLs are redirected (list of link-only pages etc.) -> handled in EXTRA_REDIRECTS
 
 # ----------------------------------------------------------------- url maps

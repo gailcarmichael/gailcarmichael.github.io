@@ -40,3 +40,7 @@ All of these were at the [School of Computer Science](http://www.scs.carleton.ca
   {% assign d = site.documents | where: "url", "/learning-design/mini-course/" | first %}
   <li><a href="{{ d.url }}"><strong>{{ d.title }}</strong></a><br>{{ d.summary }}</li>
 </ul>
+
+## Feedback
+
+See [selected feedback](/learning-design/teaching-feedback/) from my students and the teaching assistants I mentored.

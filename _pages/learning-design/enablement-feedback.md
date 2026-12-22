@@ -41,4 +41,5 @@ Participants in the Rails and GraphQL modules I built for Shopify's engineering 
 
 ## More feedback
 
-Feedback from [outreach workshops and camps](/learning-design/feedback/) for school-aged girls.
+- [Outreach feedback](/learning-design/feedback/): comments on workshops and camps for school-aged girls
+- [Teaching feedback](/learning-design/teaching-feedback/): comments on my university courses and TA mentor work
