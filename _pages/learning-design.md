@@ -21,16 +21,16 @@ description: "Courses, games, and outreach programs I have designed and taught."
 {% endfor %}
 </ul>
 
-## Academic courses and programs
+## Educational games
 <ul class="cards">
-{% for item in courses %}
+{% for item in games %}
   <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
 {% endfor %}
 </ul>
 
-## Educational games
+## Academic courses
 <ul class="cards">
-{% for item in games %}
+{% for item in courses %}
   <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
 {% endfor %}
 </ul>

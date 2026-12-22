@@ -11,9 +11,9 @@ redirect_from:
   - /node/91/
   - /teaching/coursedesign/cs2/
 section: learning
+parent: /learning-design/academic-courses/
 section_order: 14
 nav_title: "CS2"
-group: "Academic courses and programs"
 source_nodes: [91]
 ---
 Our CS2 course has the following calendar description:

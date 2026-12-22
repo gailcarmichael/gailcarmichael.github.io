@@ -4,11 +4,11 @@ permalink: /learning-design/dev-degree/
 layout: case-study
 category: enablement
 list_page: false
-order: 0
+order: 4
 featured: true
 featured_order: 1
 section: learning
-section_order: 4
+section_order: 8
 nav_title: "Dev Degree at Shopify"
 group: "Industry enablement"
 summary: "A work-integrated computer science degree I led the design and launch of at Shopify, in partnership with Carleton University. It is still running ten years later."
