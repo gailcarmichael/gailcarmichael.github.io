@@ -28,6 +28,7 @@ A few decisions shaped the design:
 
 - **Reframe around problems.** Instead of walking through features, each course sets practical scenarios and introduces concepts as they're needed to solve them. That's how engineers think.
 - **Keep the labs, drop the lectures.** We borrowed the hands-on labs, quiz questions, and videos that worked, and cut the rest.
+- **Active, not passive.** The labs are scaffolded but not hand-held. Learners predict what a search will return before running it, sort the parts of a search pipeline, and match platform components to their roles. In one course they use a slide deck to draw the path data takes through a deployment, then compare it to a sample solution.
 - **Standalone and in any order.** Each course can be taken on its own, with suggested prerequisites, so engineers can take just what they need. Two sessions from the engineering bootcamp serve as the on-ramp.
 - **Release as ready.** We didn't wait for the whole program. Courses went out as they were finished, about two sprints each.
 
@@ -37,9 +38,11 @@ We also set up a formal relationship with the team behind the original training,
 
 The second program teaches engineers how to build apps that extend the platform, from understanding the app model to building a complete app with a backend and user interface. By the end, an engineer can explain how apps fit into the platform, decide what kind of app a need calls for, set up to build one, and create a technical add-on and a full app from templates and documentation.
 
+Before designing anything, we interviewed engineers who build apps on the platform, a former developer-support specialist, and people from the target audience. They described the same stumbling blocks: working out what an app even is, setting up a build environment, and not knowing which parts of an app run where once the platform is spread across more than one server. That last gap is rarely documented, and a lot of what engineers need to know lives in people's heads. Their stories shaped the course topics and the gotchas we chose to cover.
+
 The design is hands-on throughout, since the best learning is active, and in this case that means writing code for real apps. The program has two audiences with different starting points: engineers who are new to the platform, and engineers who already build apps and need to fill gaps. So the courses are modular, and the background course, which reuses one from the first program, can be skipped by people who already have the knowledge.
 
-I delivered the course on the app model, and I supported an intern in creating the course on starting a new app. I helped them incorporate beta-tester feedback and launch it. A colleague worked on the backend course.
+To make the app model concrete, the first course includes recorded case studies. I interviewed engineers behind different kinds of apps around the company, asking each how their app uses every part of the model, what they'd do differently, and what advice they'd give. I delivered that course, and I supported an intern in creating the course on starting a new app. I helped them incorporate beta-tester feedback and launch it. A colleague worked on the backend course.
 
 ## Getting people to finish
 
