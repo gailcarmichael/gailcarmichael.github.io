@@ -7,7 +7,7 @@ parent: /learning-design/feedback/
 section_order: 50
 nav_title: "Enablement feedback"
 ---
-A selection of comments from participants in the technical onboarding, workshops, and courses I have designed and taught at Splunk (now part of Cisco) and Shopify. They are exactly as written, shortened only where marked with an ellipsis. For feedback on the engineering bootcamp and executive onboarding, see the [engineering onboarding](/learning-design/engineering-onboarding/) case study. For outreach and university teaching, see the [outreach feedback](/learning-design/outreach-feedback/) and [teaching feedback](/learning-design/teaching-feedback/).
+A selection of comments from participants in the technical onboarding, workshops, and courses I have designed and taught at Splunk (now part of Cisco) and Shopify. They are exactly as written, shortened only where marked with an ellipsis. For feedback on the engineering bootcamp and executive onboarding, see the [engineering onboarding](/learning-design/engineering-onboarding/) case study. For outreach and university teaching, see the [outreach feedback](/learning-design/outreach-feedback/) and [teaching feedback](/learning-design/teaching-feedback/). For what colleagues and leaders have said, see the [colleague feedback](/learning-design/colleague-feedback/).
 
 ## Splunk: Interns in engineering onboarding
 
