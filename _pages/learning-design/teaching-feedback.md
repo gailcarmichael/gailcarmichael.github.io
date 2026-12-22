@@ -30,6 +30,26 @@ Selected comments from official end-of-term teaching evaluations and emails from
 
 > I had never thought about learning about computers until very recently. Mostly because I assumed it would be over my head and very challenging. I know now that this is not true and hope that I can continue to gain knowledge when it comes to computer science and programming. I would like to come out of university with a minor in computer science. Your class offers much more than I expected and I look forward to the rest of the term!
 
+## Redesigning the introductory course for arts and social sciences
+
+I redesigned [Introduction to Computers for the Arts and Social Sciences](/learning-design/intro-computational-thinking/) to teach computational thinking, not software use. Here are comments from students in the 2011 version.
+
+> I never though I would gain any computer skills and I now have a new passion for it. ... I'm looking forward to taking more computer classes or workshops. Not only has this class helped me with computer skills but it has inspired me in many other aspects.
+
+> HCI was beyond what I thought computer sciences was. It gave such a meaningful and human approach to computer I never thought I would see
+
+> I felt like all of the topics you covered were important to get a good overview of computer science today. It was well-rounded and accessible (for example, using a programming tool that a child can use).
+
+> I really found the course to be quite interesting. ... I enjoyed playing around in scratch.
+
+I also asked my teaching assistants to say why they thought the course should be updated. Here are excerpts from what they wrote:
+
+> It was impressive to see students begin the semester having trouble with Microsoft Word, and end it with an understanding of search/sort algorithms, binary math, and control structures.  I understand that many of the students will not use these concepts in their future studies; However, focusing on these ideas lives up to the course's namesake in my opinion. At the very least it gives them a greater understanding of the underlying mechanics behind the software that they will undoubtedly use in their education and career.
+
+> The challenge that was presented to the students in the summer term made them think in a different way which I feel is the best form of experience a student can gain from higher education.
+
+> I'm delighted to see that Gail has revised and updated the course material this semester.  The new topics and assignments give a more accurate introduction to computers and entices students to continue learning more about programming and Computer Science topics.
+
 ## Teaching assistants and the TA program
 
 Comments about my work as the School of Computer Science's TA mentor, where I trained and supported teaching assistants.
