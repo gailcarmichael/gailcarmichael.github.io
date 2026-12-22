@@ -7,6 +7,7 @@ redirect_from:
 section: teaching
 section_order: 4
 nav_title: "TA mentor"
+group: "Teaching assignments"
 generated: true
 source_nodes: [24]
 ---

@@ -7,6 +7,7 @@ redirect_from:
 section: teaching
 section_order: 3
 nav_title: "Teaching assistant"
+group: "Teaching assignments"
 generated: true
 source_nodes: [23]
 ---

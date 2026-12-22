@@ -69,10 +69,10 @@ PAGES = [
  dict(dest="/academic/speaking/", kind="page", title="Speaking", nav="Speaking",
       parts=[("main","96"),("absorbed",["71","73","95","80"])]),
  # ---- Academic: teaching (the overview /academic/teaching/ is hand-written; certifications are archived in unpublished/)
- dict(dest="/academic/teaching/faculty-instructor/", kind="page", title=None, section="teaching", sec_order=2, nav="Faculty instructor", parts=[("main","90"),("absorbed",["81"])]),
- dict(dest="/academic/teaching/ta/", kind="page", title=None, section="teaching", sec_order=3, nav="Teaching assistant", parts=[("main","23")],
+ dict(dest="/academic/teaching/faculty-instructor/", kind="page", title=None, section="teaching", sec_order=2, group="Teaching assignments", nav="Faculty instructor", parts=[("main","90"),("absorbed",["81"])]),
+ dict(dest="/academic/teaching/ta/", kind="page", title=None, section="teaching", sec_order=3, group="Teaching assignments", nav="Teaching assistant", parts=[("main","23")],
       post=[(r"(?m)^((?:Winter 2009|Fall 2008|Fall 2007, Winter 2008): [^\n]+)$", r"### \1")]),
- dict(dest="/academic/teaching/ta-mentor/", kind="page", title=None, section="teaching", sec_order=4, nav="TA mentor",
+ dict(dest="/academic/teaching/ta-mentor/", kind="page", title=None, section="teaching", sec_order=4, group="Teaching assignments", nav="TA mentor",
       parts=[("main","24"),("tail","34","<h2>TA Mentor Workshops</h2>",0)],
       post=[(r"as \[TA Mentor\]\([^)]*\)", "as TA Mentor")]),
  # ---- Learning Design Portfolio: philosophy and outreach feedback (moved from the teaching section)

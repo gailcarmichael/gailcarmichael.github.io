@@ -8,6 +8,7 @@ redirect_from:
 section: teaching
 section_order: 2
 nav_title: "Faculty instructor"
+group: "Teaching assignments"
 generated: true
 source_nodes: [90, 81]
 ---
