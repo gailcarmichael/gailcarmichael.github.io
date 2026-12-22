@@ -6,7 +6,7 @@ section_order: 1
 nav_title: "Overview"
 description: "Courses, games, and outreach programs I have designed and taught."
 ---
-<p class="note">Selected projects: courses, games, and programs I have designed and taught. Dev Degree and more recent work are still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>.</p>
+<p class="note">Selected projects: courses, games, and programs I have designed and taught. More recent work is still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>.</p>
 
 {% assign courses = site.learning | where: "category", "courses" | sort: "order" %}
 {% assign games = site.learning | where: "category", "games" | sort: "order" %}
