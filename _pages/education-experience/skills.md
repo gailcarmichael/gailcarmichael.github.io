@@ -19,6 +19,10 @@ nav_title: "Education skills"
 
 **Running education programs** Dev Degree and computing education at Shopify, and enablement at Splunk / Cisco. See [Dev Degree](/learning-design/dev-degree/) and [work history](/education-experience/work-history/).
 
+**Onboarding and enablement for engineers** Bootcamps, self-paced courses, and tailored onboarding for engineers and executives. See the [engineering onboarding](/learning-design/engineering-onboarding/) and [platform and app courses](/learning-design/platform-and-app-courses/) case studies.
+
+**Learning needs analysis** Interviewing engineers and subject matter experts to find the real gaps before designing anything. See the [product development methodology](/learning-design/product-development-methodology/) case study.
+
 **Training and mentoring instructors** Workshops and support for teaching assistants. See the [TA mentor role](/academic/teaching/ta-mentor/).
 
 ## Delivery and facilitation

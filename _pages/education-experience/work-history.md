@@ -12,11 +12,23 @@ My employment history in teaching, learning design, and education programs. The 
 June 2022 – present  
 **Senior Staff Technical Enablement Architect**, P&T Enablement and Engagement – Splunk / Cisco, Remote (based in Ottawa, ON)
 
+- Redesigned and run the [engineering onboarding bootcamp](/learning-design/engineering-onboarding/), with executive onboarding adapted from it.
+- Designed [self-paced courses](/learning-design/platform-and-app-courses/) that teach engineers the data platform and how to extend it with apps.
+- Support the [product development methodology](/learning-design/product-development-methodology/) with learning design, videos, and a course with an AI feedback assistant.
+- Piloted a program for engineering managers, and wrote learning strategies for platform topics.
+- Technical lead for the enablement team.
+
 January 2019 – May 2022  
 **Senior Technical Educator**, R&D Learning and Development – Shopify, Ottawa, ON
 
+- Designed and built technical modules for engineering onboarding, including Rails, GraphQL, React, and React Native.
+- Led learning design for a React Native training project, from scoping through design details.
+- Started a community of practice for facilitators and learning designers.
+
 January 2016 – December 2018  
 **Senior Technical Program Manager**, Computing Education – Shopify, Ottawa, ON
+
+- Led the design and launch of Dev Degree.
 
 September 2016 – December 2018  
 **Instructor**, Dev Degree – Shopify and Carleton University partnership  
