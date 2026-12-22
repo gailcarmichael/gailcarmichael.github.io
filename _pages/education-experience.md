@@ -10,13 +10,13 @@ description: "My roles in teaching, learning design, and education programs."
 
 My work in teaching, learning design, and education programs spans corporate enablement, program management, university instruction, and community outreach. Since 2016 my roles have all been in this area, building on years of teaching and research in computer science education.
 
-I design backward from learning goals and assessment, and I favor active learning, inclusive classrooms, and research-based practice. My [teaching philosophy](/learning-design/philosophy/) explains these ideas.
+I design backward from learning goals and assessment, and I favour active learning, inclusive classrooms, and research-based practice. My [teaching philosophy](/learning-design/philosophy/) explains these ideas.
 
 ## Selected roles
 
 - **Senior Staff Technical Enablement Architect**, P&T Enablement and Engagement, Splunk / Cisco (2022–present), designing onboarding, courses, and programs that enable engineers, product managers, and technical program managers.
 - **Senior Technical Educator**, R&D Learning and Development, Shopify (2019–2022), designing engineering onboarding and technical training.
-- **Senior Technical Program Manager**, Computing Education, Shopify (2016–2018), including leading the design and launch of Dev Degree.
+- **Senior Technical Program Manager and Instructor**, Computing Education, Shopify (2016–2018), including leading the design and launch of Dev Degree.
 - **Faculty Instructor**, School of Computer Science, Carleton University (2013–2015).
 
 [Read the full work history](/education-experience/work-history/).
@@ -44,5 +44,6 @@ I design backward from learning goals and assessment, and I favor active learnin
 
 <ul class="cards">
   <li><a href="/technical-experience/"><strong>Technical Experience</strong></a><br>My software development background, skills, and projects.</li>
+  <li><a href="/writing/"><strong>Writing</strong></a><br>A selection from my blog on teaching, learning design, outreach, and career.</li>
   <li><a href="/academic/teaching/"><strong>University Teaching Record</strong></a><br>My assignments and courses as a teaching assistant, mentor, and faculty instructor.</li>
 </ul>

@@ -18,7 +18,7 @@ redirect_from:
   - /node/99/
 section: recognition
 section_order: 1
-nav_title: "Awards and honours"
+nav_title: "Awards and recognition"
 generated: true
 source_nodes: [8, 43, 49, 53, 54, 58, 65, 66, 67, 84, 87, 98, 99]
 ---

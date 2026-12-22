@@ -58,7 +58,7 @@ For each session, I wrote a detailed design in the same format: a few action-ori
 
 Every session is hands-on. In the customer session, small groups work out who a typical user is for each part of the business. In the software development lifecycle session, new hires make and deploy a small change in a sandbox repository, so their first real change isn't their first practice.
 
-One of my favorite pieces is the product ecosystem session, built around a diagram I created. It's a systems-design diagram at a middle level of abstraction: more specific than a list of products from the customer's point of view, and far less detailed than the architecture diagrams individual teams work with. That's a level most companies don't attempt, and it's what ties everything together. It shows how the major pieces connect and how data flows between them, not features or use cases.
+One of my favourite pieces is the product ecosystem session, built around a diagram I created. It's a systems-design diagram at a middle level of abstraction: more specific than a list of products from the customer's point of view, and far less detailed than the architecture diagrams individual teams work with. That's a level most companies don't attempt, and it's what ties everything together. It shows how the major pieces connect and how data flows between them, not features or use cases.
 
 New hires build the diagram up over the session, filling in blanks and guessing before they're told the answers. It earned very good feedback, and in the pilot, participants singled out the fill-in-the-diagram activities.
 
@@ -109,3 +109,7 @@ Two new executives who went through the sessions together wrote:
 Another new executive wrote:
 
 > … I really enjoyed our sessions and I felt much more confident and equipped to jump into my role. …
+
+## Talks
+
+I've shared this work in a [TechKnowCon talk](https://plusplus.co/events/instructional-engineering-at-splunk-strategies-for-effective-technical-onboarding) and on the [Engineering Enablement podcast](https://getdx.com/podcast/splunk-instructional-engineer-developer-onboarding/).

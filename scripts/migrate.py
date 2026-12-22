@@ -80,7 +80,7 @@ PAGES = [
  dict(dest="/learning-design/feedback/", kind="page", title="Outreach Feedback", section="learning", sec_order=45, nav="Outreach feedback", group="Outreach and workshops", no_redirects=True,
       parts=[("slice","42","<h2>Outreach</h2>","<h2>Teaching: Courses</h2>",True,0)]),
  # ---- Academic: recognition
- dict(dest="/academic/recognition/", kind="page", title="Awards and Recognition", section="recognition", sec_order=1, nav="Awards and honours",
+ dict(dest="/academic/recognition/", kind="page", title="Awards and Recognition", section="recognition", sec_order=1, nav="Awards and recognition",
       parts=[("main","8"),("absorbed",["43","49","53","54","58","65","66","67","84","87","98","99"])]),
  dict(dest="/academic/recognition/media/", kind="page", title=None, section="recognition", sec_order=2, nav="Media attention", parts=[("main","25")]),
  # ---- Academic: community
@@ -99,7 +99,7 @@ SUMMARY_OVERRIDE = {
  "/learning-design/mini-course/": "A week-long computer science and games mini-course for grade eight girls, run through Carleton University's Enrichment Mini-Course Program.",
  "/learning-design/processing-workshops/": "One-day workshops that teach beginners programming concepts through interactive art with Processing.",
  "/learning-design/learn-python/": "A two-part beginner course on programming with Python, first offered through Girl Develop It Ottawa in June 2014.",
- "/learning-design/outreach-workshops/": "The workshops I have designed and delivered through Shopify, CU-WISE and other opportunities.",
+ "/learning-design/outreach-workshops/": "The workshops I have designed and delivered through Shopify, CU-WISE, and other opportunities.",
  "/learning-design/intro-computational-thinking/": "An introductory computational thinking course for arts and social science students, as it evolved from 2010 to 2014.",
  "/learning-design/cs1/": "Design of the first programming course for computer science majors, including its calendar description, learning objectives, and topics.",
  "/learning-design/cs2/": "Design of the second programming course for computer science majors, including its calendar description, learning objectives, and topics.",
@@ -128,7 +128,8 @@ BODY_EDITS = {
        ("re_sub", r"<h2>\s*Conference Leadership\s*</h2>\s*<ul>", r'<h2>Conference Leadership and Reviewing</h2>\n<ul>\n<li><a href="https://www.engage-csedu.org/">Engage CS Edu</a>, Reviewer (2018&ndash;2019)</li>'),
        ("cut_from_re", r"<h2>\s*Technical and Entrepreneurship Competitions")],
  # Technical Experience: industry page intro, typo, in-page links to the Corel and Ross Video sections
- "14": [("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
+ "14": [("re_sub", r"July 2015\s*(?:&ndash;|–)\s*December 2016", "July 2015 &ndash; December 2015"),
+       ("replace", "<p>Below is my software development employment history.&nbsp; A list of technical skills as well as details of selected jobs and projects are given via the menu at the left.</p>",
          "<p>Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.</p>"),
         ("replace", "Participan</strong>t", "Participant</strong>"),
         ("re_sub", r"(<strong>Software Developer</strong>)(\s*(?:&ndash;|–|-)\s*<a [^>]*>Shopify</a>)", r"\1, Merchant Analytics\2"),
@@ -173,7 +174,7 @@ BODY_EDITS = {
  # Speaking: contact line (no Contact page any more), and the CUSEC 2026 talk
  "96": [("re_sub", r"(<p>Carmichael, G\., Compton, K\.)", "<p>Carmichael, G. <strong>More than a Bootcamp, Less than a Degree: A One-Year Program to Retrain Industry Employees as Developers</strong>. <em>ACM SIGCSE Technical Symposium on Computer Science Education</em>, 2019. Lightning talk. [<a href=\"https://whova.com/embedded/session/sigcs_201902/501730/\">session</a>]</p>\n\\1"),
         ("re_sub", r"<a[^>]*>contact me</a>", "connect with me on <a href=\"https://www.linkedin.com/in/gailcarmichael/\">LinkedIn</a>"),
-        ("re_sub", r"(?s)(<h2[^>]*>Invited Talks</h2>)", "\\1\n<p><strong>How to Become a Computing Educator &mdash; and Why You&#39;ll Love It</strong> (invited keynote speaker). <a href=\"https://2026.cusec.net/speakers/gail-carmichael\">Canadian University Software Engineering Conference (CUSEC)</a>, Montreal, January 2026.</p>\n<p><strong>Instructional engineering at Splunk: Strategies for effective technical onboarding</strong>. <a href=\"https://plusplus.co/events/instructional-engineering-at-splunk-strategies-for-effective-technical-onboarding\"><em>TechKnowCon</em></a> online series, 2024.</p>\n<p><strong>How &ldquo;instructional engineers&rdquo; improve developer onboarding at Splunk</strong> (podcast guest). <a href=\"https://getdx.com/podcast/splunk-instructional-engineer-developer-onboarding/\"><em>Engineering Enablement</em></a>, hosted by Abi Noda, March 2024.</p>")],
+        ("re_sub", r"(?s)(<h2[^>]*>Invited Talks</h2>)", "\\1\n<p><strong>How to Become a Computing Educator &mdash; and Why You&#39;ll Love It</strong> (invited keynote speaker). <a href=\"https://2026.cusec.net/speakers/gail-carmichael\">Canadian University Software Engineering Conference (CUSEC)</a>, Montreal, January 2026.</p>\n<p><strong>Instructional engineering at Splunk: Strategies for effective technical onboarding</strong>. <a href=\"https://plusplus.co/events/instructional-engineering-at-splunk-strategies-for-effective-technical-onboarding\"><em>TechKnowCon</em></a> online series, 2024. About the <a href=\"/learning-design/engineering-onboarding/\">engineering onboarding program</a>.</p>\n<p><strong>How &ldquo;instructional engineers&rdquo; improve developer onboarding at Splunk</strong> (podcast guest). <a href=\"https://getdx.com/podcast/splunk-instructional-engineer-developer-onboarding/\"><em>Engineering Enablement</em></a>, hosted by Abi Noda, March 2024. About the <a href=\"/learning-design/engineering-onboarding/\">engineering onboarding program</a>.</p>")],
  # Nonlinear story: fold in the GitHub story (92)
  "61": [("replace", "<h2>Publications</h2>",
          "<h2>Game prototype</h2>\n\n<p>The current version of my <a href=\"https://github.com/gailcarmichael/goldenfleecegame\">Jason and the Golden Fleece game</a> is publicly available on GitHub. "
@@ -200,11 +201,11 @@ MEDIA_GROUPS = [
  ("Profiles and interviews", [(8,"Featured on TechGirls"),(9,"Featured for WinIT"),(14,"Profiled in Book"),(13,"Mentioned in Women of Influence"),(15,"Featured on STEMinist"),
                               (12,"Featured in Research Article"),(23,"CBC Radio"),(11,"Video Interviewed"),(31,"Featured in Carleton Now")]),
  ("Lists of women in tech to follow", [(3,"Listed as an Inspirational Woman"),(17,"Featured in The Huffington Post"),(24,"Top 5 List of Women Tech Leaders")]),
- ("Events, panels and competitions", [(1,"Involvement with Male Allyship"),(16,"Honoured at Celebrate Her"),(10,"Featured in News Article about Go Code Girl"),
+ ("Events, panels, and competitions", [(1,"Involvement with Male Allyship"),(16,"Honoured at Celebrate Her"),(10,"Featured in News Article about Go Code Girl"),
                                       (19,"Featured in National Post"),(18,"Appathon Team Featured")]),
  ("Blog recognition", [(2,"Highlighted as a STEM Blogger"),(7,"Listed on List of Tech Blogs"),(20,"The Top 50"),(21,"10 Terrific Tech Blogs"),
                       (22,"Communications of ACM Blogroll"),(25,"I Love Your Blog"),(27,"Blog Mentioned in ACM SIGSOFT")]),
- ("Videos, scholarships and other mentions", [(26,"I Am A Technical Woman"),(29,"Carleton School of Computer Science Video"),(28,"Carleton Donor Report"),(30,"2008 and 2009 Anita Borg")]),
+ ("Videos, scholarships, and other mentions", [(26,"I Am A Technical Woman"),(29,"Carleton School of Computer Science Video"),(28,"Carleton Donor Report"),(30,"2008 and 2009 Anita Borg")]),
 ]
 def regroup_media(h):
     parts = re.split(r"(?=<h[1-6]>)", h)

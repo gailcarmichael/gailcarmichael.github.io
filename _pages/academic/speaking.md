@@ -17,9 +17,9 @@ I am an enthusiastic and experienced public speaker. If you'd like a talk to get
 
 **How to Become a Computing Educator — and Why You'll Love It** (invited keynote speaker). [Canadian University Software Engineering Conference (CUSEC)](https://2026.cusec.net/speakers/gail-carmichael), Montreal, January 2026.
 
-**Instructional engineering at Splunk: Strategies for effective technical onboarding**. [*TechKnowCon*](https://plusplus.co/events/instructional-engineering-at-splunk-strategies-for-effective-technical-onboarding) online series, 2024.
+**Instructional engineering at Splunk: Strategies for effective technical onboarding**. [*TechKnowCon*](https://plusplus.co/events/instructional-engineering-at-splunk-strategies-for-effective-technical-onboarding) online series, 2024. About the [engineering onboarding program](/learning-design/engineering-onboarding/).
 
-**How “instructional engineers” improve developer onboarding at Splunk** (podcast guest). [*Engineering Enablement*](https://getdx.com/podcast/splunk-instructional-engineer-developer-onboarding/), hosted by Abi Noda, March 2024.
+**How “instructional engineers” improve developer onboarding at Splunk** (podcast guest). [*Engineering Enablement*](https://getdx.com/podcast/splunk-instructional-engineer-developer-onboarding/), hosted by Abi Noda, March 2024. About the [engineering onboarding program](/learning-design/engineering-onboarding/).
 
 **What is computer science?** (invited keynote speaker). Hackergal and Beckwith Virtual Camp, August 2020.
 

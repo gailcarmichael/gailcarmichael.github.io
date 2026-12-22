@@ -110,7 +110,7 @@ Jo Miller wrote a column for the [Anita Borg Institute for Women in Technology](
 > [@gailcarmichael](http://twitter.com/gailcarmichael)  
 > One to watch! Gail Carmichael is a PhD student in Computer Science at Carleton University, focusing on educational entertainment and augmented reality. She has a passion for encouraging girls to enjoy computer science. Carmichael blogs on [The Female Perspective of Computer Science.](http://compscigail.blogspot.com/)
 
-## Events, panels and competitions
+## Events, panels, and competitions
 
 ### Involvement with Male Allyship Panel at Carleton University
 
@@ -210,7 +210,7 @@ Featured in a BlogHer post called [I Love Your Blog!](http://www.blogher.com/i-l
 
 > I mentioned that blogs allow the blogger the opportunity to create their own community of interest surrounding a specific topic. This blog illustrates this point by featuring one person’s (in this case a graduate student in Computer Science at Carleton University) view on her experience as a women in the world of Computer Science. It’s an excellent resource for various conferences and projects that focus on women in computing. The blogger, who only goes by her first name, Gail, publishes announcements on events such as the Grace Hopper Celebration of Women in Computing, and the CONNECT project for the social networking of computer scientists. Gail writes very well and manages to maintain an active blog in addition to her class work. In addition to women in computing, other blog articles discuss computer animation and use of animation in video game design and engineering. This is another blog hosted out of the Google Blogger site where, after free registration, you can start your own blog.
 
-## Videos, scholarships and other mentions
+## Videos, scholarships, and other mentions
 
 ### I Am A Technical Woman
 

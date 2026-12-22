@@ -19,7 +19,7 @@ It is worth noting that both my [teaching](/academic/teaching/) and [research](/
 
 ## Software Development Work Experience
 
-July 2015 – December 2016  
+July 2015 – December 2015  
 **Software Developer**, Merchant Analytics – [Shopify](http://shopify.ca/), Ottawa, ON
 
 September 2011 - December 2011  

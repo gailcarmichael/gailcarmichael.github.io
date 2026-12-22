@@ -7,15 +7,15 @@ nav_title: "Education skills"
 ---
 ## Learning design and curriculum
 
-**Backward course design** Designing courses, workshops, and programs from learning goals through assessment to materials and activities. See [CS1](/learning-design/cs1/), [CS2](/learning-design/cs2/), and the [computational thinking course](/learning-design/intro-computational-thinking/).
+**Backward course design** Designing courses, workshops, and programs from learning goals through assessment to materials and activities. See [CS2](/learning-design/cs2/) and the [computational thinking course](/learning-design/intro-computational-thinking/).
 
-**Curriculum for varied audiences** University students, grade 6–12 students, new programmers, and working professionals. See the [mini-course](/learning-design/mini-course/), [Python course](/learning-design/learn-python/), [Processing workshops](/learning-design/processing-workshops/), and [Dev Degree](/learning-design/dev-degree/).
+**Curriculum for varied audiences** University students, grade 6–12 students, new programmers, and working professionals. See the [mini-course](/learning-design/mini-course/), [Python course](/learning-design/learn-python/), and [Processing workshops](/learning-design/processing-workshops/).
 
 **Educational game design and prototyping** Games that teach through story and puzzles. See [Gram's House](/learning-design/grams-house/).
 
 ## Technical enablement and programs
 
-**Teaching programming and computer science** Introductory programming and computational thinking for majors, non-majors, and outreach audiences. See [CS1](/learning-design/cs1/), [CS2](/learning-design/cs2/), and the [Processing workshops](/learning-design/processing-workshops/).
+**Teaching programming and computer science** Introductory programming and computational thinking for majors, non-majors, and outreach audiences. See [CS1](/learning-design/cs1/) and [CS2](/learning-design/cs2/).
 
 **Running education programs** Dev Degree and computing education at Shopify, and enablement at Splunk / Cisco. See [Dev Degree](/learning-design/dev-degree/) and [work history](/education-experience/work-history/).
 
@@ -29,7 +29,7 @@ nav_title: "Education skills"
 
 **Active learning and hands-on facilitation** Workshops and lectures built around doing. See my [teaching philosophy](/learning-design/philosophy/).
 
-**Inclusive teaching and outreach** Programs for underrepresented groups in computing. See the [mini-course](/learning-design/mini-course/), [outreach workshops](/learning-design/outreach-workshops/), and [CU-WISE](/academic/service/cuwise/).
+**Inclusive teaching and outreach** Programs for underrepresented groups in computing. See the [outreach workshops](/learning-design/outreach-workshops/) and [CU-WISE](/academic/service/cuwise/).
 
 **Building communities** Communities of learners and instructors. See [service and leadership](/academic/service/).
 

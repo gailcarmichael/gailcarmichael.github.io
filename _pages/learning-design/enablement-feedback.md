@@ -7,7 +7,7 @@ section_order: 50
 nav_title: "Enablement feedback"
 group: "Feedback"
 ---
-A selection of comments from participants in the technical onboarding, workshops, and courses I have designed and taught at Splunk (now part of Cisco) and Shopify. They are exactly as written, shortened only where marked with an ellipsis. For feedback on the engineering bootcamp and executive onboarding, see the [engineering onboarding](/learning-design/engineering-onboarding/) case study.
+A selection of comments from participants in the technical onboarding, workshops, and courses I have designed and taught at Splunk (now part of Cisco) and Shopify. They are exactly as written, shortened only where marked with an ellipsis. For feedback on the engineering bootcamp and executive onboarding, see the [engineering onboarding](/learning-design/engineering-onboarding/) case study. For outreach and university teaching, see the [outreach feedback](/learning-design/feedback/) and [teaching feedback](/learning-design/teaching-feedback/).
 
 ## Splunk: Interns in engineering onboarding
 
@@ -38,8 +38,3 @@ Participants in the Rails and GraphQL modules I built for Shopify's engineering 
 > Great overview of GraphQL and how it is used and implemented in our services. As someone new to GraphQL, I liked the balance of looking at it from a high level as well as looking into some implementation pieces. I think it will give me a good starting place to dig a bit deeper on my own to try to understand it better.
 
 > I have some (limited) experience with GraphQL but I thought it did a good job introducing the concept and demonstrating with real production code.
-
-## More feedback
-
-- [Outreach feedback](/learning-design/feedback/): comments on workshops and camps for school-aged girls
-- [Teaching feedback](/learning-design/teaching-feedback/): comments on my university courses and TA mentor work

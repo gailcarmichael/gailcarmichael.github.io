@@ -11,7 +11,7 @@ I have worked as a software developer in industry and in open source, on everyth
 
 ## Selected roles
 
-- **Software Developer**, Merchant Analytics, Shopify (2015–2016).
+- **Software Developer**, Merchant Analytics, Shopify (2015).
 - **Mobile Web Developer**, Heritage Passages Live Virtual Museum, Carleton University (2011).
 - **Google Summer of Code Participant**, Inkscape (2007).
 - **Software Developer (co-op)**, Corel Corporation (2005–2006): the text engine of CorelDRAW, in C++.
@@ -25,7 +25,7 @@ Since 2016 I have applied this background to teaching engineers, which means lea
 
 - **Data platform and apps:** self-paced courses on searching, dashboards, deployment architecture, and extending the platform with apps. See [platform and app courses](/learning-design/platform-and-app-courses/).
 - **Engineering onboarding:** a bootcamp built around a systems-design diagram and hands-on labs, and technical modules on Rails, GraphQL, React, and React Native at Shopify. See [engineering onboarding](/learning-design/engineering-onboarding/).
-- **AI tooling:** a feedback assistant for a course, and AI skills that customize executive onboarding and review learning design documents.
+- **AI tooling:** a [feedback assistant](/learning-design/product-development-methodology/) for a course, and AI skills that customize executive onboarding and review learning design documents.
 - **Documentation:** overview pages for platform components and a documentation strategy for the core platform.
 
 ## Technical skills at a glance
