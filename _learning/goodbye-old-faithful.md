@@ -6,7 +6,7 @@ category: games
 list_page: false
 order: 0
 featured: false
-summary: "A text adventure, played in an AI assistant, that teaches Kubernetes fundamentals to engineers and non-engineers. I designed it with an enablement engineer at Splunk / Cisco, building on my PhD research on emergent stories."
+summary: "A text adventure, played in an AI assistant, that teaches Kubernetes fundamentals to engineers and non-engineers. I built it with an enablement engineer at Splunk / Cisco, using AI on top of my PhD research on emergent stories."
 section: learning
 section_order: 9
 nav_title: "Goodbye, Old Faithful"
@@ -22,7 +22,7 @@ I proposed a story-game format and prototyped it from my own research. The owner
 
 ## The design
 
-**A story that returns to its key ideas.** The game builds on my [research on emergent stories](/academic/research/emergentstories/). A fixed main quest carries the learning, and a large pool of optional scenes sits around it. The game chooses which optional scenes to offer so that the key ideas keep coming back at the right moments. A player sees roughly a third to a half of the scenes, so play-throughs differ.
+**A story that returns to its key ideas.** The game builds on my research on emergent stories. A fixed main quest carries the learning, and a large pool of optional scenes sits around it. The game chooses which optional scenes to offer so that the key ideas keep coming back at the right moments. A player sees roughly a third to a half of the scenes, so play-throughs differ.
 
 **Six learning objectives.** Four are key, and each has a challenge that levels the player up. Two are supporting and are practised only in optional scenes. The key objectives are:
 
@@ -37,11 +37,17 @@ I proposed a story-game format and prototyped it from my own research. The owner
 
 **Nothing is graded in the game.** Progress saves after every scene, and players level up through ranks as they pass challenges. The record of learning is a final quiz on the learning platform. Anyone who already knows Kubernetes can skip the game and take the quiz.
 
-**The AI narrates and the program decides.** A small program keeps track of the player's state, the order of scenes, and the ranking of optional scenes, and it prints the parts of the game that aren't story. The AI assistant narrates the scenes on top of that. This keeps the structure of the learning experience fixed and checkable, including with a simulator that plays a story many times and reports its pacing.
+## How I used AI
 
-## Launch
+I pointed an AI coding assistant at the code and papers from my PhD research on [coherent emergent stories](/academic/research/emergentstories/) and asked it to adapt that framework for shorter, learning-based games. The results depended on how much structure it was given.
 
-The game launched in December 2026 as optional training. By mid-December, 22 engineers had registered for the quiz on their own, 7 had passed, and 13 were in progress. The guide to the game had been viewed 351 times. That is voluntary pull for an optional course, not an assigned audience, so I read it as early interest, not as adoption.
+**A strong structure to write inside.** A story lives in one structured data file, and every scene is a small piece of it with tags for the characters, themes, and ideas it features. A validator catches mechanical problems, such as a scene that can never open or a learning objective with a vague verb. I wrote the learning objectives first and checked each against a rubric: an observable verb, a specific level of mastery, and a match to real use.
+
+**Guidelines for the story and the learning.** The framework includes an authoring guide, and it marks the steps that stay with a person: choosing what the story teaches, judging whether the facts are accurate, and deciding whether the result is any good. Playtesting added more rules, such as never letting a joke carry a clue, and writing directions to the narrator as instructions, so it doesn't read them aloud as facts in the story.
+
+**The result.** Given that structure and those guidelines, the assistant wrote a pretty good story. Because each scene is a separate piece, we could keep editing it well afterward, a scene at a time.
+
+**The program decides, and the AI narrates.** A small program tracks the player's state, the order of scenes, and the ranking of optional scenes, and it prints the parts of the game that aren't story. The assistant narrates the scenes on top of that. In early playtests the narrator improvised layout and sometimes leaked its own instructions. Each time, we moved that decision into the program, so the structure of the learning experience stays fixed and checkable. A simulator also plays a story many times and reports its pacing.
 
 ## Making it reusable
 
@@ -49,5 +55,5 @@ The game is built on a framework that separates a story from the engine that pla
 
 ## What I learned
 
-- **Define the outcome, audience, and completion measure before building.** For this game, passing the quiz is what counts as completion.
-- **Optional training shows demand, not adoption.** Interest was real but small. Making the game required was discussed and not done, so the next step is working with leaders on who should take it.
+- **Give the AI structure, and keep the decisions that need judgment.** A researched structure and clear guidelines mattered more than prompting. I decided what the game teaches and checked the facts.
+- **Move decisions out of the AI wherever a program can make them.** Each time the narrator varied something that should have been fixed, the fix was to take the decision away from it.
