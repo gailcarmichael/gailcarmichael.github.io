@@ -19,15 +19,6 @@ I have worked as a software developer in industry and in open source, on everyth
 
 [Read the full work history](/technical-experience/work-history/).
 
-## Technical enablement
-
-Since 2016 I have applied this background to teaching engineers, which means learning their technology well enough to design hands-on labs, review code with subject matter experts, and write documentation.
-
-- **Data platform and apps:** self-paced courses on searching, dashboards, deployment architecture, and extending the platform with apps. See [platform and app courses](/learning-design/platform-and-app-courses/).
-- **Engineering onboarding:** a bootcamp built around a systems-design diagram and hands-on labs, and technical modules on Rails, GraphQL, React, and React Native at Shopify. See [engineering onboarding](/learning-design/engineering-onboarding/).
-- **AI tooling:** a [feedback assistant](/learning-design/product-development-methodology/) for a course, and AI skills that customize executive onboarding and review learning design documents.
-- **Documentation:** overview pages for platform components and a documentation strategy for the core platform.
-
 ## Technical skills at a glance
 
 - **Languages:** Ruby, Java, C/C++, Python, JavaScript, C#, Objective-C, and Matlab.
