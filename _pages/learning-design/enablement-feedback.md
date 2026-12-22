@@ -9,11 +9,11 @@ group: "Feedback"
 ---
 A selection of comments from participants in the technical onboarding, workshops, and courses I have designed and taught at Splunk (now part of Cisco) and Shopify. They are exactly as written, shortened only where marked with an ellipsis. For feedback on the engineering bootcamp and executive onboarding, see the [engineering onboarding](/learning-design/engineering-onboarding/) case study.
 
-## Interns in engineering onboarding
+## Splunk: Interns in engineering onboarding
 
 > I really like how interactive it is! Love the activity and how we are encouraged to learn by doing! Gail is also a great instructor. Love the energy
 
-## Company-wide workshops on the platform and product ecosystem
+## Splunk: Company-wide workshops on the platform and product ecosystem
 
 Participants in sessions open to Splunk and Cisco employees, including many who had never used the product.
 
@@ -23,13 +23,13 @@ Participants in sessions open to Splunk and Cisco employees, including many who 
 
 > Very engaging by allowing users to attempt to answer questions and search for answers instead of just lecturing.
 
-## Beginner algorithms workshop
+## Splunk: Beginner algorithms workshop
 
 A workshop I ran for an employee group at Splunk, on what an algorithm is and why it matters.
 
 > I really enjoyed the approach taken by the instructor, as it gave such a complex topic a more approachable avenue for understanding. I'm signed up for the advanced algorithms class by the same instructor, because of how much I liked the teaching style of the instructor and the content itself.
 
-## Shopify engineering onboarding modules
+## Shopify: Engineering onboarding modules
 
 Participants in the Rails and GraphQL modules I built for Shopify's engineering onboarding.
 
