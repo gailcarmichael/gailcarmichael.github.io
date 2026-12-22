@@ -23,6 +23,8 @@ nav_title: "Education skills"
 
 **Learning needs analysis** Interviewing engineers and subject matter experts to find the real gaps before designing anything. See the [product development methodology](/learning-design/product-development-methodology/) case study.
 
+**Qualitative research** Planning and running interviews, open-coding them collaboratively, and turning the patterns into journey maps and recommendations for stakeholders.
+
 **Leading and mentoring educators** Technical lead for the enablement team at Splunk / Cisco, and earlier workshops and support for teaching assistants. See the [work history](/education-experience/work-history/) and the [TA mentor role](/academic/teaching/ta-mentor/).
 
 ## Delivery and facilitation

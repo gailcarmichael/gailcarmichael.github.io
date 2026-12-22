@@ -24,6 +24,7 @@ January 2019 – May 2022
 - Designed and built technical modules for engineering onboarding, including Rails, GraphQL, React, and React Native.
 - Led learning design for a React Native training project, from scoping through design details.
 - Started a community of practice for learning designers.
+- Researched how support issues move to engineering, through interviews, collaborative open coding, and journey and process maps, and shared the report with stakeholder groups.
 
 January 2016 – December 2018  
 **Senior Technical Program Manager and Instructor**, Computing Education and Dev Degree – Shopify, Ottawa, ON
