@@ -14,7 +14,7 @@ I design backward from learning goals and assessment, and I favor active learnin
 
 ## Selected roles
 
-- **Senior Staff Technical Enablement Architect**, P&T Enablement and Engagement, Splunk / Cisco (2022–present), designing onboarding, courses, and programs that enable engineers.
+- **Senior Staff Technical Enablement Architect**, P&T Enablement and Engagement, Splunk / Cisco (2022–present), designing onboarding, courses, and programs that enable engineers, product managers, and technical program managers.
 - **Senior Technical Educator**, R&D Learning and Development, Shopify (2019–2022), designing engineering onboarding and technical training.
 - **Senior Technical Program Manager**, Computing Education, Shopify (2016–2018), including leading the design and launch of Dev Degree.
 - **Faculty Instructor**, School of Computer Science, Carleton University (2013–2015).
