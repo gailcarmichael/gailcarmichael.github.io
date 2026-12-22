@@ -69,15 +69,15 @@ def rewrite():
     known = set(names)
     n = 0
     for page in PAGES:
-        text = open(page, errors="ignore").read()
+        text = open(page, errors="ignore", newline="").read()
         def sub(m):
-            global n
+            nonlocal n
             r = resolve(page, m.group(3), known)
             if not r: return m.group(0)
             n += 1
             return f"{m.group(1)}{m.group(2)}{BASE}{urllib.parse.quote(names[r])}{m.group(2)}"
         new = ATTR.sub(sub, text)
-        if new != text: open(page, "w").write(new)
+        if new != text: open(page, "w", newline="").write(new)
     print(f"rewrote {n} links")
 
 if __name__ == "__main__":
