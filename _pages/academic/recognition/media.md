@@ -7,7 +7,6 @@ redirect_from:
 section: recognition
 section_order: 2
 nav_title: "Media attention"
-generated: true
 source_nodes: [25]
 ---
 Selected coverage, grouped by type.

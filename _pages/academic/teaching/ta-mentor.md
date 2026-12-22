@@ -8,7 +8,6 @@ section: teaching
 section_order: 4
 nav_title: "TA mentor"
 group: "Teaching assignments"
-generated: true
 source_nodes: [24]
 ---
 From the EDC website (this version no longer available):

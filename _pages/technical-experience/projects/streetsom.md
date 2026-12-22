@@ -8,7 +8,6 @@ section: technical
 section_order: 2
 nav_title: "Street selection (SOM)"
 parent: /technical-experience/projects/
-generated: true
 source_nodes: [19]
 ---
 I chose the paper [Selection of Streets from a Network Using Self-Organizing Maps](http://www.blackwell-synergy.com/doi/abs/10.1111/j.1467-9671.2004.00186.x) as the basis of my final project for the GIS grad course (COMP 5204) I took fall 2007. I implemented a simple street selection demo application based on the research described within the paper using Java and some open source libraries.

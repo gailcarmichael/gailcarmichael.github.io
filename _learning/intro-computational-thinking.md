@@ -16,7 +16,6 @@ section: learning
 section_order: 12
 nav_title: "Intro to Computational Thinking"
 group: "Academic courses and programs"
-generated: true
 source_nodes: [89, 28]
 ---
 This page summarizes the course design as of Fall 2014.  You can also see the course designs from [2010](/archive/intro-for-arts-2010/) and [2011](/archive/intro-for-arts-2011/).

@@ -8,7 +8,6 @@ section: technical
 section_order: 1
 nav_title: "3D slice reconstruction"
 parent: /technical-experience/projects/
-generated: true
 source_nodes: [26]
 ---
 In a winter 2008 course I took on select topics of medical computing (COMP 5308), I chose to tackle an implementation for slice reconstruction as my project. This page contains excerpts from the accompanying paper I wrote.

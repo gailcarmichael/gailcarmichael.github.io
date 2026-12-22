@@ -4,7 +4,6 @@ permalink: /archive/previous-teaching-philosophy/
 redirect_from:
   - /node/64/
   - /teaching/prev-philosophy/
-generated: true
 source_nodes: [64]
 ---
 When it comes to teaching, I think that there a lot of things we can do as computer scientists to improve.  We take the term "lecture" literally.  Students simply expect now that their classes will consist of professors with slides that they can then download afterwards. Professors read through these slides in class, often with little interaction with the students. This can get really boring, really fast, even when some professors are able to work more interesting examples into those slides. What use is dumping all that content onto the students if they can’t concentrate and pay attention to it? Even the best speakers can lose their audience if there is no break from the slides.

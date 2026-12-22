@@ -7,7 +7,6 @@ redirect_from:
 section: technical
 section_order: 3
 nav_title: "Technical skills"
-generated: true
 source_nodes: [16]
 ---
 Visit my [personal GitHub](https://github.com/gailcarmichael).

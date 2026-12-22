@@ -8,7 +8,6 @@ section: technical
 section_order: 4
 nav_title: "Bookstore management"
 parent: /technical-experience/projects/
-generated: true
 source_nodes: [18]
 ---
 ## Context

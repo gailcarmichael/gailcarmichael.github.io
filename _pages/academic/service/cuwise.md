@@ -8,7 +8,6 @@ section: service
 section_order: 2
 nav_title: "CU-WISE"
 group: "Selected details"
-generated: true
 source_nodes: [30]
 ---
 Several years ago, there was a Women in Science and Engineering, or WISE, group at Carleton University. For whatever reason, it quietly disappeared. In the 2007–2008 school year, four girls worked to bring it back, and asked me to join the team to help.

@@ -10,7 +10,6 @@ redirect_from:
 section: technical
 section_order: 2
 nav_title: "Work history"
-generated: true
 source_nodes: [14, 21, 22, 97]
 ---
 Below is my software development employment history. Details of the Corel and Ross Video co-op terms follow further down this page.

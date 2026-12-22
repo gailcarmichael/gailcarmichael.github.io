@@ -14,7 +14,6 @@ section: learning
 section_order: 14
 nav_title: "CS2"
 group: "Academic courses and programs"
-generated: true
 source_nodes: [91]
 ---
 Our CS2 course has the following calendar description:

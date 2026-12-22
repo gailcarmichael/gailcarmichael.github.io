@@ -8,7 +8,6 @@ redirect_from:
   - /node/95/
   - /node/96/
   - /speaking/
-generated: true
 source_nodes: [96, 71, 73, 95, 80]
 ---
 I am an enthusiastic and experienced public speaker. If you'd like a talk to get underrepresented groups excited about computing or on computing education, connect with me on [LinkedIn](https://www.linkedin.com/in/gailcarmichael/).

@@ -4,7 +4,6 @@ permalink: /archive/intro-for-arts-2010/
 redirect_from:
   - /node/40/
   - /teaching/coursedesign/introforarts2010/
-generated: true
 source_nodes: [40]
 ---
 This page shows the course content for the 2010 summer version.  To see the most up-to-date material, please visit [this page](/learning-design/intro-computational-thinking/).

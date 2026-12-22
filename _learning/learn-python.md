@@ -16,7 +16,6 @@ section: learning
 section_order: 33
 nav_title: "Learn to program with Python"
 group: "Outreach and workshops"
-generated: true
 source_nodes: [86, 85]
 ---
 I created a two-part course for beginners to learn programming using Python, where each session lasted three hours.  The course was [first offered](http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/) through [Girl Develop It! Ottawa](http://www.meetup.com/Girl-Develop-It-Ottawa/) in June 2014.  Day 1 of the course was also used for [Go Code Girl](http://www.onwie.ca/programs/go-code-girl) in 2014 and 2015.

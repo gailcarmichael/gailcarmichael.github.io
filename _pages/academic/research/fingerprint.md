@@ -8,7 +8,6 @@ section: research
 section_order: 8
 nav_title: "Open source IP detection"
 group: "Past projects"
-generated: true
 source_nodes: [46]
 ---
 This project was completed for a graduate course on open source engineering.  The goal was to come up with a way to efficiently detect when a significant portion of open source code was included in another project.  My project partner and I investigated the use of dependency graphs, and found that while computationally intensive graph matching was not practical, an extremely simplified form of matching proved to work well.

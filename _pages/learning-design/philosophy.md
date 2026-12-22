@@ -8,7 +8,6 @@ section: learning
 section_order: 2
 nav_title: "Teaching philosophy"
 group: "Approach"
-generated: true
 source_nodes: [39]
 ---
 <p class="note">I wrote this statement in 2015, while teaching at Carleton University. My work since then has moved into technical enablement in industry, and these principles still guide it.</p>

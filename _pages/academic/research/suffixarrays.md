@@ -8,7 +8,6 @@ section: research
 section_order: 7
 nav_title: "Suffix arrays"
 group: "Past projects"
-generated: true
 source_nodes: [47]
 ---
 In this course project, I was curious about an interesting [paper by Salson et al.](http://www-igm.univ-mlv.fr/~lecroq/articles/jda2009.pdf) on dynamic suffix arrays that had been published fairly recently.  They showed that in many circumstances, using a dynamic suffix array is better than constantly rebuilding a static one.  I wanted to know at what point rebuilding stops making sense since the dynamic structures required much work up front for setup.

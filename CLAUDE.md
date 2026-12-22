@@ -8,9 +8,9 @@ Jekyll site for gailcarmichael.com (migrated from Drupal 7). See `README.md` for
 - **Do not alter other people's words.** Quotes, blockquotes, participant feedback (`_pages/learning-design/feedback.md`, and the archived `unpublished/feedback/`), titles of articles and publications, and citations stay exactly as written, even if they lack the Oxford comma.
 - Run `python3 scripts/check_style.py` (add `--loose` for a wider net) after writing or migrating prose. It lists likely misses; many hits are false positives (pairs such as "A and B", or clause commas), so judge each one.
 
-## Generated pages
+## Page maintenance
 
-Most pages are produced by `scripts/migrate.py` from the old database dump (marked `generated: true`). Fix wording there (see `BODY_EDITS`) so it survives regeneration, or remove `generated: true` from a page once it is being edited by hand.
+Every page is edited by hand. The old migration script is retired (kept in `unpublished/migration/` for reference only, and it would overwrite hand edits), so edit pages directly. A `source_nodes` line in front matter records which old Drupal nodes a page came from.
 
 ## Git
 

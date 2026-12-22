@@ -7,7 +7,6 @@ redirect_from:
 section: service
 section_order: 1
 nav_title: "Overview"
-generated: true
 source_nodes: [4]
 ---
 Service, volunteering, and leadership roles from my student years onward.

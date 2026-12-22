@@ -8,7 +8,6 @@ section: service
 section_order: 3
 nav_title: "Computer Science Society"
 group: "Selected details"
-generated: true
 source_nodes: [32]
 ---
 I was involved with the Carleton Computer Science Society, or CCSS, from my second year of university until I graduated. In the beginning I simply volunteered my time to supervise the office where course notes and snacks were sold; during my last school year (2006–2007) I served as president.

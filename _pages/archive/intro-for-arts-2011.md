@@ -4,7 +4,6 @@ permalink: /archive/intro-for-arts-2011/
 redirect_from:
   - /node/60/
   - /teaching/coursedesign/introforarts2011/
-generated: true
 source_nodes: [60]
 ---
 This page represents the 2011 version of the course. To see the course material from the summer 2010 version, please [go here](/archive/intro-for-arts-2010/).

@@ -8,7 +8,6 @@ section: research
 section_order: 9
 nav_title: "Graphics theory applets"
 group: "Past projects"
-generated: true
 source_nodes: [57]
 ---
 *Note: these applets are no longer available online, because Java applets no longer run in modern browsers.*

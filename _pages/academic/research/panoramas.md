@@ -8,7 +8,6 @@ section: research
 section_order: 6
 nav_title: "Panoramas and photos"
 group: "Past projects"
-generated: true
 source_nodes: [45]
 ---
 My Master's thesis was based on finding effective ways to match panoramas to photographs.  This was motivated by the desire to be able to find a more accurate camera position for a device used remotely so that high quality augmentations could be placed on images captured on site.  With a large database of panoramic images available, a GPS location helps find the closest panorama.  Then image matching techniques would be used to align the photograph to the panorama.  Augmentations that have been previously calibrated for the panorama could then be transformed to the photograph and layered on top.

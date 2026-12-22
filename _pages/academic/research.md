@@ -13,7 +13,6 @@ redirect_from:
 section: research
 section_order: 1
 nav_title: "Overview"
-generated: true
 source_nodes: [1, 51, 44, 93, 74]
 ---
 *Publications are listed on the [Publications](/academic/publications/) page; selected projects are below.*

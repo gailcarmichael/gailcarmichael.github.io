@@ -16,7 +16,6 @@ section: learning
 section_order: 32
 nav_title: "Processing workshops"
 group: "Outreach and workshops"
-generated: true
 source_nodes: [78, 70]
 ---
 This one-day workshop begins with the following basic programming concepts:

@@ -8,7 +8,6 @@ section: teaching
 section_order: 3
 nav_title: "Teaching assistant"
 group: "Teaching assignments"
-generated: true
 source_nodes: [23]
 ---
 ## Winter 2013: Introduction to Computer Game Design

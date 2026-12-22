@@ -16,7 +16,6 @@ section: learning
 section_order: 31
 nav_title: "Mini-course"
 group: "Outreach and workshops"
-generated: true
 source_nodes: [41, 29]
 ---
 I designed a week-long mini-course for grade eight girls as part of Carleton University's Enrichment Mini-Course Program.  The course content, including slides, is [available here](/mini-course/).

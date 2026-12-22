@@ -6,7 +6,6 @@ redirect_from:
   - /node/101/
   - /node/36/
   - /research/publications/
-generated: true
 source_nodes: [36, 101, 100]
 ---
 ## Peer Reviewed Articles

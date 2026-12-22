@@ -8,7 +8,6 @@ section: research
 section_order: 3
 nav_title: "Story and CS education"
 group: "Recent projects"
-generated: true
 source_nodes: [72]
 ---
 ## NSF Pathways (AISL): The Role of Story in Games to Teach Computer Science Concepts to Middle School Girls

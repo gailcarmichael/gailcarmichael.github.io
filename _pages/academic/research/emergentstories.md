@@ -8,7 +8,6 @@ section: research
 section_order: 2
 nav_title: "Coherent emergent stories"
 group: "Recent projects"
-generated: true
 source_nodes: [83]
 ---
 This work is part of my PhD thesis research, which is currently on pause.

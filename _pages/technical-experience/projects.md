@@ -7,7 +7,6 @@ redirect_from:
 section: technical
 section_order: 4
 nav_title: "Selected projects"
-generated: true
 source_nodes: [17]
 ---
 This section includes details of a few projects that were selected to showcase practical technical skills useful for work in the field of computer science.

@@ -5,7 +5,6 @@ redirect_from:
   - /node/10/
   - /node/38/
   - /node/59/
-generated: true
 source_nodes: [10, 38, 59]
 ---
 A small selection of my photography. For more, see [my Flickr photos](http://www.flickr.com/photos/gailcarmichael/sets/).
