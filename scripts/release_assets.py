@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Stage and link the heavy archive files (.exe, .zip, .jar) that live in a GitHub Release.
 
-  python3 scripts/release_assets.py stage     copy the referenced files from backup/release-assets/ to
+  python3 scripts/release_assets.py stage     copy all the files from backup/release-assets/ to
                                               backup/release-upload/ with flat, URL-safe names, and write
                                               backup/release-manifest.json
   python3 scripts/release_assets.py rewrite   point the links in mini-course/, processing/ and gocodegirl/
@@ -54,7 +54,7 @@ def refs():
 
 def stage():
     known, found = refs()
-    names = {p: flat(p) for p in found}
+    names = {p: flat(p) for p in known}
     assert len(set(names.values())) == len(names), "name collision"
     shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
     for p, n in names.items():
@@ -62,8 +62,7 @@ def stage():
     json.dump(names, open(MANIFEST, "w"), indent=1, sort_keys=True)
     size = sum(os.path.getsize(os.path.join(OUT, n)) for n in names.values())
     print(f"staged {len(names)} of {len(known)} files ({size/1e6:.0f} MB) in {OUT}/")
-    print("not referenced by any page, left out:")
-    for p in sorted(known - set(names)): print("  ", p)
+    print(f"{len(found)} are linked from pages; the other {len(known) - len(found)} are staged so nothing is lost")
 
 def rewrite():
     names = json.load(open(MANIFEST))
