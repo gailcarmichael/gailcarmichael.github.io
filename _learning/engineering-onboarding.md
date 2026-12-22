@@ -110,6 +110,12 @@ Another new executive wrote:
 
 > … I really enjoyed our sessions and I felt much more confident and equipped to jump into my role. …
 
+## What I learned
+
+- **Design at the right level of abstraction, and the program lasts.** The bootcamp has run for four years with no major structural changes, only updates to parts of individual modules. It teaches how the pieces connect and how work moves through the company, not details that change every quarter, so we can refresh a module without rebuilding the program.
+- **Try before we teach.** Asking people to guess, build, or fill in a diagram before explaining it works for every audience, from interns to executives. It shows what they already know, and what they work out for themselves sticks.
+- **Research earns the design its credibility.** The interviews made the case for a bootcamp built for engineers, and the seven principles came straight from them. Stakeholders could see where each decision came from.
+
 ## Talks
 
 I've shared this work in a [TechKnowCon talk](https://plusplus.co/events/instructional-engineering-at-splunk-strategies-for-effective-technical-onboarding) and on the [Engineering Enablement podcast](https://getdx.com/podcast/splunk-instructional-engineer-developer-onboarding/).
