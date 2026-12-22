@@ -14,7 +14,7 @@ redirect_from:
   - /teaching/coursedesign/introforarts/
 section: learning
 section_order: 12
-nav_title: "Computational thinking course"
+nav_title: "Intro to Computational Thinking"
 group: "Academic courses and programs"
 generated: true
 source_nodes: [89, 28]
