@@ -10,7 +10,7 @@ nav_title: "Teaching philosophy"
 group: "Approach"
 source_nodes: [39]
 ---
-<p class="note">I wrote this statement in 2015, while teaching at Carleton University. My work since then has moved into technical enablement in industry, and these principles still guide it.</p>
+<p class="note">I wrote this statement in 2015, while teaching at Carleton University. My work since then has moved into technical enablement in industry, and these principles still guide it. See <a href="/learning-design/how-i-design-learning/">how I design learning</a> for my process.</p>
 
 I am a computer science educator who has designed and delivered curriculum for university students, school-aged girls, and working professionals.  Through mindful practice and refinement, I have developed a teaching philosophy that is active, inclusive, and research-based.
 
