@@ -35,12 +35,13 @@ title: Home
     </ul>
   </div>
   <div class="panel">
-    <h2>Academic</h2>
+    <h2><a href="/academic/research/">Academic</a></h2>
     <p>The research, publications, and teaching behind my approach to learning.</p>
     <ul>
       <li><a href="/academic/research/">Research</a></li>
       <li><a href="/academic/publications/">Publications</a></li>
-      <li><a href="/academic/teaching/">Teaching</a> and <a href="/academic/speaking/">speaking</a></li>
+      <li><a href="/academic/teaching/">Teaching</a></li>
+      <li><a href="/academic/speaking/">Speaking</a></li>
     </ul>
   </div>
 </section>
@@ -48,7 +49,7 @@ title: Home
 <section class="featured">
   <h2>Featured projects</h2>
   <ul class="cards">
-    {% assign featured = site.learning | where: "featured", true | sort: "order" %}
+    {% assign featured = site.learning | where: "featured", true | sort: "featured_order" %}
     {% for item in featured %}
     <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
     {% endfor %}

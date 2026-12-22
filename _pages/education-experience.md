@@ -32,7 +32,7 @@ I design backward from learning goals and assessment, and I favor active learnin
 ## Selected projects
 
 <ul class="cards">
-{% assign featured = site.learning | where: "featured", true | sort: "order" %}
+{% assign featured = site.learning | where: "featured", true | sort: "featured_order" %}
 {% for item in featured %}
   <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>
 {% endfor %}

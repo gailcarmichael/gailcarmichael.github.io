@@ -25,9 +25,9 @@ alias = {a["source"][5:]: a["alias"] for a in d.tbl("url_alias") if a["source"].
 #   ("entries", "Heading", [nids])  dated news items under an h2
 PAGES = [
  # ---- Work case studies
- dict(dest="/learning-design/grams-house/", kind="work", title="Gram's House: A Game for Girls and Computer Science", category="games", order=1, featured=True,
+ dict(dest="/learning-design/grams-house/", kind="work", title="Gram's House: A Game for Girls and Computer Science", category="games", order=1, featured=False,
       parts=[("main","50"),("absorbed",["52","55","88"])]),
- dict(dest="/learning-design/mini-course/", kind="work", title="Computer Science and Games: Just for Girls!", category="outreach", order=1, featured=True,
+ dict(dest="/learning-design/mini-course/", kind="work", title="Computer Science and Games: Just for Girls!", category="outreach", order=1, featured=False,
       parts=[("main","41"),("sec","29","Teaching the mini-course")]),
  dict(dest="/learning-design/processing-workshops/", kind="work", title="One-Day Programming Workshops Using Processing", category="outreach", order=2,
       parts=[("main","78"),("sec","70","Workshop materials")]),

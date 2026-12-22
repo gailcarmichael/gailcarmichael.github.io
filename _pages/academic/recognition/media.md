@@ -20,7 +20,7 @@ The story of our BCS Partnership was featured in Carleton Stories:
 
 > In January 2016, Carleton Faculty of Science Dean Malcolm Butler and Doug Howe, director of the School of Computer Science, met with Lemieux and Shopify’s manager of external education programs, Gail Carmichael, who has a bachelor’s degree and a master’s in Computer Science from Carleton and is three-quarters of the way through her PhD. Everybody agreed that an internship could work, and staff at the university and company have spent the last few months ironing out the logistics and details.
 
-[Read the whole article](https://carleton.ca/our-stories/story/carleton-shopify-internships/).
+[Read the whole article](https://carleton.ca/news/story/carleton-shopify-internships/).
 
 ### Featured in article about Carleton alumni at Shopify
 

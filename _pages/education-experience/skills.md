@@ -29,7 +29,7 @@ nav_title: "Education skills"
 
 **Active learning and hands-on facilitation** Workshops and lectures built around doing. See my [teaching philosophy](/learning-design/philosophy/).
 
-**Inclusive teaching and outreach** Programs for underrepresented groups in computing. See the [mini-course](/learning-design/mini-course/), [outreach workshops](/learning-design/outreach-workshops/), and [CU-WISE](/academic/community/cuwise/).
+**Inclusive teaching and outreach** Programs for underrepresented groups in computing. See the [mini-course](/learning-design/mini-course/), [outreach workshops](/learning-design/outreach-workshops/), and [CU-WISE](/academic/service/cuwise/).
 
 **Building communities** Communities of learners and instructors. See [service and leadership](/academic/service/).
 

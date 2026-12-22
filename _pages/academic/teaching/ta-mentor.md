@@ -28,7 +28,6 @@ Some of the things I did during my two years as TA Mentor:
   - Teaching Computer Science Concepts
   - Time Management (ran by a guest speaker)
   - Help! No One Understands My Lecture! (included a guest speaker)
-  - Handling Difficult Situations
   - Assessment: Creating Assignments, Grading Consistently
   - Handling Difficult Situations
   - Preparing a Lecture or Tutorial
@@ -55,7 +54,7 @@ I received the following email from the Dean of Graduate Studies after the depar
 
 ## TA Mentor Workshops
 
-These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as TA Mentor.  (I also held workshops lead by other facilitators, including faculty members.)
+These workshops were prepared and delivered by me in the context of training teaching assistants in the School of Computer Science as TA Mentor.  (I also held workshops led by other facilitators, including faculty members.)
 
 - TA Day: Enhancing Student Learning (January 2011)
 - TA Day: Relearning and Reviewing Old Material (January 2011)

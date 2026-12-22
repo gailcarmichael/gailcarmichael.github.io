@@ -31,7 +31,7 @@ The central idea of my design is to begin the course with basic C++ and problem 
 
 The objective of the course is to have students become proficient in Java, so they do not learn a lot of C++.  In fact, we use only a minimum of C++ to illustrate that while you make explicit choices in C++, such as whether to pass by value or by reference, these choices are made implicitly for you in Java.  In other words, learning C++ is in service of more deeply understanding Java.  Translation exercises emphasize differences between the languages, and students are only asked to write simple programs in C++ (more complex programs are written in Java).
 
-We have had enough success with this design to continue it with larger groups of students in Winter 2015.  Next fall's cohort of systems programming students will give us a clearer picture of whether the design has been better preparing them for what comes next.
+We have had enough success with this design to continue it with larger groups of students in Winter 2015.  The next fall's cohort of systems programming students was meant to show whether the design better prepared them for what comes next.
 
 ## Learning Objectives
 

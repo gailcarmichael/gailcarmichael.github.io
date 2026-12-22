@@ -29,14 +29,14 @@ Following are some of the workshops I have designed and delivered through Shopif
 
 - [Anita Borg Birthday Celebration](https://github.com/gailcarmichael/course-designs/tree/master/anitaborg-birthday-processing) - via Shopify and Google (February 2016)
 - Go Code Girl - for Carleton University's School of Computer Science and University of Ottawa Faculty of Engineering (March 2015)
-- Learn to Program With Python - for [Girl Develop it Ottawa](/learning-design/outreach-workshops/) (June 2014)
+- Learn to Program With Python - for [Girl Develop It Ottawa](http://www.meetup.com/Girl-Develop-It-Ottawa/) (June 2014)
 - Go Code Girl - for Carleton University's School of Computer Science and University of Ottawa Faculty of Engineering (March 2014)
 - Computer Science and Searching Algorithms - for [GirlSci Camp](https://web3.uottawa.ca/01/adventures/_engsci/engsci_girlsci_en.html) (August 2013)
 - Computer Science and Searching Algorithms - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2013)
 - Go Code Girl - for The University of Ottawa Faculty of Engineering (April 2013)
-- Create Interactive Art and More! Introduction to Programming with Processing - for [Girl Develop it Ottawa](/learning-design/outreach-workshops/) (September 2012)
+- Create Interactive Art and More! Introduction to Programming with Processing - for [Girl Develop It Ottawa](http://www.meetup.com/Girl-Develop-It-Ottawa/) (September 2012)
 - Computer Science and Public Key Cryptography - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2012, August 2012)
-- Intro to Scratch Programming - for [Girl Develop it Ottawa](/learning-design/outreach-workshops/) (September 2011)
+- Intro to Scratch Programming - for [Girl Develop It Ottawa](http://www.meetup.com/Girl-Develop-It-Ottawa/) (September 2011)
 - Computer Science, Minimal Spanning Trees, and Finite State Machines - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2011, August 2011)
 - Computer Science, Finite State Machines, and Searching - for IBM E.X.I.T.E. Camp (August 2010)
 - Computer Science, Programming Languages, Cryptographic Protocols, and Image Representation - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2010, August 2010)
@@ -75,13 +75,13 @@ I designed and taught workshops for the Ottawa chapter of [Girl Develop It](http
 
 To kick off the new chapter, we decided to host a free, three hour workshop that introduced programming in [Scratch](http://scratch.mit.edu), a popular visual drag and drop interface.
 
-I designed and lead the workshop with great success.  You can download the slides and notes ([PDF](/sites/default/files/GDIOttawa-IntroductiontoScratch.pdf), [PPTX](/sites/default/files/GDIOttawa-IntroductiontoScratch.pptx)), and read about our experience from [my perspective](http://girldevelopitottawa.tumblr.com/post/10202242065/teaching-at-girl-develop-it-ottawas-kickoff-event) and [Serena's](http://girldevelopitottawa.tumblr.com/post/10396252762/recap-of-our-first-event-and-lessons-learnt).  I also [wrote about teaching programming concepts with Scratch](http://compscigail.blogspot.ca/2011/05/programming-concepts-in-scratch.html).
+I designed and led the workshop with great success.  You can download the slides and notes ([PDF](/sites/default/files/GDIOttawa-IntroductiontoScratch.pdf), [PPTX](/sites/default/files/GDIOttawa-IntroductiontoScratch.pptx)), and read about our experience from [my perspective](http://girldevelopitottawa.tumblr.com/post/10202242065/teaching-at-girl-develop-it-ottawas-kickoff-event) and [Serena's](http://girldevelopitottawa.tumblr.com/post/10396252762/recap-of-our-first-event-and-lessons-learnt).  I also [wrote about teaching programming concepts with Scratch](http://compscigail.blogspot.ca/2011/05/programming-concepts-in-scratch.html).
 
 ### Create Interactive Art and More! Learn to Program With Processing
 
 In September 2012, I designed and taught a one-day workshop aimed at teaching programming fundamentals with Processing.  The majority of the day was spent looking at concepts and trying them out in code after each concept.  Then, the students worked on a tutorial of their choosing with the help of myself and our teaching assistants.
 
-The workshop material is available [here](/learning-design/processing-workshops/).
+The workshop material is on the [Processing workshops](/learning-design/processing-workshops/) page.
 
 ### Learn to Program With Python
 
@@ -89,4 +89,4 @@ In June 2014, I designed and taught a Python programming class, split into two t
 
 > This class is for complete beginners. In the first class, you will draw pictures with Python's Turtle module to learn core programming concepts including loops, if-statements, variables, and functions. In the second class, we will use these concepts to build a small text adventure game.
 
-The class material is available [here](/learning-design/learn-python/).
+The class material is on the [Python course](/learning-design/learn-python/) page.

@@ -23,7 +23,7 @@ This page summarizes the course design as of Fall 2014.  You can also see the co
 
 ## Introduction
 
-I recently lead the transformation of this course from one that focused on using software to a course that teaches modern computational thinking skills.  The new calendar description, which will appear fall 2015, is as follows:
+I led the transformation of this course from one that focused on using software to a course that teaches modern computational thinking skills.  The new calendar description, which took effect in fall 2015, is as follows:
 
 > An introduction to computational thinking and its applications to the arts and social sciences. Students will gain computational thinking skills by exploring data representation, basic programming concepts, a selection of algorithms, and advanced usage of software packages for the arts and social sciences.
 
@@ -98,10 +98,6 @@ I was hired as a contract instructor for the 2010 early summer term.  I requeste
 I wanted to try this course in particular because I had some ideas for how to make it more interesting that I wanted to test.  The course has traditionally concentrated on showing how to use software like Microsoft Word in detail during lectures.  I wanted to see if I could add a little more computer science into the mix.
 
 One of the things I attempted was to incorporate as many activities and videos into class as I could.  Based on an anonymous survey I conducted at the end of the course, this worked really well for some students, while others felt that these activities were time fillers or childish.  I believe the latter attitude is more of a product of how I presented the activities than the fact I used them at all.  The level of understanding I saw in students who participated in the activities was far deeper than I would expect of them otherwise.  Many students did not attend class and do not seem to understand nearly as well.
-
-### Course Content
-
-Details about the course content are available [here](/learning-design/intro-computational-thinking/).
 
 ### Paper: Adding Computer Science to an Introductory Computing Class for Non-Majors
 

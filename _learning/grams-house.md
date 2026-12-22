@@ -5,7 +5,7 @@ layout: case-study
 category: games
 list_page: false
 order: 1
-featured: true
+featured: false
 summary: "Gram's House is a game designed to encourage middle school girls to see computer science in a new, positive light as well as learn real computer science skills through story and puzzle-based gameplay."
 redirect_from:
   - /node/50/
@@ -24,7 +24,7 @@ Gram's House is a game designed to encourage middle school girls to see computer
 
 ## The Concept
 
-Computer science is still a gender-imbalanced field. Outreach efforts in the form of classroom visits, summer camps, and more appear to be helping. Inspired by this, we are designing Gram’s House to reach an even larger audience of middle school girls than is possible in person.
+Computer science is still a gender-imbalanced field. Outreach efforts in the form of classroom visits, summer camps, and more appear to be helping. Inspired by this, we designed Gram’s House to reach an even larger audience of middle school girls than is possible in person.
 
 In our vision, what is needed to solve the problems of under-representation and lack of CS interest comes one step before engaging with programming: to let students understand what CS is about and what its relevance is to our society. This requires a focus on high-level principles in CS, including algorithmic thinking, rather than the low-level programming existing technologies focus on.  This coupled with a known preference for puzzle games among our target audience is why we chose to focus on puzzle games.  Showing the player how computer science can be used to make a social difference through our story is also key.
 
@@ -66,17 +66,17 @@ A team of researchers in the United States and Canada works on the Gram's House 
 
 ## NSF AISL Pathways Grants for Story and PCG (2014-2016)
 
-As of August 2014, we have two NSF Pathways grants from the [Advancing Informal STEM Learning](http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14555) program.
+In August 2014, we received two NSF Pathways grants from the [Advancing Informal STEM Learning](http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14555) program.
 
-The first, "[The Role of Story in Games to Teach Computer Science Concepts to Middle School Girls](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1421806&HistoricalAwards=false)", is co-lead by Elisabeth Gee and Carolee Stewart-Gardiner, with Gail Carmichael as a contractor.  This project will compare the use of stories, contexts, and no story elements at all within the context of analog educational games teaching computer science concepts.
+The first, "[The Role of Story in Games to Teach Computer Science Concepts to Middle School Girls](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1421806&HistoricalAwards=false)", was co-led by Elisabeth Gee and Carolee Stewart-Gardiner, with Gail Carmichael as a contractor.  The project set out to compare the use of stories, contexts, and no story elements at all within the context of analog educational games teaching computer science concepts.
 
-The second, "[GrACE: A Procedurally Generated Puzzle Game to Stimulate Mindful and Collaborative Informal Learning to Transform Computer Science Education](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1422750&HistoricalAwards=false)", is co-lead by Gillian Smith and Casper Harteveld.  This project will investigate the use of procedurally generated content in educational puzzle games teaching computer science concepts.
+The second, "[GrACE: A Procedurally Generated Puzzle Game to Stimulate Mindful and Collaborative Informal Learning to Transform Computer Science Education](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1422750&HistoricalAwards=false)", was co-led by Gillian Smith and Casper Harteveld.  The project set out to investigate the use of procedurally generated content in educational puzzle games teaching computer science concepts.
 
-More information about both projects [is available on our website](http://northeastern.edu/gramshouse).
+More information about both projects is on the [Gram's House website](http://northeastern.edu/gramshouse).
 
 ## Pilot Project (2012)
 
-A pilot project lead by [Carolee Stewart](http://www.kean.edu/~cstewart/) at Kean University was funded for Summer - Fall 2012. The research team developed a new set of mini-games using Game Maker, to be compared with the previously developed game prototype described below.  Both versions were tested with middle school students to see how effective the game concept is at putting CS in a positive light and teaching CS skills.  The study showed that girls both improved their perception of computer science and increased their skills after playing the games, and that they particularly enjoyed being able to customize the Game Maker version to their own liking.
+A pilot project led by [Carolee Stewart](http://www.kean.edu/~cstewart/) at Kean University was funded for Summer - Fall 2012. The research team developed a new set of mini-games using Game Maker, to be compared with the previously developed game prototype described below.  Both versions were tested with middle school students to see how effective the game concept is at putting CS in a positive light and teaching CS skills.  The study showed that girls both improved their perception of computer science and increased their skills after playing the games, and that they particularly enjoyed being able to customize the Game Maker version to their own liking.
 
 ## Early Prototype Game (2010-2011)
 

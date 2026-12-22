@@ -82,6 +82,8 @@ main.wrap { padding-bottom: 4rem; min-height: 60vh; }
 .panel p { margin: 0 0 .6rem; color: var(--muted); }
 .panel ul { margin: 0; padding-left: 1.1rem; }
 .featured { margin-bottom: 2rem; }
+.featured .cards { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 52rem) { .featured .cards { grid-template-columns: 1fr; } }
 .featured h2 { margin-top: 0; }
 
 /* Page with a right-hand rail */

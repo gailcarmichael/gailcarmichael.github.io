@@ -19,7 +19,7 @@ group: "Outreach and workshops"
 generated: true
 source_nodes: [78, 70]
 ---
-This one-day workshop begins by learning the following basic programming concepts:
+This one-day workshop begins with the following basic programming concepts:
 
 - data types
 - statements
@@ -40,7 +40,7 @@ After, students can choose from four step-by-step tutorials (one of which is muc
 
 ## Create Interactive Art and More! Learn to Program with Processing
 
-This version of the workshop was given to adult women through [Girl Develop It](/learning-design/outreach-workshops/).  The slides and tutorials are [available here](/learning-design/processing-workshops/).
+This version of the workshop was given to adult women through [Girl Develop It Ottawa](http://www.meetup.com/Girl-Develop-It-Ottawa/).
 
 ## Go Code Girl
 

@@ -10,7 +10,9 @@ nav_title: "Teaching philosophy"
 generated: true
 source_nodes: [39]
 ---
-I am a dedicated computer science educator with more than five years' experience designing and delivering effective curriculum.  Through mindful practice and refinement, I have developed a proven teaching philosophy that is active, inclusive, and research-based.
+<p class="note">I wrote this statement in 2015, while teaching at Carleton University. My work since then has moved into technical enablement in industry, and these principles still guide it.</p>
+
+I am a computer science educator who has designed and delivered curriculum for university students, school-aged girls, and working professionals.  Through mindful practice and refinement, I have developed a teaching philosophy that is active, inclusive, and research-based.
 
 ## Active Learning
 

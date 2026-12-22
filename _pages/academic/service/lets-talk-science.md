@@ -31,7 +31,7 @@ One of my goals is to bring [CS Unplugged](http://www.csunplugged.org) activitie
 
 Sticking with the theme of spreading computer science knowledge, I prepared a two page activity that shows students how computers do sorting (based on the CS Unplugged [Sorting Algorithms](http://csunplugged.org/sorting-algorithms) activity). This document appeared in a newsletter sent to under-privileged Aboriginal children. My activity can be [downloaded in PDF format](/sites/default/files/HowComputersSort.pdf).
 
-In 2009, I organized another physics activity on lenses and mirrors and did another two chemistry magic shows.  I also lead some computer science activities for two science classes (in particular, I did [Binary Numbers](http://csunplugged.org/binary-numbers) and [Cryptographic Protocols](http://csunplugged.org/cryptographic-protocols) after showing and discussing a video about what computer science is).
+In 2009, I organized another physics activity on lenses and mirrors and did another two chemistry magic shows.  I also led some computer science activities for two science classes (in particular, I did [Binary Numbers](http://csunplugged.org/binary-numbers) and [Cryptographic Protocols](http://csunplugged.org/cryptographic-protocols) after showing and discussing a video about what computer science is).
 
  
 

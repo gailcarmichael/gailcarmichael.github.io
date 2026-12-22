@@ -25,7 +25,7 @@ Although I graded some assignments, my main role in this course was to lead and 
 
 > Mathematical concepts of 3D engines. Topics may include: illumination and visibility determination; quaternions; homogeneous coordinates; transforms; ray tracing; bump mapping; portal systems; polygonal techniques; shadows; and linear and rotational physics.
 
-Technically speaking, my only obligation for this course was to grade assignments and hold office hours, but I took it was an opportunity to go the extra mile since I know it is a challenging course.
+Technically speaking, my only obligation for this course was to grade assignments and hold office hours, but I took it as an opportunity to go the extra mile since I know it is a challenging course.
 
 I set up a [course blog](http://comp3501-fall2011.blogspot.com) to communicate with students and to share useful information about the topics being taught.
 
@@ -45,7 +45,7 @@ I was responsible for running weekly tutorials, holding office hours, and gradin
 
 Carleton's School of Computer Science introduced a new [game development stream](http://www.scs.carleton.ca/school/streams/program_streams.php?streams=game_development) a couple of years ago. This course is the first topical offering for first year students, and surveys many areas of computer science that relate to games. The teaching assistants were responsible for running weekly tutorials and grading the mid-term.
 
-This year, we decided to work out of the [Game Maker's Apprentice](http://book.gamemaker.nl/) book for its effective and simple instruction. Early in the term, I developed a lesson plan that included working right out of the book as well as various discussion topics. I developed several of these discussion topics further and assigned some to the other TA's. The variety of working at computers and having group discussions seemed to work well for the students.
+That year, we decided to work out of the [Game Maker's Apprentice](http://book.gamemaker.nl/) book for its effective and simple instruction. Early in the term, I developed a lesson plan that included working right out of the book as well as various discussion topics. I developed several of these discussion topics further and assigned some to the other TA's. The variety of working at computers and having group discussions seemed to work well for the students.
 
 ## Fall 2007, Winter 2008: Introduction to Programming Paradigms
 

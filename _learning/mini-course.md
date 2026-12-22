@@ -5,7 +5,7 @@ layout: case-study
 category: outreach
 list_page: false
 order: 1
-featured: true
+featured: false
 summary: "A week-long computer science and games mini-course for grade eight girls, run through Carleton University's Enrichment Mini-Course Program."
 redirect_from:
   - /node/29/
@@ -19,7 +19,7 @@ group: "Outreach and workshops"
 generated: true
 source_nodes: [41, 29]
 ---
-I designed a week-long mini-course for grade eight girls as part of Carleton University's Enrichment Mini-Course Program.  More information about this teaching assignment is [here](/learning-design/mini-course/), and the course content (including slides) is [here](/mini-course/).
+I designed a week-long mini-course for grade eight girls as part of Carleton University's Enrichment Mini-Course Program.  The course content, including slides, is [available here](/mini-course/).
 
 ## Teaching the mini-course
 

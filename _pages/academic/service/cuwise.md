@@ -15,7 +15,7 @@ Several years ago, there was a Women in Science and Engineering, or WISE, group 
 
 By the end of the year, the group had held several successful events, including talks on working in research for the government, and how to balance having a family while in academia. We had good attendance, and lots of great suggestions for what would be most useful next year.
 
-Our group has grown rapidly and is receiving a lot attention. You can learn more about us (including past events) on our [official website](http://www.carleton.ca/wise) and [blog](http://cuwise.blogspot.com).
+Our group grew rapidly and was receiving a lot of attention. You can learn more about us (including past events) on our [official website](http://www.carleton.ca/wise) and [blog](http://cuwise.blogspot.com).
 
 ## Building an Identity
 
@@ -25,7 +25,7 @@ During the summer of 2008, we worked on building our identity in time for the st
 
 The woman in the logo captures a delicate, feminine touch, while the symbols represent most aspects of engineering, math, and natural and computer science.
 
-With this logo, and our decided acronym of CU-WISE, we created an informational [brochure](CU-WISE-Brochure.pdf) and [poster](CU-WISE-Poster.pdf). (After we've grown so much since then, these items are somewhat out of date in terms of our mandate). I designed and produced these items.
+With this logo, and our decided acronym of CU-WISE, I designed and produced an informational brochure and poster for the group. (We've grown so much since then that these items are somewhat out of date in terms of our mandate.)
 
 We all helped design and put together our official [CU-WISE web site](http://www.carleton.ca/wise). We felt it was very important to have something that looked simple and professional, but also that was updated with relevant content regularly. I am never impressed by student groups (or businesses, for that matter) that have stale content on their sites, no matter how flashy they look. A lot of my ideas were incorporated in this process, including the [CU-WISE Blog](http://cuwise.blogspot.com/) and member profiles.
 
@@ -51,9 +51,9 @@ Fellow executive Barbora Dej and I attended NCWIE (National Conference on Women 
 
 The entire CU-WISE executive later gave an updated version of the talk at the 2009 Grace Hopper Celebration of Women in Computing.
 
-## Ongoing Activities
+## Activities
 
-Since our first year, CU-WISE has grown immensely.  We now have around 300 subscribers to our mailing list and hold many popular social, academic, and mentoring events each year.  Here are some examples of what our group does:
+Since our first year, CU-WISE has grown immensely.  At that point, we had around 300 subscribers to our mailing list and held many popular social, academic, and mentoring events each year.  Here are some examples of what our group does:
 
 - Participates in outreach activities like GoEngGirl and Design Tomorrow's World.
 - Hosts an athletics class at least once a year (e.g. yoga and Zumba).

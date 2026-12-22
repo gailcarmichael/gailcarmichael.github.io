@@ -5,7 +5,8 @@ layout: case-study
 category: enablement
 list_page: false
 order: 3
-featured: false
+featured: true
+featured_order: 3
 section: learning
 section_order: 7
 nav_title: "Platform and app courses"

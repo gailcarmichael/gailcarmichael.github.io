@@ -15,7 +15,7 @@ source_nodes: [72]
 
 As part of the [Gram's House](/learning-design/grams-house/) project, we are researching the effect of story in analog educational games in teaching computer science concepts to middle school girls.  We hypothesize that some context or a story setting will make learning concepts easier than a completely abstract presentation, but we are unsure of whether a story with plot, themes, and character development will help or be a distraction.
 
-This research began September 2014 and will continue for two years with Pathways funding from NSF's [Advancement of Informal STEM Learning](http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14555) program.
+This research began in September 2014 with a two-year Pathways grant from NSF's [Advancement of Informal STEM Learning](http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14555) program.
 
 ## Pilot Study: Early Insights into Teaching Computer Science with Story to Middle School Girls
 

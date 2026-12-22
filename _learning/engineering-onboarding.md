@@ -6,6 +6,7 @@ category: enablement
 list_page: false
 order: 1
 featured: true
+featured_order: 2
 section: learning
 section_order: 5
 nav_title: "Engineering onboarding"

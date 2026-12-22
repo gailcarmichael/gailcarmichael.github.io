@@ -6,6 +6,7 @@ category: courses
 list_page: false
 order: 1
 featured: true
+featured_order: 1
 section: learning
 section_order: 11
 nav_title: "Dev Degree at Shopify"

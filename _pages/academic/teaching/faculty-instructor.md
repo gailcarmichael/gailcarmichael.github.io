@@ -46,11 +46,11 @@ I largely use existing material for this course with the addition of a visual/an
 
 ## Introduction to Computational Thinking for Arts and Social Science Students (Summer 2011, Summer 2012, Fall 2013, Fall 2014)
 
-To appear in the 2015 undergraduate calendar:
+From the 2015 undergraduate calendar:
 
 > An introduction to computational thinking and its applications to the arts and social sciences. Students will gain computational thinking skills by exploring data representation, basic programming concepts, a selection of algorithms, and advanced usage of software packages for the arts and social sciences.
 
-I recently designed this course to move from learning about software usage to gaining computational thinking skills (including programming).  [Read more about the course design](/learning-design/intro-computational-thinking/).
+I designed this course to move from learning about software usage to gaining computational thinking skills (including programming).  [Read more about the course design](/learning-design/intro-computational-thinking/).
 
 
 ## Feedback
