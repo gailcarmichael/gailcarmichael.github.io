@@ -27,7 +27,7 @@ See also [Media attention](/academic/recognition/media/), for coverage of my wor
 ## Industry Recognition
 
 - Living our Values: Innovation, Splunk (2025)
-- Nominated for a Living our Values award, Splunk (2024)
+- Nominated for Living our Values: Innovation, Splunk (2024)
 
 ## Leadership Recognition
 
