@@ -7,43 +7,39 @@ nav_title: "How I design learning"
 group: "Approach"
 description: "The process I use to design technical enablement, from research to ongoing maintenance."
 ---
-My [teaching philosophy](/learning-design/philosophy/) explains what I believe about how people learn. This page covers what I do about it. These are the steps I follow whether I'm designing a week-long bootcamp, a self-paced course, or training for a new process. I scale how much of each step I write down to the size of the project, but I always capture the learning outcomes.
+My [teaching philosophy](/learning-design/philosophy/) explains what I believe about how people learn. This page covers what I do about it. I follow these steps whether I'm designing a bootcamp, a self-paced course, or training for a new process, and I scale how much I write down to the size of the project. I always capture the learning outcomes.
 
-## 1. Understand the problem and the people
+## 1. Start with the people and the problem
 
-Before designing anything, I write a research plan and interview learners of different tenures and roles, their managers, and the subject matter experts. I look at data from similar past efforts, open-code the interviews to find patterns, and share a report with recommendations. Sometimes the research shows that the answer isn't a course at all, or that someone else is better placed to build it. For the [engineering bootcamp](/learning-design/engineering-onboarding/), it showed that engineers wanted a program designed for them. For the [app courses](/learning-design/platform-and-app-courses/), it showed where engineers kept getting stuck.
+Before designing anything, I write a research plan and interview learners, their managers, and the subject matter experts. I open-code the interviews to find patterns, look at data from similar past efforts, and share a report with recommendations. For the [engineering bootcamp](/learning-design/engineering-onboarding/), this showed that engineers wanted a program designed for them. For the [app courses](/learning-design/platform-and-app-courses/), it showed where engineers kept getting stuck.
 
 ## 2. Agree on the direction
 
-I propose a high-level design or strategy to stakeholders and get their feedback and buy-in before building anything. I choose the format to suit the audience: some stakeholders want the bottom line first, and others want the story. I also decide up front how we'll know it worked, and I do any work needed to be able to measure it.
+I propose a high-level design to stakeholders and get their buy-in before building anything. I fit the format to the audience, since some want the bottom line first and others want the story. I also decide up front how we'll know it worked.
 
-## 3. Start from outcomes, then assessments
+## 3. Design backward from outcomes
 
-I write down what learners should be able to do, as a few observable outcomes. I also decide what level of mastery each one needs: *familiarity* (understanding a concept or reading code), *usage* (applying it, such as writing code), or *assessment* (weighing trade-offs and justifying a choice). Those levels come from computing curriculum standards, and they tell me how to word the outcome and what to ask learners to do. Then, before planning any content, I decide how learners will prove each outcome, and who gives the feedback: the learner, a peer, an instructor, or an automatic check. Every outcome gets an assessment, and every assessment traces back to an outcome. Only then do I list the key takeaways and plan content.
+I write a few observable outcomes and decide how much mastery each one needs: *familiarity* (understanding a concept or reading code), *usage* (applying it, such as writing code), or *assessment* (weighing trade-offs and justifying a choice). Then, before planning any content, I decide how learners will prove each outcome and who gives the feedback: the learner, a peer, an instructor, or an automatic check. Every outcome has an assessment, and every assessment traces back to an outcome. Only then do I plan the content.
 
-## 4. Curate before creating
+## 4. Borrow first, then make it active
 
-I look for good material that already exists, in customer training, public documentation, and other teams' work, and I borrow what works. I build new content where nothing good exists, or where it needs reshaping for a different audience.
+I look for good material that already exists, in customer training, public documentation, and other teams' work, and I build new content only where it's missing or needs reshaping. Whatever the source, I plan for people to do something before I explain it, such as guessing, building, or filling in a diagram. It works for every audience I've taught, from interns to executives.
 
-## 5. Try before we teach
+## 5. Plan the work and people's time
 
-I plan delivery around active learning. People guess, build, or fill in a diagram before I explain it, and I mix delivery styles so no one sits through a lecture. It works for every audience I've taught, from interns to executives.
+I treat a learning project like any other project, with a timeline and a specific list of what I need from each expert. I give reviewers and beta testers plenty of notice, assume experts will take longer than they expect, and post regular updates so stakeholders are never surprised.
 
-## 6. Plan the work and the people's time
+## 6. Pilot, then launch with a plan
 
-I treat a learning project like any other project: a timeline, a resourcing plan, and a list of what I need from each expert. I make those requests specific, give reviewers and beta testers plenty of notice, and assume experts will take longer than they expect. I post regular updates so stakeholders are never surprised.
+I pilot with a mix of experts and beginners, because they find different problems, and testers go through the assessments the way real learners will. I test anything that gives feedback, such as an AI assistant, before release. At launch, I plan communications and find champions across the organization. I also design the delivery: expectations for managers, protected learning time, and supports around the course. Then I check whether those supports get used. For the [platform and app courses](/learning-design/platform-and-app-courses/), the peer sessions and expert help I'd planned saw little engagement.
 
-## 7. Pilot, then launch with a plan
+## 7. Measure and maintain
 
-I pilot with a mix of experts and beginners, because they find different problems, and I let testers go through the assessments the way real learners will. I split the content into chunks so no one spends too long giving feedback. I collect notes as they go, a survey, and assessment results, and I test anything that gives feedback, such as an AI assistant, before release. For launch, I plan communications, find champions across the organization, and design the delivery too: expectations for managers, protected learning time, and the supports around the course. I also check whether those supports get used. For the [platform and app courses](/learning-design/platform-and-app-courses/), the peer sessions and expert help I'd planned saw little engagement.
+After launch, I collect metrics and feedback, and I keep reminding people the program exists. I plan for maintenance too, with a regular review cadence and clear signals for when something needs refreshing or retiring. Before changing a course for its next run, I keep a copy of the current version so I can compare what changed with how learners did. A good design should last, so I update modules instead of rebuilding programs.
 
-## 8. Measure, maintain, and learn
+## 8. Use AI where it helps scale
 
-After launch, I collect metrics and feedback, and I keep reminding people the program exists. I close a project with a retrospective, a report for stakeholders, and a playbook so it's easy to run again. I also plan for maintenance: a regular review cadence, a backlog of known updates, and clear signals for when something needs refreshing or retiring. Before changing a course for its next run, I keep a copy of the last version, so I can compare what changed with how learners did. A good design should last, so I change modules instead of rebuilding programs.
-
-## 9. Use AI where it helps scale
-
-AI can give feedback on practice exercises, tailor a guide to each executive, and review a design document against these standards. I use it for jobs that don't scale by hand, and I keep the people and the design decisions at the center.
+AI can give feedback on practice exercises, tailor a guide to each executive, and review a design document against these standards. I use it for jobs that don't scale by hand, and I keep people and design decisions at the center.
 
 ## See also
 
