@@ -16,7 +16,7 @@ group: "Educational games"
 
 ## The challenge
 
-A senior Platform leader wanted all Platform developers to have a baseline understanding of Kubernetes. The audience was broader than engineers, so the training also had to work for colleagues without a technical background.
+A senior engineering leader wanted every developer in their organization to have a baseline understanding of Kubernetes. The audience was broader than engineers, so the training also had to work for colleagues without a technical background.
 
 I proposed a story-game format and prototyped it from my own research. The owner and the build plan were in place within a week, and an enablement engineer joined me to build it.
 
@@ -35,7 +35,7 @@ I proposed a story-game format and prototyped it from my own research. The owner
 
 **Facts before decisions.** Real Kubernetes terms are named and defined, and a player can ask the guide to explain at any time. Scenes give the facts before asking for a decision. Practice questions use options built on real misconceptions. Metaphors appear only in optional scenes, where they help an idea land, and never carry a clue or an instruction.
 
-**Nothing is graded in the game.** Progress saves after every scene, and players level up through ranks as they pass challenges. The record of learning is a final quiz on the learning platform. Anyone who already knows Kubernetes can skip the game and take the quiz.
+**Nothing is graded in the game.** Progress saves after every scene, and players level up through ranks as they pass challenges. The record of learning is a final quiz in the company's learning system. Anyone who already knows Kubernetes can skip the game and take the quiz.
 
 ## How I used AI
 
@@ -45,9 +45,9 @@ I pointed an AI coding assistant at the code and papers from my PhD research on 
 
 **Guidelines for the story and the learning.** The framework includes an authoring guide, and it marks the steps that stay with a person: choosing what the story teaches, judging whether the facts are accurate, and deciding whether the result is any good. Playtesting added more rules, such as never letting a joke carry a clue, and writing directions to the narrator as instructions, so it doesn't read them aloud as facts in the story.
 
-**The result.** Given that structure and those guidelines, the assistant wrote a pretty good story. Because each scene is a separate piece, we could keep editing it well afterward, a scene at a time.
+**The result.** Given that structure and those guidelines, the assistant wrote a story that held together. The cast, the setting, and the rules for what exists at each stage stayed consistent from chapter to chapter, and simulated players reached the ending every time. Because each scene is a separate piece, we could keep editing it well afterward, a scene at a time. A colleague partway through the game wrote, "Great job on the story and interaction."
 
-**The program decides, and the AI narrates.** A small program tracks the player's state, the order of scenes, and the ranking of optional scenes, and it prints the parts of the game that aren't story. The assistant narrates the scenes on top of that. In early playtests the narrator improvised layout and sometimes leaked its own instructions. Each time, we moved that decision into the program, so the structure of the learning experience stays fixed and checkable. A simulator also plays a story many times and reports its pacing.
+**The program decides, and the AI narrates.** A small program tracks the player's state, the order of scenes, and the ranking of optional scenes, and it prints the parts of the game that aren't story. The assistant narrates the scenes on top of that. In my original research engine, I had to write every scene and line of dialogue by hand. Here I can mix the two: the assistant can generate scene text where I allow it, but the structure never depends on it. In early playtests the narrator improvised layout and sometimes leaked its own instructions. Each time, we moved that decision into the program, so the structure of the learning experience stays fixed and checkable. A simulator also plays a story many times and reports its pacing.
 
 ## Making it reusable
 

@@ -39,7 +39,7 @@ I need two kinds of evidence. The first is whether the learning experience taugh
 
 ## 8. Use AI to help, not to author
 
-AI should never be the content creator or control the narrative structure of a learning experience. The subject matter expert and I own that. I almost always write the content by hand first, and at the very least I define the structure myself. I use AI for the supporting work: researching, reviewing a draft, consolidating information, giving feedback on practice exercises, and checking a design document against these standards. It's a tool for jobs that don't scale by hand, not a storyteller.
+AI should never be the content creator or control the narrative structure of a learning experience. The subject matter expert and I own that. I almost always write the content by hand first, and at the very least I define the structure myself. For one project, a [Kubernetes learning game](/learning-design/goodbye-old-faithful/), I gave the AI a researched structure and detailed guidelines and let it draft the prose inside them. I still decided what the game teaches and checked the facts. I use AI for the supporting work: researching, reviewing a draft, consolidating information, giving feedback on practice exercises, and checking a design document against these standards. It's a tool for jobs that don't scale by hand, not a storyteller.
 
 ## See also
 
