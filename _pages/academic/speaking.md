@@ -53,6 +53,8 @@ I am an enthusiastic and experienced public speaker. If you'd like a talk to get
 
 Carmichael, G. **A guild-based delivery model for continuing education in the workplace.** *Canadian Network for Innovation in Education 2021 Conference*, 2021.
 
+Carmichael, G. **More than a Bootcamp, Less than a Degree: A One-Year Program to Retrain Industry Employees as Developers**. *ACM SIGCSE Technical Symposium on Computer Science Education*, 2019. Lightning talk. \[[session](https://whova.com/embedded/session/sigcs_201902/501730/)\]
+
 Carmichael, G., Compton, K., Gee, E., Smith, G., Stewart-Gardiner, C. **New Perspectives on Gender-Inclusive Game Design**. *Grace Hopper Celebration of Women in Computing*, 2014. Panel (names alphabetical).
 
 Carmichael, G., Villanueva-Rosales, N. **How to Start a "WISE" Group (and Keep it Alive!)**. *Ontario Celebration of Women in Computing*, 2010.

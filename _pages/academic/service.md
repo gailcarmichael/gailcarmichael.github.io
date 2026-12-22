@@ -22,7 +22,7 @@ Service, volunteering, and leadership roles from my student years onward.
 ## Industry Service and Volunteering
 
 - Women of Cisco Canada, communications co-lead on the board (2024–present)
-- Women in Products and Technology employee community at Splunk / Cisco: events committee co-lead, International Women's Day mentoring program, and two virtual LEGO workshops (2024–2025)
+- Women's employee community in Products and Technology at Splunk / Cisco: events committee co-lead, International Women's Day mentoring program, and two virtual LEGO workshops (2024–2025)
 - Workshops on algorithms and programming for a women's employee group at Splunk (2024)
 - Speed mentor, International Girls in ICT Day (2025)
 - Contributor to the NCWIT Aspirations in Computing awards committee, which brought the award to Canada (2019)
@@ -38,7 +38,7 @@ Service, volunteering, and leadership roles from my student years onward.
 
 ## Conference Leadership and Reviewing
 
-- [Engage CS Edu](https://www.engage-csedu.org/), Reviewer
+- [Engage CS Edu](https://www.engage-csedu.org/), Reviewer (2018–2019)
 - [Grace Hopper Celebration of Women in Computing](http://gracehopper.org/), Online Communities Committee (2010, 2015, 2016)
 - [Grace Hopper Celebration of Women in Computing](http://gracehopper.org/), Scholarship Reviewer (2014, 2015, 2016)
 - [Grace Hopper Celebration of Women in](http://gracehopper.org/) [Computing](http://gracehopper.org/), Co-Chair for Communities Committee (2012, 2013, 2014)
