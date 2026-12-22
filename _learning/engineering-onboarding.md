@@ -63,7 +63,7 @@ I also worked out how to run the program on the company's internal learning plat
 
 ## Delivering it, and growing it
 
-The first release launched in the first week of November 2022, about five months after I started. A second release followed soon after, and an intern bootcamp in January 2023. Since then, the program has kept growing and changing:
+The first release launched in the first week of November 2022, about five months after I started. A second release followed soon after, and an intern bootcamp in January 2023. Since then, more than 1,200 engineers have gone through the program, in more than 25 live and self-paced cohorts, and it has kept growing and changing:
 
 - **Interns.** I built a track on the learning platform for summer intern onboarding, using sections and scheduled tracks, and used it for four scheduled cohorts. I've also taught in person and virtually for intern programs, and improved the in-person experience with a colleague.
 - **International cohorts.** I made a self-paced version of the program, with its own communication plan, for new engineers at an international site. The feedback from the first cohorts was positive.
