@@ -7,7 +7,7 @@ nav_title: "How I design learning"
 group: "Approach"
 description: "The process I use to design technical enablement, from research to ongoing maintenance."
 ---
-My [teaching philosophy](/learning-design/philosophy/) explains what I believe about how people learn. This page covers what I do about it. These are the steps I follow whether I'm designing a week-long bootcamp, a self-paced course, or training for a new process. I adjust how much of each step I do to the size of the project, but I never skip the first few.
+My [teaching philosophy](/learning-design/philosophy/) explains what I believe about how people learn. This page covers what I do about it. These are the steps I follow whether I'm designing a week-long bootcamp, a self-paced course, or training for a new process. I scale how much of each step I write down to the size of the project, but I always capture the learning outcomes.
 
 ## 1. Understand the problem and the people
 
@@ -19,7 +19,7 @@ I propose a high-level design or strategy to stakeholders and get their feedback
 
 ## 3. Start from outcomes, then assessments
 
-I write down what learners should be able to do, as a few observable outcomes. When it helps, I tag each outcome with the level of mastery I expect: familiarity, usage, or assessment. Then, before planning any content, I decide how learners will prove each outcome, and who gives the feedback: the learner, a peer, an instructor, or an automatic check. Every outcome gets an assessment, and every assessment traces back to an outcome. Only then do I list the key takeaways and plan content.
+I write down what learners should be able to do, as a few observable outcomes. I also decide what level of mastery each one needs: *familiarity* (understanding a concept or reading code), *usage* (applying it, such as writing code), or *assessment* (weighing trade-offs and justifying a choice). Those levels come from computing curriculum standards, and they tell me how to word the outcome and what to ask learners to do. Then, before planning any content, I decide how learners will prove each outcome, and who gives the feedback: the learner, a peer, an instructor, or an automatic check. Every outcome gets an assessment, and every assessment traces back to an outcome. Only then do I list the key takeaways and plan content.
 
 ## 4. Curate before creating
 
@@ -35,11 +35,11 @@ I treat a learning project like any other project: a timeline, a resourcing plan
 
 ## 7. Pilot, then launch with a plan
 
-I pilot with a mix of experts and beginners, because they find different problems. I collect notes, a survey, and assessment results, and I test anything that gives feedback, such as an AI assistant, before release. For launch, I plan communications, find champions across the organization, and design the delivery too: expectations for managers, protected learning time, and the supports around the course. I also check whether those supports get used. For the [platform and app courses](/learning-design/platform-and-app-courses/), the peer sessions and expert help I'd planned saw little engagement.
+I pilot with a mix of experts and beginners, because they find different problems, and I let testers go through the assessments the way real learners will. I split the content into chunks so no one spends too long giving feedback. I collect notes as they go, a survey, and assessment results, and I test anything that gives feedback, such as an AI assistant, before release. For launch, I plan communications, find champions across the organization, and design the delivery too: expectations for managers, protected learning time, and the supports around the course. I also check whether those supports get used. For the [platform and app courses](/learning-design/platform-and-app-courses/), the peer sessions and expert help I'd planned saw little engagement.
 
 ## 8. Measure, maintain, and learn
 
-After launch, I collect metrics and feedback, and I keep reminding people the program exists. I close a project with a retrospective, a report for stakeholders, and a playbook so it's easy to run again. I also plan for maintenance: a regular review cadence, a backlog of known updates, and clear signals for when something needs refreshing or retiring. A good design should last, so I change modules instead of rebuilding programs.
+After launch, I collect metrics and feedback, and I keep reminding people the program exists. I close a project with a retrospective, a report for stakeholders, and a playbook so it's easy to run again. I also plan for maintenance: a regular review cadence, a backlog of known updates, and clear signals for when something needs refreshing or retiring. Before changing a course for its next run, I keep a copy of the last version, so I can compare what changed with how learners did. A good design should last, so I change modules instead of rebuilding programs.
 
 ## 9. Use AI where it helps scale
 
