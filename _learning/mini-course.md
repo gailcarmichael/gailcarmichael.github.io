@@ -25,7 +25,7 @@ I designed a week-long mini-course for grade eight girls as part of Carleton Uni
 
 I taught a mini-course as part of the [Enrichment Mini-Course Program](http://www.carleton.ca/emcp/) at Carleton University during the first week of May 2008 for 5 days, 5 hours per day. I taught more or less the same course from 2009-2012, and 2014-2015.
 
-### About the Program
+### About the program
 
 [From Carleton's EMCP web site](http://www2.carleton.ca/emcp/about/):
 
@@ -41,13 +41,13 @@ Following is the 2009 version of my course description:
 
 My goal is that by offering a course just for female students, perhaps more will take the chance and see what it's about. I suspect that if the course was open to anyone (and I should point out that there *is* a games course for boys as well), then many girls would be too intimidated to show up. Indeed, despite the fact that they have had a female instructor, only one or two girls had signed up for previous open game-related courses offered.
 
-### Course Content
+### Course content
 
 You can view [slides from the course and related materials](/mini-course/).
 
 (A special shout-out goes to [CS Unplugged](http://csunplugged.com/), whose material I used for several activities in my course. These activities are a wonderful way to teach difficult topics in a fun and engaging way.)
 
-### More Information
+### More information
 
 A paper has been published in ACM's Special Interest Group on Computer Science Education ([SIGCSE](http://www.sigcse.org/))'s newsletter, *inroads*. The paper [can be found in ACM's Digital Library](http://portal.acm.org/citation.cfm?id=1473233&jmp=cit&coll=portal&dl=ACM&CFID=14101663&CFTOKEN=44345549#CIT), or you can read [my submitted copy](/sites/default/files/GirlsComputerScienceGames.pdf).
 

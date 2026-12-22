@@ -23,7 +23,7 @@ I created a two-part course for beginners to learn programming using Python, whe
 
 The goal of the course is to give participants a basic understanding of four key concepts in programming: variables, conditionals, iteration, and functions.  The first session uses [Python's turtle module](https://docs.python.org/3/library/turtle.html) to give a visual context to the concepts, and the second session reinforces these concepts by building up a simple text adventure game.  In both sessions, lots of time to try small challenges and experiment is given in between relatively short bursts of instruction.
 
-## Course Outline
+## Course outline
 
 ### Day 1: Turtle Graphics
 
@@ -57,7 +57,7 @@ The goal of the course is to give participants a basic understanding of four key
 - Putting it All Together
   - Game Loop
 
-## Course Materials
+## Course materials
 
 An updated version of Day 1 is available on [my Go Code Girl course page](/gocodegirl/).
 
@@ -65,7 +65,7 @@ An updated version of Day 1 is available on [my Go Code Girl course page](/gocod
 
 Welcome to [Learn to Program With Python](http://www.meetup.com/Girl-Develop-It-Ottawa/events/185624792/), hosted by Girl Develop It Ottawa!
 
-### Day 1: Drawing With Turtles
+### Day 1: Drawing with turtles
 
 [Download the slides](/sites/default/files/LearnToProgramWithPython-Day1_0.pdf).
 
@@ -73,7 +73,7 @@ Welcome to [Learn to Program With Python](http://www.meetup.com/Girl-Develop-It-
 
 [Download the slides](/sites/default/files/LearnToProgramWithPython-Day2.pdf).
 
-### Python Resources
+### Python resources
 
 Check out these interactive online tutorials:
 

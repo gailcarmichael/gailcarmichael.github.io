@@ -27,7 +27,7 @@ I led the transformation of this course from one that focused on using software 
 
 > An introduction to computational thinking and its applications to the arts and social sciences. Students will gain computational thinking skills by exploring data representation, basic programming concepts, a selection of algorithms, and advanced usage of software packages for the arts and social sciences.
 
-## Learning Objectives
+## Learning objectives
 
 By the end of the course, students will:
 
@@ -75,7 +75,7 @@ Links in the below topic list are for class slides.  Students also have access t
 7.  Miscellaneous applications of computational thinking / Python
     1.  E.g. PyschoPy, RenPy, etc
 
-## Assignment Topics
+## Assignment topics
 
 1.  Computer science, computational thinking, binary numbers
 2.  Image and text representation, first Python turtle program

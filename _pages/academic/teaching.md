@@ -17,7 +17,7 @@ All of these were at the [School of Computer Science](http://www.scs.carleton.ca
 - **Contract Instructor** (Summer 2010, 2011)
 - **Teaching Assistant** (Fall 2007 – Winter 2009, Fall 2011, Fall 2012 – Winter 2013)
 - **TA Mentor** (Fall 2009 – April 2011)
-- **Mini-Course Creator and Instructor**, Enrichment Mini-Course Program (May 2008-2012, 2014-2015)
+- **Mini-Course Creator and Instructor**, Enrichment Mini-Course Program (May 2008–2012, 2014–2015)
 - **Peer Facilitator** (September 2006 – April 2007)
 
 ## Assignment details

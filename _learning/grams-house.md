@@ -22,13 +22,13 @@ source_nodes: [50, 52, 55, 88]
 ---
 Gram's House is a game designed to encourage middle school girls to see computer science in a new, positive light as well as learn real computer science skills through story and puzzle-based gameplay.
 
-## The Concept
+## The concept
 
 Computer science is still a gender-imbalanced field. Outreach efforts in the form of classroom visits, summer camps, and more appear to be helping. Inspired by this, we designed Gram’s House to reach an even larger audience of middle school girls than is possible in person.
 
 In our vision, what is needed to solve the problems of under-representation and lack of CS interest comes one step before engaging with programming: to let students understand what CS is about and what its relevance is to our society. This requires a focus on high-level principles in CS, including algorithmic thinking, rather than the low-level programming existing technologies focus on.  This coupled with a known preference for puzzle games among our target audience is why we chose to focus on puzzle games.  Showing the player how computer science can be used to make a social difference through our story is also key.
 
-## Preliminary Research Questions
+## Preliminary research questions
 
 - Changing Perceptions
 
@@ -54,7 +54,7 @@ In our vision, what is needed to solve the problems of under-representation and 
 
   - How can we design procedurally generated puzzles to ensure effective transfer of knowledge?
 
-## Core Project Team
+## Core project team
 
 A team of researchers in the United States and Canada works on the Gram's House project:
 
@@ -64,7 +64,7 @@ A team of researchers in the United States and Canada works on the Gram's House 
 - [Gillian Smith](http://sokath.com/main/), Northeastern University
 - [Casper Harteveld](http://www.northeastern.edu/casperharteveld/), Northeastern University
 
-## NSF AISL Pathways Grants for Story and PCG (2014-2016)
+## NSF AISL Pathways grants for story and PCG (2014–2016)
 
 In August 2014, we received two NSF Pathways grants from the [Advancing Informal STEM Learning](http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14555) program.
 
@@ -74,11 +74,11 @@ The second, "[GrACE: A Procedurally Generated Puzzle Game to Stimulate Mindful a
 
 More information about both projects is on the [Gram's House website](http://northeastern.edu/gramshouse).
 
-## Pilot Project (2012)
+## Pilot project (2012)
 
 A pilot project led by [Carolee Stewart](http://www.kean.edu/~cstewart/) at Kean University was funded for Summer - Fall 2012. The research team developed a new set of mini-games using Game Maker, to be compared with the previously developed game prototype described below.  Both versions were tested with middle school students to see how effective the game concept is at putting CS in a positive light and teaching CS skills.  The study showed that girls both improved their perception of computer science and increased their skills after playing the games, and that they particularly enjoyed being able to customize the Game Maker version to their own liking.
 
-## Early Prototype Game (2010-2011)
+## Early prototype game (2010–2011)
 
 I and three other team members (Jacob Agar, Jamie Madill, and Matthew Shelley) originally designed Gram's House together. It began as a prototype for Microsoft's Imagine Cup competition, and we submitted the first demo version in March 2011.
 
@@ -86,7 +86,7 @@ The game did not make it through the first round of the competition, but I knew 
 
 [Download the demo program](/sites/default/files/GramsHouse.zip) (zipped) and play the demo version of the game for yourself (Windows only).  You may need to download and install the [XNA Framework](http://www.microsoft.com/en-ca/download/details.aspx?id=20914) and [.NET Framework](http://www.microsoft.com/en-ca/download/details.aspx?id=17851).
 
-### Demo Resources
+### Demo resources
 
 Original artwork by Jonathan Demers and Nicole Will, used with permission.  
 Original background music by Shannon Cressman, used with permission.
@@ -102,7 +102,7 @@ Personal (non-commercial) sound effects from The Recordist.
 
 ------------------------------------------------------------------------
 
-### Related Publications
+### Related publications
 
 Gee, E. Tran, K. Stewart, C. Carmichael, G., Hopping, L. **The role of story in computer science games for girls**.  *Proceedings of the Games, Learning and Society Conference 11*, 2015.
 
@@ -112,7 +112,7 @@ Harteveld, C., Smith, G.S., Carmichael, G., Gee, E., & Stewart, C.  **A Design-F
 
 Stewart-Gardiner, C., Carmichael, G., Latham, J., Lozano, N., Greene, J. **Influencing Middle School Girls to Study Computer Science Through Educational Computer Games**.  In *Journal of Computing Sciences in Colleges*, 2013.
 
-### Related Presentations
+### Related presentations
 
 Carmichael, G., Gee, E., Smith, G., Stewart-Gardiner, C. **New Perspectives on Gender-Inclusive Game Design**. *Grace Hopper Celebration of Women in Computing*, 2014. (panel, names alphabetical)
 

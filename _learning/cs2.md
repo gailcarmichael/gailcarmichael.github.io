@@ -33,7 +33,7 @@ The objective of the course is to have students become proficient in Java, so th
 
 We have had enough success with this design to continue it with larger groups of students in Winter 2015.  The next fall's cohort of systems programming students was meant to show whether the design better prepared them for what comes next.
 
-## Learning Objectives
+## Learning objectives
 
 By the end of the course, the successful student will be able to:
 
@@ -94,7 +94,7 @@ Some of the course is based on the progression of Think Like a Programmer, and s
   - Model-View-Controller
 - Solving Problems With Recursion
 
-## Notes and Code
+## Notes and code
 
 The most recent version of notes and code [can be found on GitHub](http://github.com/gailcarmichael/course-designs/tree/master/CS2).  Please note that I did not include code examples based on those found in Think Like a Programmer.
 

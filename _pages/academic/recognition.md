@@ -24,12 +24,12 @@ source_nodes: [8, 43, 49, 53, 54, 58, 65, 66, 67, 84, 87, 98, 99]
 ---
 See also [Media attention](/academic/recognition/media/), for coverage of my work in the press and online.
 
-## Industry Recognition
+## Industry recognition
 
 - Living our Values: Innovation, Splunk (2025)
 - Nominated for Living our Values: Innovation, Splunk (2024)
 
-## Leadership Recognition
+## Leadership recognition
 
 - Celebrate HER Honoree (2012)
 - Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science ([finalists](http://nicolchallenge.ca/final-results/), [my blog post](http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html))
@@ -41,34 +41,34 @@ See also [Media attention](/academic/recognition/media/), for coverage of my wor
 ## Teaching
 
 - Faculty of Science Excellence in Teaching Award, Carleton University (2013)
-- School of Computer Science TA Excellence Award, Carleton University (2011-2012)
+- School of Computer Science TA Excellence Award, Carleton University (2011–2012)
 - Nominated for the Outstanding TA Award (2012), for TA work on the third-year 3D graphics game development course
 
 ## Scholarships
 
 ### PhD
 
-- NSERC Post Graduate Scholarship Doctoral (2009-2011)
-- Carleton University Domestic Tuition Doctoral (2009-2013)
-- Carleton University Departmental Scholarship (2009-2013)
+- NSERC Post Graduate Scholarship Doctoral (2009–2011)
+- Carleton University Domestic Tuition Doctoral (2009–2013)
+- Carleton University Departmental Scholarship (2009–2013)
 - Google Anita Borg Canada Scholar Finalist (2009)
 
 ### Masters
 
 - Google Anita Borg Canada Scholar Finalist (2008)
-- NSERC Canada Postgraduate Scholarship M Extension (2008-2009)
-- NSERC Canada Graduate Scholarship M (CGS M) (2007-2008)
-- Carleton University Domestic Tuition Masters (2007-2009)
-- Carleton University Departmental Scholarship (2007-2009)
+- NSERC Canada Postgraduate Scholarship M Extension (2008–2009)
+- NSERC Canada Graduate Scholarship M (CGS M) (2007–2008)
+- Carleton University Domestic Tuition Masters (2007–2009)
+- Carleton University Departmental Scholarship (2007–2009)
 
 ### Undergraduate
 
-- Nortel Networks Entrance Scholarship (2002-2007)
+- Nortel Networks Entrance Scholarship (2002–2007)
 - NSERC Industrial Undergraduate Student Research Award (2004, 2006)
 - CIPS Ottawa Section Scholarship (2003, 2005)
 - David A. Thomas Scholarship in Computer Science (2004)
 
-## Academic Awards
+## Academic awards
 
 - Undergraduate Senate Medal for Outstanding Academic Achievement (2007)
 - Governor General Bronze Academic Medal (2002)

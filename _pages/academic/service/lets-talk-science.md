@@ -35,7 +35,7 @@ In 2009, I organized another physics activity on lenses and mirrors and did anot
 
  
 
-## Chemistry Magic Show Photos
+## Chemistry magic show photos
 
 [Check out the whole set on Flickr.](http://www.flickr.com/photos/gailcarmichael/sets/72157616456310317/)
 

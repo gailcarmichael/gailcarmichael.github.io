@@ -11,13 +11,13 @@ group: "Selected details"
 generated: true
 source_nodes: [30]
 ---
-Several years ago, there was a Women in Science and Engineering, or WISE, group at Carleton University. For whatever reason, it quietly disappeared. In the 2007-2008 school year, four girls worked to bring it back, and asked me to join the team to help.
+Several years ago, there was a Women in Science and Engineering, or WISE, group at Carleton University. For whatever reason, it quietly disappeared. In the 2007–2008 school year, four girls worked to bring it back, and asked me to join the team to help.
 
 By the end of the year, the group had held several successful events, including talks on working in research for the government, and how to balance having a family while in academia. We had good attendance, and lots of great suggestions for what would be most useful next year.
 
 Our group grew rapidly and was receiving a lot of attention. You can learn more about us (including past events) on our [official website](http://www.carleton.ca/wise) and [blog](http://cuwise.blogspot.com).
 
-## Building an Identity
+## Building an identity
 
 During the summer of 2008, we worked on building our identity in time for the start of the school year in September. I designed a logo that has two versions for use in particular scenarios.
 
@@ -37,7 +37,7 @@ Next, CU-WISE needed a Mission and Vision statement. I helped narrow down our se
 
 We also created a set of outreach giveaways for middle and high school girls, such as fun buttons and postcards explaining what life in science and engineering is all about.
 
-## Executives and Officers
+## Executives and officers
 
 In the beginning, I did not have a specific role - I was a "Jill of All Trades" Executive because of my previous student society experience and graphics abilities. I was able to encourage use of several Google Apps (docs, calendar, etc) to help keep us organized, and offered much insight into planning events and the like.
 
@@ -45,7 +45,7 @@ I also encouraged the other girls to consider attending the 2008 edition of the 
 
 After the conference, we decided we needed to restructure CU-WISE and bring more women closer to the executives. We were starting to need the extra help. I became the new Internal Affairs Executive, who takes care of everything related to our current members. Other positions became External Affairs Executive, Planning Executive, Financial Executive, and Virtual Communications. We also found several Officers to help with outreach, advertising, fundraising, event planning, and blogging.
 
-## Conference Talks
+## Conference talks
 
 Fellow executive Barbora Dej and I attended NCWIE (National Conference on Women in Engineering) in November, 2008, to speak about how to start your own group like CU-WISE.  Our audience was very receptive, and some said it was the best facilitated talk they had ever attended.
 

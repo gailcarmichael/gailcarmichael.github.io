@@ -11,7 +11,7 @@ group: "Selected details"
 generated: true
 source_nodes: [32]
 ---
-I was involved with the Carleton Computer Science Society, or CCSS, from my second year of university until I graduated. In the beginning I simply volunteered my time to supervise the office where course notes and snacks were sold; during my last school year (2006-2007) I served as president.
+I was involved with the Carleton Computer Science Society, or CCSS, from my second year of university until I graduated. In the beginning I simply volunteered my time to supervise the office where course notes and snacks were sold; during my last school year (2006–2007) I served as president.
 
 This section outlines some of my best accomplishments as president.
 
@@ -19,7 +19,7 @@ This section outlines some of my best accomplishments as president.
 
 In the summer of 2006, I came up with the idea of providing something similar to the survival guide provided by [Carleton Ombuds Services](http://www.carleton.ca/ombuds/), but geared specifically for computer science students. I wanted to cover some fun topics like the top five things to do before you graduate (such as attend a geeky conference), as well as some relevant serious information including tips on spending less money and how to succeed academically.
 
-The first edition was the [2006-2007 version](/sites/default/files/CS-SurvivalGuide.pdf). Plans to expand for the next edition are in the works, including a budget for providing printed copies to new students during academic orientation. After graduating, I continued maintain the guide for a few years (here is the [2008-2009 edition](/sites/default/files/CS-SurvivalGuide-2008-2009.pdf)).
+The first edition was the [2006–2007 version](/sites/default/files/CS-SurvivalGuide.pdf). Plans to expand for the next edition are in the works, including a budget for providing printed copies to new students during academic orientation. After graduating, I continued maintain the guide for a few years (here is the [2008–2009 edition](/sites/default/files/CS-SurvivalGuide-2008-2009.pdf)).
 
 ## Identity
 
@@ -29,7 +29,7 @@ A quick example of our look:
 
 ![](/sites/default/files/ccss-06.png)
 
-## New CCSS Web Site
+## New CCSS website
 
 The executive's communications liaison (vp external), [Christian](http://www.haz.ca/), updated the back end of the CCSS web site, switching to the Joomla! content management system (the website has changed several times since then). The switch afforded us the opportunity to create content beyond the existing forums. I worked hard to put together a coherent site that students could really use.
 
@@ -46,7 +46,7 @@ The site contained the following:
 - An anonymous feedback service where students can give praise or criticism to professors, passed onto the director of computer science without repercussion
 - Forums for general and course discussions
 
-## Academic Orientation
+## Academic orientation
 
 During Frosh Week at Carleton, there is one day reserved for academic orientation with your faculty and department. In the fall of 2006, the society wanted to provide some fun activities for the incoming computer science students to help them meet fellow classmates and learn more about the society.
 
@@ -54,7 +54,7 @@ The society spoke to the audience of the School of Computer Science's introducto
 
 After lunch, we offered a tour of campus from a computer science student's perspective, and then gave two choices of activities to those interested. The first was a programming contest, the second a scavenger hunt. Both events offered prizes to the top performers.
 
-## High Tech Job Workshop
+## High-tech job workshop
 
 This is an event that I started in 2006 with a general tips and advice evening for computer science students. The inspiration for the content came from the fact that the required co-op classes tend to be better suited to arts and business students than to students looking for work in high tech.
 

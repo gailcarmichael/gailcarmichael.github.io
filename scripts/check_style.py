@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILES = (glob.glob(f"{ROOT}/_pages/**/*.md", recursive=True) + glob.glob(f"{ROOT}/_learning/*.md")
          + glob.glob(f"{ROOT}/*.md") + glob.glob(f"{ROOT}/_includes/*.html") + glob.glob(f"{ROOT}/_layouts/*.html")
          + glob.glob(f"{ROOT}/_data/*.yml") + [f"{ROOT}/_config.yml"])
-SKIP_DIRS = ("/redirects/", "/teaching/feedback.md", "/learning-design/feedback.md")   # feedback = participants' own words
+SKIP_DIRS = ("/redirects/", "/learning-design/outreach-feedback.md", "/learning-design/enablement-feedback.md", "/learning-design/teaching-feedback.md")   # feedback = participants' own words
 LOOSE = "--loose" in sys.argv
 LOOSE_PAT = re.compile(r"(?:^|[ (])([\w'’-]+(?: [\w'’-]+){0,3}), ([\w'’-]+(?: [\w'’-]+){0,3}) (and|or) ([\w'’-]+)")
 PAT = re.compile(r", ([^,.;:!?\n()\[\]]{2,50}?) (and|or) (?=[^,\n]{1,60}(?:[.;:!?)]|$| \())")

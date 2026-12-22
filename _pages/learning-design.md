@@ -47,6 +47,6 @@ description: "Courses, games, and outreach programs I have designed and taught."
 ## Feedback
 <ul class="cards">
   <li><a href="/learning-design/enablement-feedback/"><strong>Technical enablement feedback</strong></a><br>What engineers, interns, and employees said about the onboarding, workshops, and courses I have designed and taught.</li>
-  <li><a href="/learning-design/feedback/"><strong>Outreach feedback</strong></a><br>What students, camp counselors, and supervisors said about my outreach workshops, camps, and mini-course.</li>
+  <li><a href="/learning-design/outreach-feedback/"><strong>Outreach feedback</strong></a><br>What students, camp counselors, and supervisors said about my outreach workshops, camps, and mini-course.</li>
   <li><a href="/learning-design/teaching-feedback/"><strong>Teaching feedback</strong></a><br>What students and teaching assistants said about my university courses and my work as a TA mentor.</li>
 </ul>

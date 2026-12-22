@@ -67,7 +67,7 @@ The design has kept evolving since that paper. According to the program's [websi
 
 Ten years after launch, Dev Degree is still running and still welcoming new cohorts, which I'm very proud of. It has expanded to York University, and for a time it also ran online with Dominican University of California. Shopify reports that its first graduates, who finished in 2020, [accepted full-time positions](https://shopify.engineering/dev-degree-behind-the-scenes) within six months.
 
-## Feedback
+## What people said
 
 A former Dev Degree student wrote to me years later:
 

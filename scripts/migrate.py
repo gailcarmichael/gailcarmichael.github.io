@@ -76,8 +76,8 @@ PAGES = [
       parts=[("main","24"),("tail","34","<h2>TA Mentor Workshops</h2>",0)],
       post=[(r"as \[TA Mentor\]\([^)]*\)", "as TA Mentor")]),
  # ---- Learning Design Portfolio: philosophy and outreach feedback (moved from the teaching section)
- dict(dest="/learning-design/philosophy/", kind="page", title=None, section="learning", sec_order=2, nav="Teaching philosophy", parts=[("main","39")]),
- dict(dest="/learning-design/feedback/", kind="page", title="Outreach Feedback", section="learning", sec_order=45, nav="Outreach feedback", group="Outreach and workshops", no_redirects=True,
+ dict(dest="/learning-design/philosophy/", kind="page", title=None, section="learning", sec_order=2, group="Approach", nav="Teaching philosophy", parts=[("main","39")]),
+ dict(dest="/learning-design/outreach-feedback/", kind="page", title="Selected Outreach Feedback", section="learning", sec_order=51, nav="Outreach feedback", group="Feedback", no_redirects=True,
       parts=[("slice","42","<h2>Outreach</h2>","<h2>Teaching: Courses</h2>",True,0)]),
  # ---- Academic: recognition
  dict(dest="/academic/recognition/", kind="page", title="Awards and Recognition", section="recognition", sec_order=1, nav="Awards and recognition",
@@ -115,7 +115,7 @@ BODY_EDITS = {
  "60": [("re_sub", r'<p>Please see the <a[^>]*>Feedback page</a> for general commentary[^<]*</p>', "")],
  "62": [("re_sub", r'(?s)\A<p>I am the chapter lead.*?(?=<h2>Intro to Scratch)',
          '<p>I designed and taught workshops for the Ottawa chapter of <a href="http://girldevelopit.com/">Girl Develop It</a>, which offers programming classes for women.</p>\n\n')],
- "4": [("re_sub", r"(?s)(<h[1-3][^>]*>\s*Leadership\s*</h[1-3]>)", "<h2>Industry Service and Volunteering</h2>\n<ul>\n<li>Women of Cisco Canada, communications co-lead on the board (2024&ndash;present)</li>\n<li>Women&#39;s employee community in Products and Technology at Splunk / Cisco: events committee co-lead, International Women&#39;s Day mentoring program, and two virtual LEGO workshops (2024&ndash;2025)</li>\n<li>Workshops on algorithms and programming for a women&#39;s employee group at Splunk (2024)</li>\n<li>Speed mentor, International Girls in ICT Day (2025)</li>\n<li>Contributor to the NCWIT Aspirations in Computing awards committee, which brought the award to Canada (2019)</li>\n<li>Expert participant in a workshop on Canada Learning Code&#39;s K-12 computer science framework (2020)</li>\n<li>Guest session for a girls&#39; engineering camp, Virtual Ventures at Carleton University (2019)</li>\n</ul>\n\\1"),
+ "4": [("re_sub", r"(?s)(<h[1-3][^>]*>\s*Leadership\s*</h[1-3]>)", "<h2>Industry service and volunteering</h2>\n<ul>\n<li>Women of Cisco Canada, communications co-lead on the board (2024&ndash;present)</li>\n<li>Women&#39;s employee community in Products and Technology at Splunk / Cisco: events committee co-lead, International Women&#39;s Day mentoring program, and two virtual LEGO workshops (2024&ndash;2025)</li>\n<li>Workshops on algorithms and programming for a women&#39;s employee group at Splunk (2024)</li>\n<li>Speed mentor, International Girls in ICT Day (2025)</li>\n<li>Contributor to the NCWIT Aspirations in Computing awards committee, which brought the award to Canada (2019)</li>\n<li>Expert participant in a workshop on Canada Learning Code&#39;s K-12 computer science framework (2020)</li>\n<li>Guest session for a girls&#39; engineering camp, Virtual Ventures at Carleton University (2019)</li>\n</ul>\n\\1"),
        ("re_sub", r'\s*<li><a href="/extracurricular/gdiottawa">Girl Develop It! Ottawa</a>[^<]*</li>', ""),
        ("re_sub", r'\s*<li><a href="http://ngphotoclub.ca">[^<]*</a>[^<]*</li>', ""),
        ("re_sub", r'\s*<li><a href="http://sprott[^"]*">Mindtrust[^<]*</a>[^<]*</li>', ""),
@@ -155,7 +155,7 @@ BODY_EDITS = {
  "57": [("re_sub", r'(?s)(?:<p>\s*)?(?:<strong>\s*)?<a href="[^"]*processing/learngraphics2?/?">.*?</a>(?:\s*</strong>)?\.?(?:\s*</p>)?', ""),
         ("prepend", "<p><em>Note: these applets are no longer available online, because Java applets no longer run in modern browsers.</em></p>\n")],
  # Awards: fold in items that only existed as news stories (43, 49, 54, 65)
- "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n<h2>Industry Recognition</h2>\n<ul>\n<li>Living our Values: Innovation, Splunk (2025)</li>\n<li>Nominated for Living our Values: Innovation, Splunk (2024)</li>\n</ul>\n'),
+ "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n<h2>Industry recognition</h2>\n<ul>\n<li>Living our Values: Innovation, Splunk (2025)</li>\n<li>Nominated for Living our Values: Innovation, Splunk (2024)</li>\n</ul>\n'),
        ("re_sub", r"\Z", "\n<h2>Competitions</h2>\n<ul>\n<li><a href=\"http://www.greatcanadianappathon.com/\">Great Canadian Appathon</a>: 48 hour mobile game development competition, Top 15 (2011)</li>\n<li><a href=\"http://imaginecup.com/\">Microsoft Imagine Cup</a>: Game Design (2011)</li>\n<li>Computer Science Games (2007)</li>\n<li>ACM Programming Contest (2006)</li>\n</ul>\n"),
        ("replace", "<li>Celebrate HER Honoree (2012)</li>",
         "<li>Celebrate HER Honoree (2012)</li>\n\t<li>Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science (<a href=\"http://nicolchallenge.ca/final-results/\">finalists</a>, <a href=\"http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html\">my blog post</a>)</li>\n"

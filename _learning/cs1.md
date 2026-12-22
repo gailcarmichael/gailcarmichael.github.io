@@ -23,7 +23,7 @@ Our CS1 course has the following calendar description:
 
 When teaching the major and non-major section of this course, I use [Processing](http://processing.org/).  My approach is inspired by previous offerings, but reorganized according to two principles: first, that it is better to introduce the minimum number of concepts at one time so students can become used to each one before complexity is increased; and second, that it is better to introduce concepts in the context of an interesting problem instead of as a sequential laundry list of things to know.   Processing is very well suited to these principles because it is possible to make interesting and even complex programs knowing only a few concepts.  For example, students can create Pong in their fourth week, knowing only variables, functions, and if statements.
 
-## Learning Objectives
+## Learning objectives
 
 By the end of the course, the successful student will be able to:
 
@@ -67,7 +67,7 @@ For each topic after the introduction, I demonstrate the Processing example we w
 - Set Cover Problem: for loops, object references, object copying, shared data
 - Image Processing (bonus topic)
 
-### Notes and Code
+### Notes and code
 
 The most recent version of notes and code [can be found on GitHub](https://github.com/gailcarmichael/course-designs/tree/master/CS1).  Only the most important code examples are included (not small examples illustrating concepts).
 

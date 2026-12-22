@@ -7,6 +7,7 @@ redirect_from:
 section: learning
 section_order: 2
 nav_title: "Teaching philosophy"
+group: "Approach"
 generated: true
 source_nodes: [39]
 ---

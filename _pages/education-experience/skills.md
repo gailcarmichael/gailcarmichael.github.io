@@ -35,6 +35,6 @@ nav_title: "Education skills"
 
 ## Evidence and improvement
 
-**Collecting feedback and iterating** Gathering participant feedback and revising courses from it. See the [technical enablement feedback](/learning-design/enablement-feedback/), [outreach feedback](/learning-design/feedback/), and [teaching feedback](/learning-design/teaching-feedback/).
+**Collecting feedback and iterating** Gathering participant feedback and revising courses from it. See the [technical enablement feedback](/learning-design/enablement-feedback/), [outreach feedback](/learning-design/outreach-feedback/), and [teaching feedback](/learning-design/teaching-feedback/).
 
 **Research-based practice** Computer science education research, publications, and speaking. See [research](/academic/research/), [publications](/academic/publications/), and [speaking](/academic/speaking/).

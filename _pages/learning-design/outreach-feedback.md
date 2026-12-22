@@ -1,6 +1,8 @@
 ---
 title: "Selected Outreach Feedback"
-permalink: /learning-design/feedback/
+permalink: /learning-design/outreach-feedback/
+redirect_from:
+  - /learning-design/feedback/
 section: learning
 section_order: 51
 nav_title: "Outreach feedback"
@@ -28,9 +30,9 @@ From the counselors of the Girls @ Virtual Ventures camps I did my workshops in.
 
 > I found your presentation really informative. I think the game that you did really enforced what you were talking about, and ... interactive games like that are best for these age groups. The discussions are a good idea as well, because it allows the girls to expand more about what they know about computer science. *(2013)*
 
-## IBM EXITE camp supervisor
+## IBM EX.I.T.E. camp supervisor
 
-From one of the volunteer supervisors of the IBM EXITE camp for girls.
+From one of the volunteer supervisors of the IBM EX.I.T.E. camp for girls.
 
 > On Wednesday, August 11, Gail Carmichael spent the day with thirty 11 to 13 year old girls who were participating in the IBM EX.I.T.E camp. The goal of EX.I.T.E is to expose girls to information about science and technology, and the university field trip is an extremely important part of our line-up of activities. This was the first time that I attended the Carleton trip as one of the volunteer supervisors and I came away thoroughly impressed.
 

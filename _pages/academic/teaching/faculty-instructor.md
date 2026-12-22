@@ -20,7 +20,7 @@ From the undergraduate calendar:
 
 I have taught both the major and non-major sections of this course using [Processing](http://processing.org/).  [Read more about my course design](/learning-design/cs1/).
 
-## Introduction to Computer Science II (Fall 2014, Winter 2014, Winter 2015)
+## Introduction to Computer Science II (Winter 2014, Fall 2014, Winter 2015)
 
 From the undergraduate calendar:
 

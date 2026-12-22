@@ -23,7 +23,7 @@ source_nodes: [34, 62, 63, 79]
 ---
 ## Computer Science Outreach
 
-### Girls and Women
+### Girls and women
 
 Following are some of the workshops I have designed and delivered through Shopify, [CU-WISE](/academic/service/cuwise/), and other independent opportunities. (This list does not include the mini-course [mentioned here](/learning-design/mini-course/).)
 
@@ -38,13 +38,13 @@ Following are some of the workshops I have designed and delivered through Shopif
 - Computer Science and Public Key Cryptography - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2012, August 2012)
 - Intro to Scratch Programming - for [Girl Develop It Ottawa](http://www.meetup.com/Girl-Develop-It-Ottawa/) (September 2011)
 - Computer Science, Minimal Spanning Trees, and Finite State Machines - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2011, August 2011)
-- Computer Science, Finite State Machines, and Searching - for IBM E.X.I.T.E. Camp (August 2010)
+- Computer Science, Finite State Machines, and Searching - for IBM EX.I.T.E. Camp (August 2010)
 - Computer Science, Programming Languages, Cryptographic Protocols, and Image Representation - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (July 2010, August 2010)
 - Computer Science, Image Representation, and Searching - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (November 2009)
-- Women in Computer Science and Finite State Machines - for  IBM E.X.I.T.E. Camp (August 2009)
+- Women in Computer Science and Finite State Machines - for  IBM EX.I.T.E. Camp (August 2009)
 - Women in Computer Science and Finite State Machines - for [Girls @ Virtual Ventures](http://carleton.ca/vv/programs/summer-camps/) (August 2009)
 
-### General Audiences
+### General audiences
 
 - Computer Science is Everywhere! (Even Photography) - for [National Science and Technology Week](http://www.science.gc.ca/default.asp?lang=En&n=70F5D90C-1) at the [Canadian Museum of Science and Technology](http://www.sciencetech.technomuses.ca/english/index.cfm) (October 2011)
 - Connecting Computer Science to Games - for [Let's Talk Science](http://letstalkscience.ca/) (March 2011)
@@ -53,13 +53,13 @@ Following are some of the workshops I have designed and delivered through Shopif
 - Computer Science, Binary Numbers, and Cryptography - for [Let's Talk Science](http://letstalkscience.ca/) (January 2010)
 - Career Day Talk with Professor Prosenjit Bose - for Lester B Pearson High School (December 2007)
 
-### Teacher and Student Support
+### Teacher and student support
 
 - [Why Computer Science is Relevant No Matter What You are Teaching](http://compscigail.blogspot.com/2011/05/why-computer-science-is-relevant-no.html) - for Discover WISE at Carleton University (April 2011)
 - [Unlocking the Clubhouse for Women in Computing](http://compscigail.blogspot.com/2011/02/unlocking-clubhouse-for-women-in.html) - for Carleton IEEE WIE Book Club (February 2011)
 - How to Build a Women in Science/Engineering/Technology Support Group - for National Conference on Women in Engineering (November 2008)
 
-## Let's Talk Science Activities
+## Let's Talk Science activities
 
 These Let's Talk Science activities were prepared and delivered by me while I volunteered for the partnership program.  Details on these workshops as well as an article I prepared for an Aboriginal youth newsletter can be found on the extra-curricular page detailing my [volunteer time with LTS](/academic/service/lets-talk-science/).
 

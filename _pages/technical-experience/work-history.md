@@ -22,10 +22,10 @@ It is worth noting that both my [teaching](/academic/teaching/) and [research](/
 July 2015 – December 2015  
 **Software Developer**, Merchant Analytics – [Shopify](http://shopify.ca/), Ottawa, ON
 
-September 2011 - December 2011  
+September 2011 – December 2011  
 **Mobile Web Developer**, Heritage Passages Live Virtual Museum – [Carleton University](http://www.carleton.ca/), Ottawa, ON
 
-May 2007 - August 2007  
+May 2007 – August 2007  
 **Google Summer of Code Participant** – [Google](http://code.google.com/soc/2007/) / [Inkscape](http://inkscape.org/)
 
 May 2004 – December 2004, May 2006 – September 2006  

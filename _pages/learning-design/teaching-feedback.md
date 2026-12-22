@@ -8,7 +8,7 @@ section_order: 52
 nav_title: "Teaching feedback"
 group: "Feedback"
 ---
-A selection of comments from students and teaching assistants at Carleton University. They are exactly as written, shortened only where marked with an ellipsis. For feedback on my technical enablement and outreach work, see the [technical enablement feedback](/learning-design/enablement-feedback/) and [outreach feedback](/learning-design/feedback/).
+A selection of comments from students and teaching assistants at Carleton University. They are exactly as written, shortened only where marked with an ellipsis. For feedback on my technical enablement and outreach work, see the [technical enablement feedback](/learning-design/enablement-feedback/) and [outreach feedback](/learning-design/outreach-feedback/).
 
 ## Students in my courses
 
