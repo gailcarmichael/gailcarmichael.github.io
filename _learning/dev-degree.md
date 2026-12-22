@@ -6,7 +6,7 @@ category: enablement
 list_page: false
 order: 4
 featured: true
-featured_order: 1
+featured_order: 3
 section: learning
 section_order: 8
 nav_title: "Dev Degree at Shopify"

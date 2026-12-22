@@ -12,9 +12,12 @@ title: Home
     <h2><a href="/learning-design/">Learning Design Portfolio</a></h2>
     <p>Courses, educational games, and outreach programs I have designed and taught.</p>
     <ul>
-      <li><a href="/learning-design/#academic-courses-and-programs">Courses and programs</a></li>
+      <li><a href="/learning-design/how-i-design-learning/">How I design learning</a></li>
+      <li><a href="/learning-design/#industry-enablement">Industry enablement</a></li>
       <li><a href="/learning-design/#educational-games">Educational games</a></li>
+      <li><a href="/learning-design/#academic-courses">Academic courses</a></li>
       <li><a href="/learning-design/#outreach-and-workshops">Outreach and workshops</a></li>
+      <li><a href="/learning-design/#feedback">Feedback</a></li>
     </ul>
   </div>
   <div class="panel">
@@ -31,17 +34,19 @@ title: Home
     <ul>
       <li><a href="/technical-experience/work-history/">Work history</a></li>
       <li><a href="/technical-experience/skills/">Technical skills</a></li>
-      <li><a href="/technical-experience/projects/">Selected projects</a></li>
+      <li><a href="/technical-experience/projects/">Early coursework projects</a></li>
     </ul>
   </div>
   <div class="panel">
     <h2><a href="/academic/research/">Academic</a></h2>
-    <p>The research, publications, and teaching behind my approach to learning.</p>
+    <p>The research, publications, teaching, and service behind my approach to learning.</p>
     <ul>
       <li><a href="/academic/research/">Research</a></li>
       <li><a href="/academic/publications/">Publications</a></li>
       <li><a href="/academic/teaching/">Teaching</a></li>
       <li><a href="/academic/speaking/">Speaking</a></li>
+      <li><a href="/academic/service/">Service and leadership</a></li>
+      <li><a href="/academic/recognition/">Awards and recognition</a></li>
     </ul>
   </div>
 </section>

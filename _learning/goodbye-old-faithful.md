@@ -5,7 +5,8 @@ layout: case-study
 category: games
 list_page: false
 order: 0
-featured: false
+featured: true
+featured_order: 1
 summary: "A text adventure, played in an AI assistant, that teaches Kubernetes fundamentals to engineers and non-engineers. I built it with an enablement engineer at Splunk / Cisco, using AI on top of my PhD research on emergent stories."
 section: learning
 section_order: 9
@@ -22,7 +23,7 @@ I proposed a story-game format and prototyped it from my own research. The owner
 
 ## The design
 
-**A story that returns to its key ideas.** The game builds on my research on emergent stories. A fixed main quest carries the learning, and a large pool of optional scenes sits around it. The game chooses which optional scenes to offer so that the key ideas keep coming back at the right moments. A player sees roughly a third to a half of the scenes, so play-throughs differ.
+**A story that returns to its key ideas.** The game builds on my [research on emergent stories](/academic/research/emergentstories/). A fixed main quest carries the learning, and a large pool of optional scenes sits around it. The game chooses which optional scenes to offer so that the key ideas keep coming back at the right moments. A player sees roughly a third to a half of the scenes, so play-throughs differ.
 
 **Six learning objectives.** Four are key, and each has a challenge that levels the player up. Two are supporting and are practised only in optional scenes. The key objectives are:
 
@@ -35,15 +36,15 @@ I proposed a story-game format and prototyped it from my own research. The owner
 
 **Facts before decisions.** Real Kubernetes terms are named and defined, and a player can ask the guide to explain at any time. Scenes give the facts before asking for a decision. Practice questions use options built on real misconceptions. Metaphors appear only in optional scenes, where they help an idea land, and never carry a clue or an instruction.
 
-**Nothing is graded in the game.** Progress saves after every scene, and players level up through ranks as they pass challenges. The record of learning is a final quiz in the company's learning system. Anyone who already knows Kubernetes can skip the game and take the quiz.
+**Nothing in the game is graded.** Progress saves after every scene, and players level up through ranks as they pass challenges. The record of learning is a final quiz in the company's learning system. Anyone who already knows Kubernetes can skip the game and take the quiz.
 
 ## How I used AI
 
-I pointed an AI coding assistant at the code and papers from my PhD research on [coherent emergent stories](/academic/research/emergentstories/) and asked it to adapt that framework for shorter, learning-based games. The results depended on how much structure it was given.
+I pointed an AI coding assistant at the code and papers from my PhD research on [coherent emergent stories](/academic/research/emergentstories/) and asked it to adapt that framework for shorter, learning-based games.
 
 **A strong structure to write inside.** A story lives in one structured data file, and every scene is a small piece of it with tags for the characters, themes, and ideas it features. A validator catches mechanical problems, such as a scene that can never open or a learning objective with a vague verb. I wrote the learning objectives first and checked each against a rubric: an observable verb, a specific level of mastery, and a match to real use.
 
-**Guidelines for the story and the learning.** The framework includes an authoring guide, and it marks the steps that stay with a person: choosing what the story teaches, judging whether the facts are accurate, and deciding whether the result is any good. Playtesting added more rules, such as never letting a joke carry a clue, and writing directions to the narrator as instructions, so it doesn't read them aloud as facts in the story.
+**Guidelines for the story and the learning.** The framework comes with an authoring guide that marks the steps that stay with a person: choosing what the story teaches, judging whether the facts are accurate, and deciding whether the result is any good. Playtesting added more rules. A joke never carries a clue, and directions to the narrator are written as instructions, so it doesn't read them aloud as if they were facts in the story.
 
 **The result.** Given that structure and those guidelines, the assistant wrote a story that held together. The cast, the setting, and the rules for what exists at each stage stayed consistent from chapter to chapter, and simulated players reached the ending every time. Because each scene is a separate piece, we could keep editing it well afterward, a scene at a time. A colleague partway through the game wrote, "Great job on the story and interaction."
 

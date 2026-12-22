@@ -16,6 +16,7 @@ June 2022 – present
 - Redesigned and delivered the [engineering onboarding bootcamp](/learning-design/engineering-onboarding/), with executive onboarding adapted from it.
 - Supported the [product development methodology](/learning-design/product-development-methodology/) with learning design, videos, and a course with an AI feedback assistant.
 - Designed [self-paced courses](/learning-design/platform-and-app-courses/) that teach engineers the data platform and how to extend it with apps.
+- Designed [a text-adventure game](/learning-design/goodbye-old-faithful/) that teaches Kubernetes fundamentals, using AI on top of my research on emergent stories.
 - Piloted a program for engineering managers, and wrote learning strategies for platform topics.
 
 January 2019 – May 2022  

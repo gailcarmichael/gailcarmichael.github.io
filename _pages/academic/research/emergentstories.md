@@ -38,6 +38,10 @@ Finally, we can adjust the presentation of a scene to alter the player’s inter
   
 In summary, our goal is to give players a sense of coherence when exploring stories in open-world adventure and role-playing games. We structure our stories as a set of fixed and flexible scenes. Players can traverse the set of flexible scenes freely, barring any prerequisites that deem certain scenes inaccessible. Flexible scenes are prioritized so that story elements are well distributed throughout the story. We encourage interpretative agency by dynamically introducing recurring motifs, using mix-ins to make connections to earlier points in the story, and modifying the presentation of a scene to affect interpretation. Through all of this, higher quality open-world stories will emerge while still maintaining a satisfactory level of interactivity.
 
+## Applying it
+
+I later used these ideas, with AI, to build [a text-adventure game that teaches Kubernetes fundamentals](/learning-design/goodbye-old-faithful/).
+
 ## Publications
 
 Carmichael, G., Mould, D. **A Framework for Coherent Emergent Stories**. In *Proceedings of Foundations of Digital Games 2014*.  [Download the PDF](/sites/default/files/FrameworkForCoherentEmergentStories-fdg2014.pdf).
