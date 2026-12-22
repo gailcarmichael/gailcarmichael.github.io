@@ -26,15 +26,15 @@ See also [Media attention](/academic/recognition/media/), for coverage of my wor
 
 ## Industry Recognition
 
-- Innovative Living Our Values Award, Splunk (2025)
-- Nominated for a Living Our Values Award, Splunk (2024)
+- Living our Values: Innovation, Splunk (2025)
+- Nominated for a Living our Values award, Splunk (2024)
 
 ## Leadership Recognition
 
 - Celebrate HER Honoree (2012)
 - Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science ([finalists](http://nicolchallenge.ca/final-results/), [my blog post](http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html))
 - Invited to join the [Anita Borg Institute for Women in Technology Board of Advisors](http://anitaborg.org/about/who-we-are/) (2010)
-- Official guest blogger for the [Communications of the ACM blog](http://cacm.acm.org/blogs/blog-cacm) at the [Grace Hopper Celebration of Women in Computing](http://www.gracehopper.org) (2010). Articles: [The Impact of the Grace Hopper Celebration](http://cacm.acm.org/blogs/blog-cacm/99428-the-impact-of-the-grace-hopper-celebration); [Dancing with Hundreds of Technical Women at Grace Hopper](http://cacm.acm.org/blogs/blog-cacm/99569-dancing-with-hundreds-of-technical-women-at-grace-hopper); [NCWIT at Grace Hopper: Recruiting and Retaining Women](http://cacm.acm.org/blogs/blog-cacm/99667-ncwit-at-grace-hopper-recruiting-and-retaining-women); [HCI Track at Grace Hopper](http://cacm.acm.org/blogs/blog-cacm/99791-hci-track-at-grace-hopper)
+- Official guest blogger for the [Communications of the ACM blog](http://cacm.acm.org/blogs/blog-cacm) at the [Grace Hopper Celebration of Women in Computing](http://www.gracehopper.org) (2010)
 - Google Student Travel Award for Grace Hopper Celebration of Women in Computing (2009)
 - Carleton University Graduate Student Association Honour Award (2009)
 

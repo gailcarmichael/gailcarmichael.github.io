@@ -153,16 +153,12 @@ BODY_EDITS = {
  "57": [("re_sub", r'(?s)(?:<p>\s*)?(?:<strong>\s*)?<a href="[^"]*processing/learngraphics2?/?">.*?</a>(?:\s*</strong>)?\.?(?:\s*</p>)?', ""),
         ("prepend", "<p><em>Note: these applets are no longer available online, because Java applets no longer run in modern browsers.</em></p>\n")],
  # Awards: fold in items that only existed as news stories (43, 49, 54, 65)
- "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n<h2>Industry Recognition</h2>\n<ul>\n<li>Innovative Living Our Values Award, Splunk (2025)</li>\n<li>Nominated for a Living Our Values Award, Splunk (2024)</li>\n</ul>\n'),
+ "8": [("prepend", '<p class="note">See also <a href="/academic/recognition/media/">Media attention</a>, for coverage of my work in the press and online.</p>\n<h2>Industry Recognition</h2>\n<ul>\n<li>Living our Values: Innovation, Splunk (2025)</li>\n<li>Nominated for a Living our Values award, Splunk (2024)</li>\n</ul>\n'),
        ("re_sub", r"\Z", "\n<h2>Competitions</h2>\n<ul>\n<li><a href=\"http://www.greatcanadianappathon.com/\">Great Canadian Appathon</a>: 48 hour mobile game development competition, Top 15 (2011)</li>\n<li><a href=\"http://imaginecup.com/\">Microsoft Imagine Cup</a>: Game Design (2011)</li>\n<li>Computer Science Games (2007)</li>\n<li>ACM Programming Contest (2006)</li>\n</ul>\n"),
        ("replace", "<li>Celebrate HER Honoree (2012)</li>",
         "<li>Celebrate HER Honoree (2012)</li>\n\t<li>Nicol Challenge Top 8 Finalist (2011), with a mobile app idea to get girls interested in computer science (<a href=\"http://nicolchallenge.ca/final-results/\">finalists</a>, <a href=\"http://compscigail.blogspot.com/2011/03/nicol-challenge-and-my-latest-idea-for.html\">my blog post</a>)</li>\n"
         "\t<li>Invited to join the <a href=\"http://anitaborg.org/about/who-we-are/\">Anita Borg Institute for Women in Technology Board of Advisors</a> (2010)</li>\n"
-        "\t<li>Official guest blogger for the <a href=\"http://cacm.acm.org/blogs/blog-cacm\">Communications of the ACM blog</a> at the <a href=\"http://www.gracehopper.org\">Grace Hopper Celebration of Women in Computing</a> (2010). Articles: "
-        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99428-the-impact-of-the-grace-hopper-celebration\">The Impact of the Grace Hopper Celebration</a>; "
-        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99569-dancing-with-hundreds-of-technical-women-at-grace-hopper\">Dancing with Hundreds of Technical Women at Grace Hopper</a>; "
-        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99667-ncwit-at-grace-hopper-recruiting-and-retaining-women\">NCWIT at Grace Hopper: Recruiting and Retaining Women</a>; "
-        "<a href=\"http://cacm.acm.org/blogs/blog-cacm/99791-hci-track-at-grace-hopper\">HCI Track at Grace Hopper</a></li>"),
+        "\t<li>Official guest blogger for the <a href=\"http://cacm.acm.org/blogs/blog-cacm\">Communications of the ACM blog</a> at the <a href=\"http://www.gracehopper.org\">Grace Hopper Celebration of Women in Computing</a> (2010)</li>"),
        ("replace", "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>",
         "<li>School of Computer Science TA Excellence Award, Carleton University (2011-2012)</li>\n\t<li>Nominated for the Outstanding TA Award (2012), for TA work on the third-year 3D graphics game development course</li>")],
  # Research: fold in the PhD proposal story (93); replace the stale 'at left' sentence; Oxford comma in the leave list
