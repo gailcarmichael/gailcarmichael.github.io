@@ -14,7 +14,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { font-size: 112.5%; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
+body { margin: 0; overflow-wrap: break-word; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
 .wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem; }
 a { color: var(--green-600); text-underline-offset: .2em; }
 a:hover { color: var(--forest-700); }
@@ -55,7 +55,7 @@ main.wrap { padding-bottom: 4rem; min-height: 60vh; }
 .site-footer a { color: var(--forest-700); }
 
 .note { background: var(--mint-100); border-left: 4px solid var(--green-600); padding: .6rem 1rem; max-width: var(--measure); }
-.cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; max-width: 64rem; }
+.cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr)); gap: 1rem; max-width: 64rem; }
 .cards li { background: #fff; border: 1px solid var(--sage-300); border-radius: 6px; padding: 1rem 1.2rem; }
 .cards a { text-decoration: none; }
 /* h2 gets a green rule; h3 relies on extra spacing instead of a rule. */
@@ -86,7 +86,7 @@ main.wrap { padding-bottom: 4rem; min-height: 60vh; }
 
 /* Page with a right-hand rail */
 .page-grid { display: grid; grid-template-columns: minmax(0, var(--measure)) 14rem; gap: 0 3.5rem; align-items: start; }
-.page-grid .prose { max-width: none; }
+.page-grid .prose { max-width: none; min-width: 0; }
 .rail { position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow-y: auto; margin-top: 2.6rem; font-size: .85rem; line-height: 1.4; }
 .rail h2 { font-family: var(--sans); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 .5rem; }
 .rail ul { list-style: none; margin: 0 0 1.8rem; padding: 0; border-left: 2px solid var(--sage-300); }
@@ -101,12 +101,34 @@ main.wrap { padding-bottom: 4rem; min-height: 60vh; }
 .rail ul.rail-sub a:hover { color: var(--green-600); }
 .rail ul.rail-sub .current > a { color: var(--forest-900); font-weight: 600; }
 @media (max-width: 62rem) {
-  .page-grid { display: flex; flex-direction: column; }
+  .page-grid { display: flex; flex-direction: column; align-items: stretch; }
   .rail { position: static; max-height: none; overflow: visible; margin: 1.5rem 0 0; order: -1; }
   .rail-section ul { display: flex; flex-wrap: wrap; gap: .1rem 1rem; border-left: 0; }
   .rail-section li { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
   .rail ul.rail-sub { margin: 0; }
-  .rail .rail-group { padding: 0; }
+  .rail .rail-group { padding: .6rem 0 0; flex-basis: 100%; }
+  .rail-section li { align-items: baseline; }
   .rail a { border-left: 0; padding: .1rem 0; margin: 0; }
   .rail .current > a { text-decoration: underline; }
+}
+
+/* Phones and small tablets */
+.prose table { display: block; max-width: 100%; overflow-x: auto; }
+.prose img, .prose video, .prose iframe { max-width: 100%; }
+.prose pre { overflow-x: auto; }
+@media (max-width: 40rem) {
+  html { font-size: 100%; }
+  .wrap { padding: 0 1rem; }
+  h1 { font-size: 1.9rem; margin-top: 1.5rem; }
+  h2 { font-size: 1.4rem; }
+  .hero { padding: 2rem 0 1rem; }
+  .header-inner { display: block; padding-top: .8rem; padding-bottom: .8rem; }
+  .site-header nav { display: block; margin-top: .5rem; }
+  .nav { gap: .1rem 1rem; }
+  .site-header .nav a { padding: .35rem 0; }
+  .nav-academic { padding-left: 0; margin-top: .3rem; padding-top: .4rem; border-top: 1px solid var(--forest-700); font-size: .85rem; }
+  .nav-academic::before { display: none; }
+  .rail a { padding: .35rem 0; }
+  .rail { order: 1; margin-top: 2.5rem; padding-top: 1rem; border-top: 2px solid var(--sage-300); }
+  main.wrap { padding-bottom: 2.5rem; }
 }
