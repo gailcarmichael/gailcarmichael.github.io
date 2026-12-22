@@ -2,9 +2,9 @@
 title: "Outreach Feedback"
 permalink: /learning-design/feedback/
 section: learning
-section_order: 45
+section_order: 51
 nav_title: "Outreach feedback"
-group: "Outreach and workshops"
+group: "Feedback"
 generated: true
 source_nodes: [42]
 ---

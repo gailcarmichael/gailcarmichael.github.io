@@ -6,7 +6,7 @@ section_order: 1
 nav_title: "Overview"
 description: "Courses, games, and outreach programs I have designed and taught."
 ---
-<p class="note">Selected projects: courses, games, and programs I have designed and taught. More recent work is still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>.</p>
+<p class="note">Selected projects: courses, games, and programs I have designed and taught. More recent work is still to come. To see how I approach this work, read my <a href="/learning-design/philosophy/">teaching philosophy</a>, or see what <a href="#feedback">participants have said</a>.</p>
 
 {% assign enablement = site.learning | where: "category", "enablement" | sort: "order" %}
 {% assign courses = site.learning | where: "category", "courses" | sort: "order" %}
@@ -43,3 +43,9 @@ description: "Courses, games, and outreach programs I have designed and taught."
 </ul>
 
 {% if outreach_all %}Looking for more? See the [full list of outreach workshops and events]({{ outreach_all.url }}).{% endif %}
+
+## Feedback
+<ul class="cards">
+  <li><a href="/learning-design/enablement-feedback/"><strong>Technical enablement feedback</strong></a><br>What engineers, interns, and employees said about the onboarding, workshops, and courses I have designed and taught.</li>
+  <li><a href="/learning-design/feedback/"><strong>Outreach feedback</strong></a><br>What students, camp counselors, and supervisors said about my outreach workshops, camps, and mini-course.</li>
+</ul>

@@ -3,9 +3,9 @@ title: "Technical Enablement Feedback"
 permalink: /learning-design/enablement-feedback/
 layout: page
 section: learning
-section_order: 8
+section_order: 50
 nav_title: "Enablement feedback"
-group: "Technical enablement"
+group: "Feedback"
 ---
 Comments from participants in the technical onboarding, workshops, and courses I have designed and taught at Splunk (now part of Cisco) and Shopify. They are exactly as written, shortened only where marked with an ellipsis. For feedback on the engineering bootcamp and executive onboarding, see the [engineering onboarding](/learning-design/engineering-onboarding/) case study.
 
