@@ -10,7 +10,7 @@ featured_order: 3
 section: learning
 section_order: 7
 nav_title: "Platform and app courses"
-group: "Technical enablement"
+group: "Industry enablement"
 summary: "Two self-paced course programs that teach engineers a data platform and how to extend it with apps, built by repackaging customer training for an engineering audience."
 ---
 <p class="note">At Splunk (now part of Cisco), I designed two programs to teach engineers how the company's data platform works and how to build apps that extend it. I built the platform foundations courses and the app model course, and supported an intern who built a third. This page describes the programs by type and leaves out internal names and details.</p>

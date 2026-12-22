@@ -14,7 +14,7 @@ description: "Courses, games, and outreach programs I have designed and taught."
 {% assign outreach = site.learning | where: "category", "outreach" | where: "list_page", false | sort: "order" %}
 {% assign outreach_all = site.learning | where: "list_page", true | first %}
 
-## Technical enablement
+## Industry enablement
 <ul class="cards">
 {% for item in enablement %}
   <li><a href="{{ item.url }}"><strong>{{ item.title }}</strong></a><br>{{ item.summary }}</li>

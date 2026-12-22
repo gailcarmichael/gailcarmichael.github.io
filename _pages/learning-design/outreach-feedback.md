@@ -1,12 +1,10 @@
 ---
 title: "Selected Outreach Feedback"
 permalink: /learning-design/outreach-feedback/
-redirect_from:
-  - /learning-design/feedback/
 section: learning
+parent: /learning-design/feedback/
 section_order: 51
 nav_title: "Outreach feedback"
-group: "Feedback"
 ---
 A selection of comments from participants in the outreach workshops, camps, and mini-course I have designed and taught. They are exactly as written, shortened only where marked with an ellipsis. For feedback on technical enablement work, see the [technical enablement feedback](/learning-design/enablement-feedback/) and [teaching feedback](/learning-design/teaching-feedback/).
 

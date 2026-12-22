@@ -10,7 +10,7 @@ featured_order: 2
 section: learning
 section_order: 5
 nav_title: "Engineering onboarding"
-group: "Technical enablement"
+group: "Industry enablement"
 summary: "A research-based onboarding program for new engineers at a large enterprise software company, from the first redesign to years of live bootcamps, intern programs, and self-paced cohorts."
 ---
 <p class="note">At Splunk (now part of Cisco), I designed and built the onboarding program for new engineers, then kept delivering and improving it. This page describes the program by type, and leaves out internal names and details.</p>

@@ -16,8 +16,8 @@ redirect_from:
   - /teaching/workshops/
 section: learning
 section_order: 39
-nav_title: "Outreach workshops"
-group: "Outreach and workshops"
+nav_title: "Workshops and programs"
+group: "Outreach"
 source_nodes: [34, 62, 63, 79]
 ---
 ## Computer Science Outreach

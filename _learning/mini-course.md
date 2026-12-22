@@ -13,9 +13,9 @@ redirect_from:
   - /teaching/assignments/mini-course/
   - /teaching/coursedesign/mini-course/
 section: learning
+parent: /learning-design/outreach-workshops/
 section_order: 31
 nav_title: "Mini-course"
-group: "Outreach and workshops"
 source_nodes: [41, 29]
 ---
 I designed a week-long mini-course for grade eight girls as part of Carleton University's Enrichment Mini-Course Program.  The course content, including slides, is [available here](/mini-course/).

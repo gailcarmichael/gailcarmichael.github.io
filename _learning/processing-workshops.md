@@ -13,9 +13,9 @@ redirect_from:
   - /processing-workshop/
   - /teaching/coursedesign/processing/
 section: learning
+parent: /learning-design/outreach-workshops/
 section_order: 32
 nav_title: "Processing workshops"
-group: "Outreach and workshops"
 source_nodes: [78, 70]
 ---
 This one-day workshop begins with the following basic programming concepts:

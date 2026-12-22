@@ -2,15 +2,15 @@
 title: Dev Degree at Shopify
 permalink: /learning-design/dev-degree/
 layout: case-study
-category: courses
+category: enablement
 list_page: false
-order: 1
+order: 0
 featured: true
 featured_order: 1
 section: learning
-section_order: 11
+section_order: 4
 nav_title: "Dev Degree at Shopify"
-group: "Academic courses and programs"
+group: "Industry enablement"
 summary: "A work-integrated computer science degree I led the design and launch of at Shopify, in partnership with Carleton University. It is still running ten years later."
 ---
 <p class="note">Dev Degree is a computer science degree run by Shopify together with partner universities. Students are paid Shopify employees throughout the degree, and their tuition is covered. I led the design and launch of the program, and I taught in it.</p>

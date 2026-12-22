@@ -9,7 +9,7 @@ featured: false
 section: learning
 section_order: 6
 nav_title: "Product development methodology"
-group: "Technical enablement"
+group: "Industry enablement"
 summary: "Helping the team that owns a company-wide product development methodology train product managers and technical program managers: stop-gap video updates while the process settled, then a hands-on course with an AI feedback assistant."
 ---
 <p class="note">At Splunk (now part of Cisco), I helped the team that owns our product development methodology enable product managers, technical program managers, and product marketers. That team leads the enablement, and I supported them with learning design, sometimes leading smaller pieces. This page describes the program by type, and leaves out internal names and details.</p>
