@@ -29,7 +29,7 @@ I led the design and launch of the program together with my education team. Here
 - Built more than half of the first course (CS1) on Carleton's learning platform, and tested it with high school co-op students before the first cohort arrived.
 - Taught CS1, CS2, and some data structures material, and ran an intensive bootcamp for the 2018 cohort.
 - Helped redesign the program after the first cohort, and co-authored a paper about it.
-- After I moved on to other work at Shopify, I kept helping to interview applicants and advised on recruitment and branding.
+- After I moved on to other work at Shopify, I kept helping interview applicants, and I advised on recruitment and branding.
 
 ## The first cohort and what it taught us
 
