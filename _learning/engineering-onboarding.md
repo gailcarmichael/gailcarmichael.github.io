@@ -116,6 +116,10 @@ Another new executive wrote:
 - **Try before we teach.** Asking people to guess, build, or fill in a diagram before explaining it works for every audience, from interns to executives. It shows what they already know, and what they work out for themselves sticks.
 - **Research earns the design its credibility.** The interviews made the case for a bootcamp built for engineers, and the seven principles came straight from them. Stakeholders could see where each decision came from.
 
+## Earlier: engineering onboarding at Shopify
+
+Before Splunk, I did similar work at Shopify. As a senior technical educator, I designed and built technical modules for engineering onboarding, including Rails, GraphQL, React, and React Native, and I facilitated the Rails bootcamp. Learner comments on the Rails and GraphQL modules are in the [selected feedback](/learning-design/enablement-feedback/#shopify-engineering-onboarding-modules).
+
 ## Talks
 
 I've shared this work in a [TechKnowCon talk](https://plusplus.co/events/instructional-engineering-at-splunk-strategies-for-effective-technical-onboarding) and on the [Engineering Enablement podcast](https://getdx.com/podcast/splunk-instructional-engineer-developer-onboarding/).
